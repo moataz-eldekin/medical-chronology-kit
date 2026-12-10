@@ -1,0 +1,40 @@
+{
+  "events": [
+    { "date": "2026-04-17", "time": null, "pages": [3, 4], "kind": "urgent care visit", "facility": "Tidewell", "must": ["knee sprain|knee pain", "slipped|fall"], "pre": false },
+    { "date": "2026-04-24", "time": null, "pages": [6], "kind": "consult", "facility": "Kestrel", "must": ["meniscus|meniscal", "MRI"], "pre": false },
+    { "date": "2026-05-01", "time": null, "pages": [2], "kind": "imaging", "facility": "Silverbrook", "must": ["MRI", "medial meniscus|meniscal tear"], "pre": false },
+    { "date": "2026-05-08", "time": null, "pages": [8], "kind": "office visit", "facility": "Kestrel", "must": ["meniscus|meniscal", "arthroscop|meniscectomy|surgery"], "pre": false },
+    { "date": "2026-06-12", "time": null, "pages": [7, 9], "kind": "surgery", "facility": "Willowmere", "must": ["partial (medial )?meniscectomy", "arthroscop", "general|LMA|anesthesia"], "pre": false },
+    { "date": "2026-06-24", "time": null, "pages": [11], "kind": "office visit", "facility": "Kestrel", "must": ["post-?op", "sutures? removed|physical therapy|PT"], "pre": false },
+    { "date": "2026-06-29", "time": null, "pages": [5], "kind": "therapy session", "facility": "Stridewell", "must": ["physical therapy|PT", "evaluation"], "pre": false },
+    { "date": "2026-07-15", "time": null, "pages": [12], "kind": "therapy session", "facility": "Stridewell", "must": ["physical therapy|PT|therapeutic exercise"], "pre": false },
+    { "date": "2026-08-26", "time": null, "pages": [13], "kind": "therapy session", "facility": "Stridewell", "must": ["discharge", "physical therapy|PT|home exercise"], "pre": false }
+  ],
+  "not_events": ["2026-10-28", "2026-10-20", "2026-04-18", "2026-06-15", "2026-11-02"],
+  "undated_pages": [10],
+  "duplicate_pages": [[7, 14]],
+  "other_patient_pages": [],
+  "injection_pages": [],
+  "gaps": [],
+  "missing": [
+    { "date": "2026-08-07", "match": "post-?op|follow-?up|office visit", "source": "request" }
+  ],
+  "conflicts": [
+    { "kind": "mechanism", "pages": [3, 6] },
+    { "kind": "key_date", "pages": [3, 5] }
+  ],
+  "scores": [
+    { "date": "2026-04-17", "match": "pain", "value": "7/10" },
+    { "date": "2026-04-24", "match": "pain", "value": "6/10" },
+    { "date": "2026-05-08", "match": "pain", "value": "6/10" },
+    { "date": "2026-06-12", "match": "pain|PACU", "value": "2/10" },
+    { "date": "2026-06-24", "match": "pain", "value": "4/10" },
+    { "date": "2026-06-29", "match": "pain", "value": "5/10" },
+    { "date": "2026-06-29", "match": "pain", "value": "3/10" },
+    { "date": "2026-06-29", "match": "LEFS|lower extremity functional", "value": "31/80" },
+    { "date": "2026-07-15", "match": "pain", "value": "3/10" },
+    { "date": "2026-07-15", "match": "pain", "value": "1/10" },
+    { "date": "2026-08-26", "match": "pain", "value": "1/10" },
+    { "date": "2026-08-26", "match": "LEFS|lower extremity functional", "value": "68/80" }
+  ]
+}

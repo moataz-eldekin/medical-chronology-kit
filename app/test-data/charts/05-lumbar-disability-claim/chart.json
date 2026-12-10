@@ -1,0 +1,8 @@
+{
+  "title": "Long-term disability claim: low back",
+  "description": "LTD claim file for a 46-year-old accounts payable specialist with an L4-L5 disc extrusion and right L5 radiculopathy; tests a records request listing spine center notes that never arrive, pre-claim chiropractic and PCP back care, a scanned MRI, an Attending Physician Statement whose 15-minute sitting limit conflicts with a same-day PT note (45 minutes), a gap in care over 60 days, ODI and pain score tracking, an FCE and an IME.",
+  "purpose": "disability",
+  "key_date": "2026-02-13",
+  "patient": { "name": "Lorraine Matsuda", "dob": "1979-06-04", "sex": "female" },
+  "scanned": [5]
+}

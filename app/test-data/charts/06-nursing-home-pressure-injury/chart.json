@@ -1,0 +1,8 @@
+{
+  "title": "Nursing home pressure injury",
+  "description": "Elder-care file for an 86-year-old SNF resident with dementia who developed a sacral pressure injury; tests mixed nursing date formats, Braden score tracking, same-day stage 2 vs stage 3 staging, a turning log cited but not produced, a scanned handwritten nursing note, an undated wound photo log, a family complaint letter, and an ED transfer with surgical debridement and wound clinic follow-up.",
+  "purpose": "elder_care",
+  "key_date": "2026-03-12",
+  "patient": { "name": "Walter Kosinski", "dob": "1939-08-02", "sex": "male" },
+  "scanned": [6]
+}

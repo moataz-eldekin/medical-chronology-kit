@@ -1,0 +1,8 @@
+{
+  "title": "Warehouse shoulder injury, workers' comp",
+  "description": "Warehouse associate's left rotator cuff tear at work, from the employer's first report through occupational medicine, MRI, arthroscopic repair, PT, FCE and an MMI impairment rating; tests a scanned employer form whose report date is not an event, a lifting-versus-pallet-jack mechanism conflict, a 2021 right shoulder visit that is not a prior-history conflict, an EMG/NCS described but missing, and a 77-day gap after PT.",
+  "purpose": "workers_comp",
+  "key_date": "2026-03-09",
+  "patient": { "name": "Trevor Lindqvist", "dob": "1983-07-09", "sex": "male" },
+  "scanned": [1]
+}

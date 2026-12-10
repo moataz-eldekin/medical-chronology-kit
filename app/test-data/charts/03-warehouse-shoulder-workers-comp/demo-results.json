@@ -1,0 +1,4253 @@
+{
+ "chunks": {
+  "d321c5de769dc7b9": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "Employer's First Report of Injury or Illness (Form WC-1)",
+     "date_of_service": "2026-03-11",
+     "time_of_service": null,
+     "event_kind": "medical_form",
+     "author": "Sharon Gillett, HR Generalist",
+     "facility": "Riverbend Distribution Co."
+    },
+    {
+     "page": 2,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "Office Visit Note",
+     "date_of_service": "2021-08-17",
+     "time_of_service": "17:42",
+     "event_kind": "office_visit",
+     "author": "Alicia Brandt, DO (Family Medicine)",
+     "facility": "Willow Bend Family Practice"
+    }
+   ],
+   "facts": [
+    {
+     "page": 1,
+     "type": "incident",
+     "name": "incident",
+     "value": "Employee was lifting a box onto an overhead shelf (top rack, about 6 ft high) when he felt a pop in his left shoulder and sharp pain. Box weight approx. 35 lb.",
+     "date": "2026-03-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "felt a pop in his left shoulder and sharp pain"
+    },
+    {
+     "page": 1,
+     "type": "diagnosis",
+     "name": "Strain",
+     "value": "felt a pop in the shoulder",
+     "date": "2026-03-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Nature of injury: Strain, felt a pop in the shoulder"
+    },
+    {
+     "page": 1,
+     "type": "function",
+     "name": "Lost time beyond day of injury",
+     "value": "No",
+     "date": "2026-03-09",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "Lost time beyond day of injury: No"
+    },
+    {
+     "page": 1,
+     "type": "other",
+     "name": "Hospitalized overnight",
+     "value": "No",
+     "date": "2026-03-09",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "Hospitalized overnight: No"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Initial treatment",
+     "value": "Pinecrest Occupational Health",
+     "date": "2026-03-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Initial treatment: Pinecrest Occupational Health"
+    },
+    {
+     "page": 1,
+     "type": "encounter",
+     "name": "Emergency department visit",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": null
+    },
+    {
+     "page": 1,
+     "type": "other",
+     "name": "Witness",
+     "value": "Kyle Mendoza, shift lead",
+     "date": "2026-03-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Witness: Kyle Mendoza, shift lead"
+    },
+    {
+     "page": 2,
+     "type": "encounter",
+     "name": "Office visit",
+     "value": null,
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "OFFICE VISIT NOTE"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Right shoulder pain",
+     "value": "x 5 days, pain 5/10, worse reaching up and behind his back",
+     "date": "2021-08-17",
+     "side": "right",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Right shoulder pain x 5 days"
+    },
+    {
+     "page": 2,
+     "type": "incident",
+     "name": "incident",
+     "value": "started 5 days ago after he helped his brother move furniture over a weekend",
+     "date": "2021-08-12",
+     "side": "right",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "started 5 days ago after he helped his brother move furniture"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Numbness or tingling",
+     "value": null,
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "No numbness or tingling"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Prior shoulder problems",
+     "value": null,
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": "shoulder",
+     "negative": true,
+     "quote": "No prior shoulder problems"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Work injury",
+     "value": null,
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "no work injury reported"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "ibuprofen",
+     "value": null,
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Took OTC ibuprofen 200 mg once or twice with some relief"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "PMH",
+     "value": null,
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "PMH: None"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Surgeries",
+     "value": null,
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "Surgeries: None"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Meds",
+     "value": null,
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "Meds: None"
+    },
+    {
+     "page": 2,
+     "type": "allergy",
+     "name": "NKDA",
+     "value": null,
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "Allergies: NKDA"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Tobacco",
+     "value": "never",
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "Tobacco: never"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Alcohol",
+     "value": "social",
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Alcohol: social"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "BP",
+     "value": "128/80",
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "BP 128/80"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "HR",
+     "value": "72",
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "HR 72"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Temp",
+     "value": "98.4 F",
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Temp 98.4 F"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Right shoulder swelling or deformity",
+     "value": null,
+     "date": "2021-08-17",
+     "side": "right",
+     "body_site": "shoulder",
+     "negative": true,
+     "quote": "no swelling or deformity"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Right shoulder tenderness",
+     "value": "Tender over the anterior deltoid and bicipital groove",
+     "date": "2021-08-17",
+     "side": "right",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Tender over the anterior deltoid and bicipital groove"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Right shoulder AROM",
+     "value": "Full AROM with pain at end range of abduction and flexion",
+     "date": "2021-08-17",
+     "side": "right",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Full AROM with pain at end range of abduction and flexion"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Right shoulder strength",
+     "value": "5/5 in all planes",
+     "date": "2021-08-17",
+     "side": "right",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Strength 5/5 in all planes"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Neer test",
+     "value": null,
+     "date": "2021-08-17",
+     "side": "right",
+     "body_site": "shoulder",
+     "negative": true,
+     "quote": "Neer negative"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Hawkins test",
+     "value": "mildly positive",
+     "date": "2021-08-17",
+     "side": "right",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Hawkins mildly positive"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Speed's test",
+     "value": null,
+     "date": "2021-08-17",
+     "side": "right",
+     "body_site": "shoulder",
+     "negative": true,
+     "quote": "Speed's negative"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Distal neurovascular",
+     "value": "intact",
+     "date": "2021-08-17",
+     "side": "right",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Distal neurovascular intact"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Left shoulder exam",
+     "value": "normal exam, full ROM, nontender, strength 5/5",
+     "date": "2021-08-17",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Left shoulder: normal exam, full ROM, nontender"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Neck exam",
+     "value": "full ROM, nontender",
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": "neck",
+     "negative": false,
+     "quote": "Neck: full ROM, nontender"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Right shoulder strain",
+     "value": "S46.911A, likely mild rotator cuff tendinopathy from lifting",
+     "date": "2021-08-17",
+     "side": "right",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Right shoulder strain (S46.911A)"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Rotator cuff tear",
+     "value": null,
+     "date": "2021-08-17",
+     "side": "right",
+     "body_site": "shoulder",
+     "negative": true,
+     "quote": "No sign of tear"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Ibuprofen",
+     "value": null,
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Ibuprofen 600 mg PO TID with food x 10 days"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Ice",
+     "value": "15 to 20 minutes after activity",
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Ice 15 to 20 minutes after activity"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Home shoulder exercise handout",
+     "value": "pendulums, wall walks, band ER",
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Home shoulder exercise handout given"
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Work restrictions",
+     "value": "No work restrictions",
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "No work restrictions"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "Return in 3 weeks if not improved; would then consider PT",
+     "date": "2021-08-17",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Return in 3 weeks if not improved"
+    }
+   ]
+  },
+  "f7950a4596667b10": {
+   "pages": [
+    {
+     "page": 3,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "Initial Work Injury Evaluation",
+     "date_of_service": "2026-03-09",
+     "time_of_service": "15:20",
+     "event_kind": "evaluation",
+     "author": "Rafael Ibsen, MD (Occupational Medicine)",
+     "facility": "Pinecrest Occupational Health"
+    },
+    {
+     "page": 4,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "Radiology Report",
+     "date_of_service": "2026-03-09",
+     "time_of_service": "15:52",
+     "event_kind": "imaging",
+     "author": "Martin Ferreira, MD",
+     "facility": "Pinecrest Occupational Health - Radiology"
+    },
+    {
+     "page": 5,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "Progress Note - Work Injury Follow-up",
+     "date_of_service": "2026-03-23",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Monica Tran, PA-C (supervising physician Rafael Ibsen, MD)",
+     "facility": "Pinecrest Occupational Health"
+    }
+   ],
+   "facts": [
+    {
+     "page": 3,
+     "type": "incident",
+     "name": "incident",
+     "value": "Pulling a loaded pallet jack up the dock ramp when one wheel caught on the ramp lip, jerking his left arm backward. Felt a pop in the left shoulder with immediate pain.",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "pulling a loaded pallet jack up the dock ramp when one wheel caught on the ramp lip"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "left shoulder pain",
+     "value": "Pain 7/10, worse lifting the arm out to the side",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Pain 7/10, worse lifting the arm out to the side"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "upper arm aching",
+     "value": "Some aching into the upper arm",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Some aching into the upper arm"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "numbness or tingling",
+     "value": null,
+     "date": "2026-03-09",
+     "negative": true,
+     "quote": "No numbness or tingling"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "neck pain",
+     "value": null,
+     "date": "2026-03-09",
+     "negative": true,
+     "quote": "No neck pain"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "prior injury or treatment to the left shoulder",
+     "value": null,
+     "date": null,
+     "negative": true,
+     "quote": "No prior injury or treatment to the left shoulder"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "past medical history",
+     "value": "None significant",
+     "date": null,
+     "negative": false,
+     "quote": "PMH: None significant"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "medications",
+     "value": null,
+     "date": null,
+     "negative": true,
+     "quote": "Meds: None"
+    },
+    {
+     "page": 3,
+     "type": "allergy",
+     "name": "NKDA",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Allergies: NKDA"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "tobacco use",
+     "value": "never",
+     "date": null,
+     "negative": true,
+     "quote": "Tobacco: never"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "BP",
+     "value": "134/84",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "BP 134/84"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "HR",
+     "value": "86",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "HR 86"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "left shoulder deformity or bruising",
+     "value": null,
+     "date": "2026-03-09",
+     "negative": true,
+     "quote": "no deformity or bruising"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "left shoulder tenderness",
+     "value": "Tender over the greater tuberosity and anterolateral acromion",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Tender over the greater tuberosity and anterolateral acromion"
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "AROM flexion",
+     "value": "95 deg, limited by pain",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "AROM flexion 95 deg"
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "AROM abduction",
+     "value": "80 deg, limited by pain",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "abduction 80 deg"
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "AROM ER",
+     "value": "40 deg, limited by pain",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "ER 40 deg"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "PROM",
+     "value": "near full with pain",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "PROM near full with pain"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Supraspinatus (empty can)",
+     "value": "4-/5 with pain",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Supraspinatus (empty can) 4-/5 with pain"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "ER strength",
+     "value": "4/5",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "ER 4/5"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Hawkins test",
+     "value": "positive",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Hawkins and Neer positive"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Neer test",
+     "value": "positive",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Hawkins and Neer positive"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Drop arm test",
+     "value": "equivocal",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Drop arm equivocal"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Lift-off test",
+     "value": "normal",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Lift-off normal"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "distal neurovascular",
+     "value": "intact",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Distal neurovascular intact"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "cervical spine tenderness",
+     "value": null,
+     "date": "2026-03-09",
+     "negative": true,
+     "quote": "Cervical spine nontender"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "cervical spine ROM",
+     "value": "full ROM",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "full ROM"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Spurling test",
+     "value": "negative",
+     "date": "2026-03-09",
+     "negative": true,
+     "quote": "Spurling negative"
+    },
+    {
+     "page": 3,
+     "type": "record_ref",
+     "name": "X-ray left shoulder",
+     "value": "ordered today, see separate report",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "X-ray left shoulder ordered today, see separate report"
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "X-ray left shoulder preliminary read",
+     "value": "no fracture or dislocation",
+     "date": "2026-03-09",
+     "negative": true,
+     "quote": "no fracture or dislocation"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Left shoulder strain",
+     "value": "work related",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Left shoulder strain, work related"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "rotator cuff tear",
+     "value": "rule out",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "rule out rotator cuff tear"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "Naproxen",
+     "value": null,
+     "date": "2026-03-09",
+     "negative": false,
+     "med_status": "started",
+     "dose": "500 mg PO BID with food x 14 days",
+     "quote": "Naproxen 500 mg PO BID with food x 14 days"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Ice",
+     "value": "20 minutes 3 to 4 times a day",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Ice 20 minutes 3 to 4 times a day"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Sling",
+     "value": "for comfort only, remove for gentle pendulums",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Sling for comfort only, remove for gentle pendulums"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Recheck in 2 weeks",
+     "value": "Will order MRI if weakness persists",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Recheck in 2 weeks. Will order MRI if weakness persists"
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "Modified duty",
+     "value": "effective immediately",
+     "date": "2026-03-09",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Modified duty effective immediately"
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "lifting restriction",
+     "value": "No lifting over 10 lb with the left arm",
+     "date": "2026-03-09",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "No lifting over 10 lb with the left arm"
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "overhead reaching restriction",
+     "value": "No overhead reaching with the left arm",
+     "date": "2026-03-09",
+     "negative": false,
+     "topic": "other",
+     "quote": "No overhead reaching with the left arm"
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "pushing or pulling restriction",
+     "value": "No pushing or pulling pallet jacks or carts",
+     "date": "2026-03-09",
+     "negative": false,
+     "topic": "other",
+     "quote": "No pushing or pulling pallet jacks or carts"
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "right arm",
+     "value": "unrestricted",
+     "date": "2026-03-09",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Right arm unrestricted"
+    },
+    {
+     "page": 4,
+     "type": "imaging",
+     "name": "XR SHOULDER LEFT, 3 VIEWS",
+     "value": "No acute fracture or dislocation. The humeral head is centered on the glenoid on the axillary view. Acromiohumeral interval is normal at 9 mm. Mild acromioclavicular joint narrowing with small inferior osteophyte. Type II (curved) acromion. No calcific tendinitis. No soft tissue swelling or foreign body. Visualized left ribs and lung apex are clear.",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "No acute fracture or dislocation"
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "No acute fracture or dislocation of the left shoulder",
+     "value": null,
+     "date": "2026-03-09",
+     "negative": true,
+     "quote": "No acute fracture or dislocation of the left shoulder"
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "Mild acromioclavicular joint degenerative change",
+     "value": null,
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Mild acromioclavicular joint degenerative change"
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "Type II acromion",
+     "value": null,
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Type II acromion"
+    },
+    {
+     "page": 5,
+     "type": "encounter",
+     "name": "2 week follow-up of left shoulder injury",
+     "value": "from 03/09/2026",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "2 week follow-up of left shoulder injury from 03/09/2026"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "left shoulder pain",
+     "value": "Pain 6/10, worse at night and with reaching",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "Pain 6/10, worse at night and with reaching"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "cannot sleep on left side",
+     "value": null,
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "Cannot sleep on the left side"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Naproxen",
+     "value": null,
+     "date": "2026-03-23",
+     "negative": false,
+     "med_status": "active",
+     "dose": "500 mg PO BID",
+     "quote": "Taking naproxen BID with partial relief"
+    },
+    {
+     "page": 5,
+     "type": "function",
+     "name": "modified duty",
+     "value": "Working modified duty on the returns desk; employer is following restrictions",
+     "date": "2026-03-23",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Working modified duty on the returns desk"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "arm weakness",
+     "value": "Feels the arm is weak when he lifts it out to the side",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "Feels the arm is weak when he lifts it out to the side"
+    },
+    {
+     "page": 5,
+     "type": "function",
+     "name": "AROM flexion",
+     "value": "100 deg",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "AROM flexion 100 deg"
+    },
+    {
+     "page": 5,
+     "type": "function",
+     "name": "AROM abduction",
+     "value": "80 deg",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "abduction 80 deg"
+    },
+    {
+     "page": 5,
+     "type": "function",
+     "name": "AROM ER",
+     "value": "40 deg",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "ER 40 deg"
+    },
+    {
+     "page": 5,
+     "type": "function",
+     "name": "PROM flexion",
+     "value": "155 deg",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "PROM flexion 155 deg"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Empty can",
+     "value": "3+/5 with pain",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "Empty can 3+/5 with pain"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "ER strength",
+     "value": "4-/5",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "ER 4-/5"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Drop arm test",
+     "value": "positive",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "Drop arm test positive"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Hawkins test",
+     "value": "positive",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "Hawkins positive"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Belly press",
+     "value": "normal",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "Belly press normal"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "distal neurovascular",
+     "value": "intact",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "Distal neurovascular intact"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Left shoulder injury",
+     "value": "with persistent supraspinatus weakness and positive drop arm sign, concerning for full-thickness rotator cuff tear",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "concerning for full-thickness rotator cuff tear"
+    },
+    {
+     "page": 5,
+     "type": "record_ref",
+     "name": "X-ray 03/09/2026",
+     "value": "negative for fracture",
+     "date": "2026-03-09",
+     "negative": true,
+     "quote": "X-ray 03/09/2026 negative for fracture"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "MRI left shoulder without contrast",
+     "value": "Authorized by Ironwood Mutual, authorization No. IM-44017",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "MRI left shoulder without contrast"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Referral to orthopedics",
+     "value": "Harborline Orthopaedics, Dr. Castellano",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "Referral to orthopedics, Harborline Orthopaedics, Dr. Castellano"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Naproxen",
+     "value": null,
+     "date": "2026-03-23",
+     "negative": false,
+     "med_status": "active",
+     "dose": "500 mg PO BID",
+     "quote": "Continue naproxen 500 mg PO BID"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Acetaminophen",
+     "value": null,
+     "date": "2026-03-23",
+     "negative": false,
+     "med_status": "started",
+     "dose": "1,000 mg PO q8h PRN",
+     "quote": "Add acetaminophen 1,000 mg PO q8h PRN"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Recheck after MRI",
+     "value": null,
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "Recheck after MRI"
+    },
+    {
+     "page": 5,
+     "type": "function",
+     "name": "Modified duty",
+     "value": "Continue modified duty",
+     "date": "2026-03-23",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Continue modified duty"
+    },
+    {
+     "page": 5,
+     "type": "function",
+     "name": "lifting restriction",
+     "value": "No lifting over 10 lb with the left arm",
+     "date": "2026-03-23",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "No lifting over 10 lb with the left arm"
+    },
+    {
+     "page": 5,
+     "type": "function",
+     "name": "overhead work restriction",
+     "value": "No overhead work with the left arm",
+     "date": "2026-03-23",
+     "negative": false,
+     "topic": "other",
+     "quote": "No overhead work with the left arm"
+    },
+    {
+     "page": 5,
+     "type": "function",
+     "name": "pallet jack or cart operation restriction",
+     "value": "No pallet jack or cart operation",
+     "date": "2026-03-23",
+     "negative": false,
+     "topic": "other",
+     "quote": "No pallet jack or cart operation"
+    }
+   ]
+  },
+  "4e4b4c372e06a2f1": {
+   "pages": [
+    {
+     "page": 6,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "MRI Report",
+     "date_of_service": "2026-03-31",
+     "time_of_service": null,
+     "event_kind": "imaging",
+     "author": "Harold Benning, MD",
+     "facility": "Lakeshore Imaging Center"
+    },
+    {
+     "page": 7,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "New Patient Consultation",
+     "date_of_service": "2026-04-09",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Imogen Castellano, MD",
+     "facility": "Harborline Orthopaedics"
+    }
+   ],
+   "facts": [
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "MRI shoulder left without contrast",
+     "value": "Full-thickness tear of the supraspinatus tendon at the footprint, 1.6 cm anteroposterior, with 1.0 cm medial retraction. Mild fatty infiltration (Goutallier grade 1). Mild infraspinatus tendinosis without tear. Mild degenerative fraying of the posterosuperior labrum. Mild bone marrow edema at the greater tuberosity. Mild degenerative hypertrophy with capsular thickening of AC joint. Type II acromion. Small subacromial-subdeltoid bursal effusion.",
+     "date": "2026-03-31",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Full-thickness tear of the supraspinatus tendon at the footprint, 1.6 cm anteroposterior, with 1.0 cm of medial retraction"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "MRI shoulder left without contrast",
+     "value": "Subscapularis and teres minor intact",
+     "date": "2026-03-31",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Subscapularis and teres minor intact."
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "MRI shoulder left without contrast",
+     "value": "Long head of biceps intact, normally located in the bicipital groove",
+     "date": "2026-03-31",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Long head intact, normally located in the bicipital groove."
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "MRI shoulder left without contrast",
+     "value": "No discrete tear of the labrum",
+     "date": "2026-03-31",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Mild degenerative fraying of the posterosuperior labrum. No discrete tear."
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "MRI shoulder left without contrast",
+     "value": "No fracture",
+     "date": "2026-03-31",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Mild bone marrow edema at the greater tuberosity. No fracture."
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "Full-thickness supraspinatus tendon tear",
+     "value": "1.6 cm AP with 1.0 cm retraction. Appearance favors an acute tear on mild underlying tendinosis.",
+     "date": "2026-03-31",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Full-thickness supraspinatus tendon tear, 1.6 cm AP with 1.0 cm retraction."
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "Infraspinatus tendinosis",
+     "value": "Mild",
+     "date": "2026-03-31",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Mild infraspinatus tendinosis."
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "AC joint arthropathy",
+     "value": "Mild, type II acromion",
+     "date": "2026-03-31",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Mild AC joint arthropathy, type II acromion."
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "Greater tuberosity marrow edema",
+     "value": "Without fracture",
+     "date": "2026-03-31",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Greater tuberosity marrow edema without fracture."
+    },
+    {
+     "page": 6,
+     "type": "incident",
+     "name": "incident",
+     "value": "Work injury",
+     "date": "2026-03-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Work injury 03/09/2026. Left shoulder pain, weakness, positive drop arm sign."
+    },
+    {
+     "page": 7,
+     "type": "encounter",
+     "name": "New patient consultation",
+     "value": null,
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "42 y/o right-hand-dominant warehouse associate seen for left shoulder pain"
+    },
+    {
+     "page": 7,
+     "type": "incident",
+     "name": "incident",
+     "value": "Work injury",
+     "date": "2026-03-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "left shoulder pain after a work injury on 03/09/2026"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Left shoulder pain",
+     "value": "Constant ache in the lateral shoulder, night pain, and weakness lifting the arm",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "constant ache in the lateral shoulder, night pain, and weakness lifting the arm"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Pain score",
+     "value": "6/10",
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Pain 6/10."
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "QuickDASH",
+     "value": "63.6",
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "QuickDASH today 63.6."
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Modified duty",
+     "value": "Has been on modified duty",
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "work_status",
+     "quote": "Has been on modified duty."
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Right shoulder strain",
+     "value": "In 2021, resolved without injections or PT",
+     "date": null,
+     "side": "right",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Right shoulder strain in 2021, resolved without injections or PT."
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Prior left shoulder problems",
+     "value": null,
+     "date": null,
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No prior left shoulder problems."
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Prior surgeries",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No surgeries."
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Smoking",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Nonsmoker."
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "naproxen",
+     "value": null,
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "500 mg BID",
+     "topic": null,
+     "quote": "naproxen 500 mg BID"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "acetaminophen",
+     "value": null,
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "PRN",
+     "topic": null,
+     "quote": "acetaminophen PRN"
+    },
+    {
+     "page": 7,
+     "type": "allergy",
+     "name": "NKDA",
+     "value": null,
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "NKDA."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Left shoulder exam",
+     "value": "Mild supraspinatus fossa fullness, no atrophy. Tender at greater tuberosity.",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "mild supraspinatus fossa fullness, no atrophy. Tender at greater tuberosity."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "AROM forward flexion",
+     "value": "110 deg",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "AROM forward flexion 110 deg"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "AROM abduction",
+     "value": "90 deg",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "abduction 90 deg"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "AROM ER",
+     "value": "45 deg",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "ER 45 deg"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "AROM IR",
+     "value": "IR to L3",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "IR to L3"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "PROM",
+     "value": "Full",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "PROM full."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Jobe test",
+     "value": "3+/5 with pain",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Jobe test 3+/5 with pain."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "ER strength",
+     "value": "4/5",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "ER 4/5."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Drop arm test",
+     "value": "Positive",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Drop arm positive."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Belly press and lift-off",
+     "value": "Normal",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Belly press and lift-off normal."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Speed's test",
+     "value": "Negative",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Speed's negative."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Neurovascular exam",
+     "value": "Intact",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Neurovascularly intact."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Right shoulder exam",
+     "value": "Full ROM, strength 5/5, nontender",
+     "date": "2026-04-09",
+     "side": "right",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Right shoulder: full ROM, strength 5/5, nontender."
+    },
+    {
+     "page": 7,
+     "type": "record_ref",
+     "name": "MRI left shoulder",
+     "value": "Full-thickness supraspinatus tear, 1.6 cm with 1.0 cm retraction, Goutallier 1. X-rays: type II acromion, mild AC arthrosis.",
+     "date": "2026-03-31",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "MRI left shoulder 03/31/2026 reviewed: full-thickness supraspinatus tear"
+    },
+    {
+     "page": 7,
+     "type": "record_ref",
+     "name": "Occupational health records",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "see occupational health records"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Traumatic full-thickness supraspinatus tear",
+     "value": "Work related. M75.122 / S46.012A",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Traumatic full-thickness supraspinatus tear, left shoulder (M75.122 / S46.012A), work related."
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Arthroscopic rotator cuff repair with subacromial decompression",
+     "value": "Surgery scheduled for 04/28/2026 at Harborline Surgery Center pending authorization",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "scheduled for 04/28/2026 at Harborline Surgery Center pending authorization"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Pre-op labs",
+     "value": "Per surgery center protocol",
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Pre-op labs per surgery center protocol."
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Modified duty until surgery",
+     "value": "No lifting over 5 lb with the left arm",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "lifting",
+     "quote": "No lifting over 5 lb with the left arm."
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "No overhead use of the left arm",
+     "value": "No overhead use of the left arm",
+     "date": "2026-04-09",
+     "side": "left",
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "other",
+     "quote": "No overhead use of the left arm."
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "No pallet jack operation",
+     "value": "No pallet jack operation",
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "work_status",
+     "quote": "No pallet jack operation."
+    }
+   ]
+  },
+  "c65eec8eb1f9ac80": {
+   "pages": [
+    {
+     "page": 8,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "Operative Report",
+     "date_of_service": "2026-04-28",
+     "time_of_service": null,
+     "event_kind": "surgery",
+     "author": "Imogen Castellano, MD",
+     "facility": "Harborline Surgery Center"
+    },
+    {
+     "page": 9,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "Operative Report",
+     "date_of_service": "2026-04-28",
+     "time_of_service": "13:05",
+     "event_kind": "surgery",
+     "author": "Imogen Castellano, MD",
+     "facility": "Harborline Surgery Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Full-thickness rotator cuff tear",
+     "value": "Full-thickness rotator cuff tear, left shoulder",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "PREOPERATIVE DIAGNOSIS: Full-thickness rotator cuff tear, left shoulder."
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Full-thickness supraspinatus tear",
+     "value": "1.7 cm, crescent shaped, mobile. Subacromial impingement with type II acromion. Partial-thickness fraying of the posterosuperior labrum.",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "POSTOPERATIVE DIAGNOSIS: Full-thickness supraspinatus tear, left shoulder, 1.7 cm, crescent shaped, mobile."
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Subacromial impingement",
+     "value": "with type II acromion",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Subacromial impingement with type II acromion."
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Partial-thickness fraying of the posterosuperior labrum",
+     "value": null,
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Partial-thickness fraying of the posterosuperior labrum."
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "Left shoulder arthroscopic rotator cuff repair (supraspinatus), double-row suture bridge technique",
+     "value": null,
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Left shoulder arthroscopic rotator cuff repair (supraspinatus), double-row suture bridge technique."
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "Arthroscopic subacromial decompression with acromioplasty",
+     "value": null,
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Arthroscopic subacromial decompression with acromioplasty."
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "Limited arthroscopic debridement of the labrum",
+     "value": null,
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Limited arthroscopic debridement of the labrum."
+    },
+    {
+     "page": 8,
+     "type": "incident",
+     "name": "incident",
+     "value": "Work-related full-thickness supraspinatus tear",
+     "date": null,
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "42 y/o man with a work-related full-thickness supraspinatus tear confirmed on MRI"
+    },
+    {
+     "page": 8,
+     "type": "record_ref",
+     "name": "MRI",
+     "value": "confirmed full-thickness supraspinatus tear",
+     "date": null,
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "work-related full-thickness supraspinatus tear confirmed on MRI"
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Pain and weakness",
+     "value": "persistent pain and weakness despite 7 weeks of activity modification and NSAIDs",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "persistent pain and weakness despite 7 weeks of activity modification and NSAIDs"
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "General endotracheal anesthesia",
+     "value": null,
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Anesthesia: General endotracheal anesthesia"
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "Ultrasound-guided left interscalene block",
+     "value": null,
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": null,
+     "negative": false,
+     "quote": "ultrasound-guided left interscalene block (Garrett Lomax, MD)"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Cefazolin",
+     "value": null,
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "med_status": "started",
+     "dose": "2 g IV before incision",
+     "quote": "Cefazolin 2 g IV was given before incision."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Exam under anesthesia",
+     "value": "full passive motion and a stable shoulder",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Exam under anesthesia showed full passive motion and a stable shoulder."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Glenohumeral cartilage",
+     "value": "intact",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Glenohumeral cartilage was intact."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Biceps tendon and anchor",
+     "value": "intact",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Biceps tendon and anchor were intact."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Posterosuperior labral fraying",
+     "value": "debrided with a shaver back to stable tissue",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Posterosuperior labral fraying was debrided with a shaver back to stable tissue."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Subscapularis",
+     "value": "intact",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Subscapularis was intact."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Supraspinatus tear",
+     "value": "full-thickness crescent-shaped tear measuring 1.7 cm anteroposterior with about 1 cm of retraction, tissue quality good",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "full-thickness crescent-shaped tear of the supraspinatus measuring 1.7 cm anteroposterior with about 1 cm of retraction"
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Type II acromion with anterior spur",
+     "value": "type II acromion with an anterior spur was present",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "A type II acromion with an anterior spur was present"
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Acromioplasty",
+     "value": "performed with a burr, converting it to a flat type I acromion",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "an acromioplasty was performed with a burr, converting it to a flat type I acromion"
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Coracoacromial ligament release",
+     "value": "released from the anterior acromion",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "The coracoacromial ligament was released from the anterior acromion."
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Greater tuberosity footprint decortication",
+     "value": "lightly decorticated",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "The greater tuberosity footprint was lightly decorticated."
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Rotator cuff repair with suture anchors",
+     "value": "Two 4.75 mm medial-row anchors with suture tape placed at articular margin, mattress pattern, tied; tapes crossed over tendon and secured to lateral row with two 4.75 mm knotless anchors; excellent footprint coverage, watertight with arm at side and in 30 deg abduction",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Two 4.75 mm medial-row anchors loaded with suture tape were placed at the articular margin."
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Portal closure",
+     "value": "closed with 3-0 nylon",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Portals were closed with 3-0 nylon."
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Abduction sling applied",
+     "value": "Sterile dressing and an abduction sling were applied",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Sterile dressing and an abduction sling were applied."
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "Estimated blood loss",
+     "value": "Minimal, less than 10 mL",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "ESTIMATED BLOOD LOSS: Minimal, less than 10 mL."
+    },
+    {
+     "page": 9,
+     "type": "other",
+     "name": "Specimens",
+     "value": "None",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "SPECIMENS: None."
+    },
+    {
+     "page": 9,
+     "type": "other",
+     "name": "Complications",
+     "value": "None",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "COMPLICATIONS: None."
+    },
+    {
+     "page": 9,
+     "type": "other",
+     "name": "Implants",
+     "value": "Four 4.75 mm suture anchors (2 medial, 2 lateral knotless)",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Four 4.75 mm suture anchors (2 medial, 2 lateral knotless)."
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "Discharge home from PACU",
+     "value": "Discharge home today from PACU when criteria met",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Discharge home today from PACU when criteria met."
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "Abduction sling",
+     "value": "at all times except hygiene and exercises x 6 weeks",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Abduction sling at all times except hygiene and exercises x 6 weeks."
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "Oxycodone-acetaminophen",
+     "value": null,
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "med_status": "started",
+     "dose": "5/325 mg, 1 to 2 tabs PO q6h PRN pain, disp 30",
+     "quote": "Oxycodone-acetaminophen 5/325 mg, 1 to 2 tabs PO q6h PRN pain, disp 30."
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "Ondansetron",
+     "value": null,
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "med_status": "started",
+     "dose": "4 mg ODT q8h PRN nausea, disp 10",
+     "quote": "Ondansetron 4 mg ODT q8h PRN nausea, disp 10."
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "Physical therapy",
+     "value": "Begin at about 2 weeks: passive ROM only for 6 weeks per rotator cuff repair protocol",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Begin physical therapy at about 2 weeks: passive ROM only for 6 weeks"
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "Post-op visit",
+     "value": "in 10 to 14 days",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Post-op visit in 10 to 14 days."
+    },
+    {
+     "page": 9,
+     "type": "function",
+     "name": "Work status",
+     "value": "Off work (temporary total disability) until re-evaluated by the surgeon",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "topic": "work_status",
+     "quote": "WORK STATUS: Off work (temporary total disability) until re-evaluated by the surgeon."
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Thickened bursa resection",
+     "value": "A thickened bursa was resected",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "A thickened bursa was resected."
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Repair integrity",
+     "value": "excellent footprint coverage and was watertight with the arm at the side and in 30 deg abduction",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "The repair had excellent footprint coverage and was watertight"
+    }
+   ]
+  },
+  "2e7602467a2b93dd": {
+   "pages": [
+    {
+     "page": 10,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "Physical Therapy Initial Evaluation",
+     "date_of_service": "2026-05-12",
+     "time_of_service": "16:30",
+     "event_kind": "therapy",
+     "author": "Joel Asante, PT, DPT",
+     "facility": "BRIGHTWATER PHYSICAL THERAPY"
+    },
+    {
+     "page": 11,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "Physical Therapy Progress Note",
+     "date_of_service": "2026-06-16",
+     "time_of_service": "17:05",
+     "event_kind": "therapy",
+     "author": "Joel Asante, PT, DPT",
+     "facility": "BRIGHTWATER PHYSICAL THERAPY"
+    },
+    {
+     "page": 12,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "Post-Operative Follow-Up",
+     "date_of_service": "2026-07-21",
+     "time_of_service": "16:48",
+     "event_kind": "office_visit",
+     "author": "Imogen Castellano, MD",
+     "facility": "HARBORLINE ORTHOPAEDICS"
+    }
+   ],
+   "facts": [
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "S/p left arthroscopic rotator cuff repair and subacromial decompression",
+     "value": "Z98.890, S46.012D",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Diagnosis: S/p left arthroscopic rotator cuff repair and subacromial decompression"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "5/10 at rest, worse at night",
+     "date": "2026-05-12",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Pain 5/10 at rest, worse at night"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "oxycodone",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": null,
+     "quote": "Stopped oxycodone 4 days ago"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "acetaminophen",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "med_status": "active",
+     "dose": null,
+     "quote": "using acetaminophen"
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "Work status",
+     "value": "currently off work per surgeon",
+     "date": "2026-05-12",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Currently off work per surgeon"
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "Goal",
+     "value": "return to warehouse work, lifting up to 50 lb and overhead stocking",
+     "date": "2026-05-12",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "Goal: return to warehouse work, lifting up to 50 lb and overhead stocking"
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "QuickDASH",
+     "value": "77.3 (disability)",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "QuickDASH 77.3 (disability)"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Incisions",
+     "value": "healed, no signs of infection",
+     "date": "2026-05-12",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": true,
+     "quote": "Incisions healed, no signs of infection"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "swelling",
+     "value": "Mild swelling lateral shoulder",
+     "date": "2026-05-12",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Mild swelling lateral shoulder"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "PROM left shoulder",
+     "value": "flexion 95 deg, scaption 90 deg, ER at 20 deg abduction 20 deg",
+     "date": "2026-05-12",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "PROM left shoulder: flexion 95 deg, scaption 90 deg"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "AROM",
+     "value": "not tested (protocol)",
+     "date": "2026-05-12",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": true,
+     "quote": "AROM: not tested (protocol)"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Elbow, wrist, hand AROM",
+     "value": "within normal limits",
+     "date": "2026-05-12",
+     "negative": true,
+     "quote": "Elbow, wrist, hand AROM within normal limits"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Grip strength right",
+     "value": "112 lb",
+     "date": "2026-05-12",
+     "side": "right",
+     "negative": false,
+     "quote": "Grip strength right 112 lb"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Grip strength left",
+     "value": "98 lb",
+     "date": "2026-05-12",
+     "side": "left",
+     "negative": false,
+     "quote": "left 98 lb"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Posture",
+     "value": "forward head, protracted scapulae",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Posture: forward head, protracted scapulae"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "PT frequency",
+     "value": "PT 2x/week x 8 weeks",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "PT 2x/week x 8 weeks"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "No active shoulder motion until 6 weeks post-op",
+     "value": "No active shoulder motion until 6 weeks post-op",
+     "date": "2026-05-12",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": true,
+     "quote": "No active shoulder motion until 6 weeks post-op"
+    },
+    {
+     "page": 10,
+     "type": "procedure",
+     "name": "PROM",
+     "value": "15 min",
+     "date": "2026-05-12",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "PROM 15 min"
+    },
+    {
+     "page": 10,
+     "type": "procedure",
+     "name": "therapeutic exercise",
+     "value": "15 min",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "therapeutic exercise 15 min"
+    },
+    {
+     "page": 10,
+     "type": "procedure",
+     "name": "cold pack",
+     "value": "10 min",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "cold pack 10 min"
+    },
+    {
+     "page": 11,
+     "type": "encounter",
+     "name": "Physical therapy progress note",
+     "value": "Visit 10 of 16",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "PHYSICAL THERAPY PROGRESS NOTE (Visit 10 of 16)"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "S/p left arthroscopic rotator cuff repair",
+     "value": null,
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Diagnosis: S/p left arthroscopic rotator cuff repair"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "4/10, mostly at end range and at night",
+     "date": "2026-06-16",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Pain 4/10, mostly at end range and at night"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Tingling in left ring and small fingers",
+     "value": "at night over the past week",
+     "date": "2026-06-16",
+     "side": "left",
+     "body_site": "hand",
+     "negative": false,
+     "quote": "tingling in the left ring and small fingers at night"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "QuickDASH",
+     "value": "52.3",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "QuickDASH 52.3"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "PROM left shoulder",
+     "value": "flexion 150 deg, abduction 130 deg, ER 50 deg, IR 45 deg",
+     "date": "2026-06-16",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "PROM left shoulder: flexion 150 deg, abduction 130 deg"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "AROM left shoulder",
+     "value": "flexion 120 deg, abduction 100 deg, ER 40 deg",
+     "date": "2026-06-16",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "AROM left shoulder: flexion 120 deg, abduction 100 deg"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Sensation light touch",
+     "value": "intact today",
+     "date": "2026-06-16",
+     "side": "left",
+     "negative": true,
+     "quote": "Sensation light touch intact today"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Tinel at cubital tunnel",
+     "value": "negative",
+     "date": "2026-06-16",
+     "side": "left",
+     "body_site": "elbow",
+     "negative": true,
+     "quote": "Tinel at cubital tunnel negative"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Reduce to 1x/week",
+     "value": "to spread the 6 remaining authorized visits",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "Reduce to 1x/week to spread the 6 remaining"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Light isometrics at 8 weeks per protocol",
+     "value": "Light isometrics at 8 weeks per protocol",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "Light isometrics at 8 weeks per protocol"
+    },
+    {
+     "page": 12,
+     "type": "encounter",
+     "name": "Post-operative follow-up visit",
+     "value": "12 weeks s/p left arthroscopic rotator cuff repair",
+     "date": "2026-07-21",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "12 weeks s/p left arthroscopic rotator cuff repair"
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "3/10, mostly with reaching",
+     "date": "2026-07-21",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Pain 3/10, mostly with reaching"
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "Sleeping",
+     "value": "Sleeping better",
+     "date": "2026-07-21",
+     "negative": false,
+     "quote": "Sleeping better"
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "Tingling in left ring and small fingers",
+     "value": "Tingling has mostly resolved",
+     "date": "2026-07-21",
+     "side": "left",
+     "body_site": "hand",
+     "negative": false,
+     "quote": "Tingling has mostly resolved"
+    },
+    {
+     "page": 12,
+     "type": "record_ref",
+     "name": "EMG/NCS",
+     "value": "normal per the neurology report from Summit Ridge Neurology: no cervical radiculopathy, no ulnar neuropathy at the elbow",
+     "date": "2026-07-15",
+     "negative": true,
+     "quote": "EMG/NCS on 07/15/2026 was normal per the neurology report"
+    },
+    {
+     "page": 12,
+     "type": "record_ref",
+     "name": "Neurology referral",
+     "value": "referred him to neurology",
+     "date": null,
+     "negative": false,
+     "quote": "we referred him to neurology"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Incisions",
+     "value": "well healed",
+     "date": "2026-07-21",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Incisions well healed"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Left shoulder AROM",
+     "value": "flexion 150 deg, abduction 140 deg, ER 55 deg, IR to L1",
+     "date": "2026-07-21",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Left shoulder AROM flexion 150 deg, abduction 140 deg"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Supraspinatus strength",
+     "value": "4/5",
+     "date": "2026-07-21",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Supraspinatus 4/5"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "ER strength",
+     "value": "4+/5",
+     "date": "2026-07-21",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "ER 4+/5"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Drop arm test",
+     "value": "Negative",
+     "date": "2026-07-21",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": true,
+     "quote": "Negative drop arm"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Neurovascular status",
+     "value": "intact, sensation intact in ulnar distribution",
+     "date": "2026-07-21",
+     "negative": true,
+     "quote": "Neurovascularly intact, sensation intact in ulnar"
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Transient ulnar-sided paresthesias",
+     "value": "resolved, normal EMG/NCS per outside report",
+     "date": "2026-07-21",
+     "side": "left",
+     "negative": false,
+     "quote": "Transient ulnar-sided paresthesias, resolved"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Continue PT, begin strengthening phase",
+     "value": "Request 12 more PT visits from Ironwood Mutual",
+     "date": "2026-07-21",
+     "negative": false,
+     "quote": "Continue PT, begin strengthening phase"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Return in 6 weeks",
+     "value": "Return in 6 weeks",
+     "date": "2026-07-21",
+     "negative": false,
+     "quote": "Return in 6 weeks"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "FCE",
+     "value": "Will consider FCE once strengthening is complete",
+     "date": "2026-07-21",
+     "negative": false,
+     "quote": "Will consider FCE once strengthening is complete"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Work status",
+     "value": "Return to modified duty",
+     "date": "2026-07-21",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Return to modified duty"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Lifting restriction",
+     "value": "No lifting over 10 lb with the left arm",
+     "date": "2026-07-21",
+     "side": "left",
+     "negative": true,
+     "topic": "lifting",
+     "quote": "No lifting over 10 lb with the left arm"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Overhead work restriction",
+     "value": "No overhead work with the left arm",
+     "date": "2026-07-21",
+     "side": "left",
+     "negative": true,
+     "topic": "other",
+     "quote": "No overhead work with the left arm"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Pallet jack operation restriction",
+     "value": "No pallet jack operation",
+     "date": "2026-07-21",
+     "negative": true,
+     "topic": "other",
+     "quote": "No pallet jack operation"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Right arm unrestricted",
+     "value": "Right arm unrestricted",
+     "date": "2026-07-21",
+     "side": "right",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Right arm unrestricted"
+    }
+   ]
+  },
+  "078bc5b3c71092f7": {
+   "pages": [
+    {
+     "page": 13,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "Physical Therapy Discharge Summary",
+     "date_of_service": "2026-07-28",
+     "time_of_service": null,
+     "event_kind": "therapy",
+     "author": "Joel Asante, PT, DPT",
+     "facility": "Brightwater Physical Therapy"
+    },
+    {
+     "page": 14,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "Functional Capacity Evaluation",
+     "date_of_service": "2026-10-13",
+     "time_of_service": null,
+     "event_kind": "evaluation",
+     "author": "Lauren Pike, OTR/L, CEAS",
+     "facility": "Keystone Work Rehab"
+    }
+   ],
+   "facts": [
+    {
+     "page": 13,
+     "type": "encounter",
+     "name": "Physical therapy discharge visit (Visit 16 of 16)",
+     "value": "All 16 authorized visits used",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "PHYSICAL THERAPY DISCHARGE SUMMARY (Visit 16 of 16)"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "S/p left arthroscopic rotator cuff repair",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Diagnosis: S/p left arthroscopic rotator cuff repair"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Request for 12 more PT visits",
+     "value": "Sent to Ironwood Mutual Insurance Co.; no approval received as of today",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "Request for 12 more visits was sent to Ironwood Mutual Insurance Co."
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Discharged to home exercise program",
+     "value": "Will resume if more visits are approved",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "Patient discharged to home exercise program."
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "2/10",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "Pain 2/10."
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Work status",
+     "value": "Back at work on modified duty, doing returns and labeling",
+     "date": "2026-07-28",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Back at work on modified duty, doing returns and labeling."
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Trouble reaching to high shelves",
+     "value": null,
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "Has trouble with reaching to high shelves"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Trouble carrying more than a few pounds with left arm",
+     "value": null,
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "carrying more than a few pounds with the left arm"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Tingling",
+     "value": null,
+     "date": "2026-07-28",
+     "negative": true,
+     "quote": "No tingling."
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "QuickDASH",
+     "value": "34.1 (was 77.3 at initial evaluation)",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "QuickDASH 34.1 (was 77.3 at initial evaluation)."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "AROM left shoulder flexion",
+     "value": "155 deg",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "AROM left shoulder: flexion 155 deg"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "AROM left shoulder abduction",
+     "value": "145 deg",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "abduction 145 deg"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "AROM left shoulder external rotation",
+     "value": "60 deg",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "ER 60 deg"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "AROM left shoulder internal rotation",
+     "value": "to T12",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "IR to T12."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "MMT left shoulder flexion",
+     "value": "4/5",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "flexion 4/5"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "MMT left shoulder abduction",
+     "value": "4-/5",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "abduction 4-/5"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "MMT left shoulder external rotation",
+     "value": "4/5",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "ER 4/5"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "MMT left shoulder internal rotation",
+     "value": "5/5",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "IR 5/5."
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Lift test waist to shoulder",
+     "value": "10 lb x 5 with good form, mild pain",
+     "date": "2026-07-28",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "Lift test: waist to shoulder 10 lb x 5 with good form, mild pain."
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Goal: Independent with home program",
+     "value": "met",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "Independent with home program: met."
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Goal: AROM flexion 150 deg or more",
+     "value": "met",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "AROM flexion 150 deg or more: met."
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Goal: Lift 25 lb to shoulder height",
+     "value": "not met",
+     "date": "2026-07-28",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "Lift 25 lb to shoulder height: not met."
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Goal: Return to full duty",
+     "value": "not met",
+     "date": "2026-07-28",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Return to full duty: not met."
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Home exercise program with band strengthening",
+     "value": "ER, IR, rows, scaption to 90 deg",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "home exercise program with band strengthening (ER, IR, rows, scaption to 90 deg)"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Recommend further skilled PT or work conditioning program",
+     "value": "if authorized",
+     "date": "2026-07-28",
+     "negative": false,
+     "quote": "Recommend further skilled PT or a work conditioning program if authorized."
+    },
+    {
+     "page": 14,
+     "type": "encounter",
+     "name": "Functional Capacity Evaluation",
+     "value": null,
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "FUNCTIONAL CAPACITY EVALUATION"
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "S/p left arthroscopic rotator cuff repair",
+     "value": null,
+     "date": "2026-04-28",
+     "negative": false,
+     "quote": "Left arthroscopic rotator cuff repair on 04/28/2026."
+    },
+    {
+     "page": 14,
+     "type": "record_ref",
+     "name": "16 PT visits completed",
+     "value": "no therapy since discharge from PT",
+     "date": null,
+     "negative": false,
+     "quote": "Completed 16 PT visits; no therapy since discharge from PT."
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Home exercises",
+     "value": "3 to 4 times a week",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "Doing home exercises 3 to 4 times a week."
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Work status",
+     "value": "Working modified duty",
+     "date": "2026-10-13",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Working modified duty."
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "3/10 at the start of testing",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "Pain 3/10 at the start of testing."
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "QuickDASH",
+     "value": "29.5",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "QuickDASH 29.5."
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "FCE validity criteria",
+     "value": "46 of 50 met",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "46 of 50 validity criteria met."
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Floor to waist lift (occasional)",
+     "value": "50 lb",
+     "date": "2026-10-13",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "Floor to waist lift (occasional): 50 lb"
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Waist to shoulder lift (occasional)",
+     "value": "35 lb",
+     "date": "2026-10-13",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "Waist to shoulder lift (occasional): 35 lb"
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Shoulder to overhead lift (occasional)",
+     "value": "15 lb, limited by left shoulder pain and substitution",
+     "date": "2026-10-13",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "Shoulder to overhead lift (occasional): 15 lb"
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Two-hand carry 50 ft (occasional)",
+     "value": "45 lb",
+     "date": "2026-10-13",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "Two-hand carry 50 ft (occasional): 45 lb"
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Push / pull cart (dynamic force)",
+     "value": "70 lb / 65 lb",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "Push / pull cart (dynamic force): 70 lb / 65 lb"
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Sustained overhead reach left",
+     "value": "tolerated 2 minutes, then stopped for fatigue",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "Sustained overhead reach, left: tolerated 2 minutes"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Grip strength Jamar position 2 right",
+     "value": "118 lb",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "Grip (Jamar, position 2): right 118 lb"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Grip strength Jamar position 2 left",
+     "value": "104 lb",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "left 104 lb"
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Current physical demand level",
+     "value": "Works safely at the MEDIUM physical demand level",
+     "date": "2026-10-13",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "currently works safely at the MEDIUM physical demand level."
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Job demand level",
+     "value": "Job is rated HEAVY",
+     "date": "2026-10-13",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "His job is rated HEAVY."
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Overhead lifting job demand",
+     "value": "Does not meet job demands for overhead lifting (job requires 35 lb overhead occasionally)",
+     "date": "2026-10-13",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "does not meet the job demands for overhead lifting"
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Sustained overhead stocking left arm",
+     "value": "Does not meet job demands for sustained overhead stocking with left arm",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "sustained overhead stocking with the left arm."
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Restrictions as tested",
+     "value": null,
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "Restrictions as tested."
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Work conditioning program",
+     "value": "4 week work conditioning program may improve overhead capacity",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "A 4 week work conditioning program may improve overhead capacity."
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Final restrictions per treating surgeon",
+     "value": null,
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "Final restrictions per treating surgeon."
+    }
+   ]
+  },
+  "33a454bd4c528101": {
+   "pages": [
+    {
+     "page": 15,
+     "patient_name": "Trevor Lindqvist",
+     "dob": "1983-07-09",
+     "document_type": "Maximum Medical Improvement Evaluation and Impairment Rating",
+     "date_of_service": "2026-10-27",
+     "time_of_service": null,
+     "event_kind": "evaluation",
+     "author": "Imogen Castellano, MD",
+     "facility": "Harborline Orthopaedics"
+    }
+   ],
+   "facts": [
+    {
+     "page": 15,
+     "type": "encounter",
+     "name": "Maximum Medical Improvement Evaluation and Impairment Rating",
+     "value": "6 months after left arthroscopic rotator cuff repair",
+     "date": "2026-10-27",
+     "negative": false,
+     "quote": "6 months after left arthroscopic rotator cuff repair"
+    },
+    {
+     "page": 15,
+     "type": "incident",
+     "name": "incident",
+     "value": "Date of injury: 03/09/2026",
+     "date": "2026-03-09",
+     "negative": false,
+     "quote": "Date of injury: 03/09/2026"
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "Left full-thickness supraspinatus tear",
+     "value": "s/p arthroscopic rotator cuff repair and subacromial decompression",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Left full-thickness supraspinatus tear, s/p arthroscopic rotator cuff repair and subacromial decompression"
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "Maximum medical improvement",
+     "value": "Reached MMI as of today. Further improvement is not expected with treatment.",
+     "date": "2026-10-27",
+     "negative": false,
+     "quote": "He has reached maximum medical improvement (MMI) as of today"
+    },
+    {
+     "page": 15,
+     "type": "symptom",
+     "name": "Pain with overhead reaching",
+     "value": "2/10",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Pain 2/10 with overhead reaching, none at rest"
+    },
+    {
+     "page": 15,
+     "type": "symptom",
+     "name": "Pain at rest",
+     "value": null,
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": true,
+     "quote": "Pain 2/10 with overhead reaching, none at rest"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "QuickDASH",
+     "value": "27.3",
+     "date": "2026-10-27",
+     "negative": false,
+     "quote": "QuickDASH today 27.3"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "FCE",
+     "value": "medium physical demand level",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "FCE 10/13/2026 placed him at the medium physical demand level"
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Left shoulder AROM flexion",
+     "value": "160 deg",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Left shoulder AROM flexion 160 deg"
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Left shoulder AROM abduction",
+     "value": "150 deg",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "abduction 150 deg"
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Left shoulder AROM ER",
+     "value": "65 deg",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "ER 65 deg"
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Left shoulder AROM IR",
+     "value": "to T10",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "IR to T10"
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Strength supraspinatus",
+     "value": "4+/5",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Strength: supraspinatus 4+/5"
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Strength ER",
+     "value": "4+/5",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "ER 4+/5"
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Strength IR",
+     "value": "5/5",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "IR 5/5"
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Drop arm test",
+     "value": null,
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": true,
+     "quote": "Negative drop arm"
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Hawkins test",
+     "value": "Mild pain",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Mild pain with Hawkins"
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Neurovascular exam",
+     "value": "intact",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Neurovascularly intact"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Impairment rating",
+     "value": "5% upper extremity impairment, converts to 3% whole person impairment. Class 1, default grade C.",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "5% upper extremity impairment, which converts to 3% whole person impairment"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Lifting restriction above shoulder height",
+     "value": "No lifting over 15 lb above shoulder height with the left arm",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "No lifting over 15 lb above shoulder height with the left arm"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Overhead work restriction",
+     "value": "No repetitive or sustained overhead work with the left arm (no more than occasional)",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "topic": "other",
+     "quote": "No repetitive or sustained overhead work with the left arm"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Lifting restriction floor to waist",
+     "value": "Lifting floor to waist up to 50 lb occasionally",
+     "date": "2026-10-27",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "Lifting floor to waist up to 50 lb occasionally"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Work status",
+     "value": "Return to work with permanent restrictions",
+     "date": "2026-10-27",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Return to work with the permanent restrictions above"
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Home exercise program",
+     "value": null,
+     "date": "2026-10-27",
+     "negative": false,
+     "quote": "Home exercise program"
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Follow up",
+     "value": "Follow up as needed",
+     "date": "2026-10-27",
+     "negative": false,
+     "quote": "Follow up as needed"
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Subacromial injection",
+     "value": "may need for flare-ups",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "may need a subacromial injection for flare-ups"
+    },
+    {
+     "page": 15,
+     "type": "procedure",
+     "name": "Arthroscopic rotator cuff repair",
+     "value": "s/p arthroscopic rotator cuff repair",
+     "date": "2026-04-27",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "6 months after left arthroscopic rotator cuff repair"
+    },
+    {
+     "page": 15,
+     "type": "procedure",
+     "name": "Subacromial decompression",
+     "value": "s/p subacromial decompression",
+     "date": null,
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "s/p arthroscopic rotator cuff repair and subacromial decompression"
+    },
+    {
+     "page": 15,
+     "type": "symptom",
+     "name": "Physical therapy",
+     "value": "No more PT was approved after July",
+     "date": null,
+     "negative": true,
+     "quote": "No more PT was approved after July"
+    }
+   ]
+  }
+ },
+ "summaries": {
+  "workers_comp": {
+   "overview": [
+    {
+     "text": "Records cover 2021-08-17 through 2026-10-27.",
+     "facts": [
+      "F1",
+      "F296"
+     ]
+    },
+    {
+     "text": "In 2021 the patient was seen for right shoulder pain that began after helping his brother move furniture; he had no prior shoulder problems, no work injury was reported, and he was given no work restrictions.",
+     "facts": [
+      "F2",
+      "F3",
+      "F5",
+      "F6",
+      "F32"
+     ]
+    },
+    {
+     "text": "On 2026-03-09 he sustained a work-related left shoulder injury; the initial evaluation states he was pulling a loaded pallet jack up a dock ramp when a wheel caught, jerking his left arm backward with a pop and immediate pain, while a separate account states he was lifting a 35 lb box onto an overhead shelf when he felt a pop and sharp pain. See conflict C4.",
+     "facts": [
+      "F34",
+      "F82",
+      "F64"
+     ]
+    },
+    {
+     "text": "X-ray showed no fracture or dislocation but mild AC joint degenerative change; at follow-up persistent weakness and a positive drop arm test prompted MRI, which demonstrated a full-thickness supraspinatus tendon tear.",
+     "facts": [
+      "F63",
+      "F77",
+      "F101",
+      "F114",
+      "F119"
+     ]
+    },
+    {
+     "text": "He underwent arthroscopic rotator cuff repair with subacromial decompression on 2026-04-28, followed by physical therapy; he returned to modified duty with restrictions.",
+     "facts": [
+      "F160",
+      "F161",
+      "F243",
+      "F244"
+     ]
+    },
+    {
+     "text": "At MMI on 2026-10-27 he had 5% upper extremity impairment (3% whole person), pain 2/10 with overhead reaching and none at rest, and permanent restrictions including no lifting over 15 lb above shoulder height and no repetitive or sustained overhead work with the left arm.",
+     "facts": [
+      "F298",
+      "F299",
+      "F300",
+      "F312",
+      "F313",
+      "F314",
+      "F316"
+     ]
+    }
+   ],
+   "rows": [
+    {
+     "row": "E1",
+     "sentences": [
+      {
+       "text": "Right shoulder pain 5/10 for 5 days, worse reaching up and behind his back, began after helping his brother move furniture; no numbness or tingling, no prior shoulder problems, no work injury reported.",
+       "facts": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+       ]
+      },
+      {
+       "text": "Exam showed tenderness over the anterior deltoid and bicipital groove, full AROM with pain at end range, Hawkins mildly positive, Neer and Speed's negative; no sign of rotator cuff tear.",
+       "facts": [
+        "F18",
+        "F19",
+        "F22",
+        "F21",
+        "F23",
+        "F28"
+       ]
+      },
+      {
+       "text": "Diagnosed with right shoulder strain (S46.911A); started ibuprofen 600 mg PO TID x 10 days, ice, and home exercises; no work restrictions; return in 3 weeks if not improved.",
+       "facts": [
+        "F27",
+        "F29",
+        "F30",
+        "F31",
+        "F32",
+        "F33"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E2",
+     "sentences": [
+      {
+       "text": "Patient reports he was pulling a loaded pallet jack up the dock ramp when one wheel caught on the ramp lip, jerking his left arm backward; he felt a pop in the left shoulder with immediate pain rated 7/10, worse lifting the arm out to the side, with some aching into the upper arm. See conflict C4.",
+       "facts": [
+        "F34",
+        "F35",
+        "F36"
+       ]
+      },
+      {
+       "text": "Exam showed tenderness over the greater tuberosity and anterolateral acromion, AROM flexion 95 deg, abduction 80 deg, ER 40 deg limited by pain, supraspinatus 4-/5 with pain, ER 4/5, Hawkins and Neer positive, drop arm equivocal; x-ray preliminary read showed no fracture or dislocation.",
+       "facts": [
+        "F47",
+        "F48",
+        "F49",
+        "F50",
+        "F52",
+        "F53",
+        "F54",
+        "F55",
+        "F56",
+        "F63"
+       ]
+      },
+      {
+       "text": "Diagnosed with work-related left shoulder strain with rotator cuff tear to rule out; started naproxen 500 mg PO BID x 14 days, ice, sling for comfort; modified duty effective immediately with no lifting over 10 lb, no overhead reaching, and no pushing or pulling pallet jacks or carts with the left arm; right arm unrestricted; recheck in 2 weeks with MRI if weakness persists.",
+       "facts": [
+        "F64",
+        "F65",
+        "F66",
+        "F67",
+        "F68",
+        "F69",
+        "F70",
+        "F71",
+        "F72",
+        "F73",
+        "F74"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E3",
+     "sentences": [
+      {
+       "text": "XR left shoulder 3 views showed no acute fracture or dislocation, humeral head centered on the glenoid, acromiohumeral interval normal at 9 mm, mild acromioclavicular joint degenerative change, and type II acromion.",
+       "facts": [
+        "F75",
+        "F77",
+        "F78"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E4",
+     "sentences": [
+      {
+       "text": "2-week follow-up of the left shoulder injury from 03/09/2026; pain 6/10 worse at night and with reaching, cannot sleep on the left side, feels the arm is weak lifting it out to the side; taking naproxen 500 mg BID with partial relief; working modified duty on the returns desk, employer is following restrictions.",
+       "facts": [
+        "F89",
+        "F90",
+        "F91",
+        "F92",
+        "F94",
+        "F93"
+       ]
+      },
+      {
+       "text": "AROM flexion 100 deg, abduction 80 deg, ER 40 deg; PROM flexion 155 deg; empty can 3+/5 with pain, ER 4-/5, drop arm positive, Hawkins positive; concerning for full-thickness rotator cuff tear.",
+       "facts": [
+        "F95",
+        "F96",
+        "F97",
+        "F98",
+        "F99",
+        "F100",
+        "F101",
+        "F102",
+        "F105"
+       ]
+      },
+      {
+       "text": "MRI left shoulder without contrast authorized by Ironwood Mutual (No. IM-44017); referral to orthopedics Dr. Castellano; started acetaminophen 1,000 mg PO q8h PRN; continue modified duty with no lifting over 10 lb, no overhead work, and no pallet jack or cart operation with the left arm.",
+       "facts": [
+        "F106",
+        "F107",
+        "F108",
+        "F110",
+        "F111",
+        "F112",
+        "F113"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E5",
+     "sentences": [
+      {
+       "text": "MRI left shoulder without contrast showed full-thickness tear of the supraspinatus tendon at the footprint, 1.6 cm anteroposterior with 1.0 cm medial retraction, mild fatty infiltration (Goutallier grade 1), mild infraspinatus tendinosis; subscapularis and teres minor intact, long head of biceps intact, no discrete labral tear, no fracture.",
+       "facts": [
+        "F114",
+        "F115",
+        "F116",
+        "F117",
+        "F118",
+        "F120"
+       ]
+      },
+      {
+       "text": "Diagnoses: full-thickness supraspinatus tendon tear 1.6 cm AP with 1.0 cm retraction favoring an acute tear on mild underlying tendinosis, mild infraspinatus tendinosis, mild AC joint arthropathy with type II acromion, and greater tuberosity marrow edema without fracture.",
+       "facts": [
+        "F119",
+        "F120",
+        "F121",
+        "F122"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E6",
+     "sentences": [
+      {
+       "text": "New patient consultation for left shoulder pain 6/10, constant ache in the lateral shoulder, night pain, weakness lifting the arm; QuickDASH 63.6; has been on modified duty; right shoulder strain in 2021 resolved without injections or PT, no prior left shoulder problems, no surgeries, nonsmoker.",
+       "facts": [
+        "F124",
+        "F125",
+        "F126",
+        "F127",
+        "F128",
+        "F129",
+        "F130",
+        "F131",
+        "F132"
+       ]
+      },
+      {
+       "text": "Exam showed mild supraspinatus fossa fullness without atrophy, tenderness at greater tuberosity, AROM flexion 110 deg, abduction 90 deg, ER 45 deg, IR to L3, PROM full, Jobe 3+/5 with pain, ER 4/5, drop arm positive, Speed's negative.",
+       "facts": [
+        "F136",
+        "F137",
+        "F138",
+        "F139",
+        "F140",
+        "F141",
+        "F142",
+        "F143",
+        "F144",
+        "F146"
+       ]
+      },
+      {
+       "text": "Diagnosed with traumatic full-thickness supraspinatus tear left shoulder (M75.122 / S46.012A), work related; pre-op labs per surgery center protocol; modified duty until surgery with no lifting over 5 lb, no overhead use, and no pallet jack operation with the left arm.",
+       "facts": [
+        "F150",
+        "F151",
+        "F152",
+        "F153",
+        "F154"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E7",
+     "sentences": [
+      {
+       "text": "Preoperative diagnosis: full-thickness rotator cuff tear, left shoulder; arthroscopic rotator cuff repair (supraspinatus, double-row suture bridge), subacromial decompression with acromioplasty, limited labral debridement, and thickened bursa resection performed under general endotracheal anesthesia with ultrasound-guided left interscalene block; Cefazolin 2 g IV started before incision.",
+       "facts": [
+        "F156",
+        "F160",
+        "F161",
+        "F162",
+        "F193",
+        "F166",
+        "F167",
+        "F168"
+       ]
+      },
+      {
+       "text": "Findings: full-thickness crescent-shaped supraspinatus tear 1.7 cm anteroposterior with about 1 cm retraction, good tissue quality; type II acromion with anterior spur converted to flat type I; coracoacromial ligament released from the anterior acromion; greater tuberosity footprint lightly decorticated; posterosuperior labral fraying debrided to stable tissue; repair with two 4.75 mm medial-row anchors with suture tape in mattress pattern, tapes crossed over tendon and secured to lateral row with two 4.75 mm knotless anchors, excellent footprint coverage and watertight; no complications, no specimens.",
+       "facts": [
+        "F157",
+        "F158",
+        "F159",
+        "F174",
+        "F175",
+        "F176",
+        "F177",
+        "F178",
+        "F179",
+        "F172",
+        "F194",
+        "F183"
+       ]
+      },
+      {
+       "text": "Portals closed with 3-0 nylon; sterile dressing and abduction sling applied; abduction sling at all times except hygiene and exercises x 6 weeks; begin PT at about 2 weeks with passive ROM only for 6 weeks; post-op visit in 10 to 14 days; started oxycodone-acetaminophen 5/325 mg 1 to 2 tabs PO q6h PRN (disp 30) and ondansetron 4 mg ODT q8h PRN (disp 10); off work (temporary total disability) until re-evaluated by the surgeon.",
+       "facts": [
+        "F180",
+        "F181",
+        "F187",
+        "F190",
+        "F191",
+        "F188",
+        "F189",
+        "F192"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E8",
+     "sentences": [
+      {
+       "text": "Initial PT evaluation; pain 5/10 at rest worse at night; stopped oxycodone 4 days ago, using acetaminophen; currently off work per surgeon; QuickDASH 77.3; goal is return to warehouse work lifting up to 50 lb and overhead stocking.",
+       "facts": [
+        "F197",
+        "F198",
+        "F199",
+        "F200",
+        "F202",
+        "F201"
+       ]
+      },
+      {
+       "text": "Incisions healed with no signs of infection, mild lateral shoulder swelling; PROM flexion 95 deg, scaption 90 deg, ER at 20 deg abduction 20 deg; AROM not tested per protocol; grip strength right 112 lb, left 98 lb.",
+       "facts": [
+        "F203",
+        "F204",
+        "F205",
+        "F206",
+        "F208",
+        "F209"
+       ]
+      },
+      {
+       "text": "PT 2x/week x 8 weeks; no active shoulder motion until 6 weeks post-op; treatment included PROM 15 min, therapeutic exercise 15 min, cold pack 10 min.",
+       "facts": [
+        "F211",
+        "F212",
+        "F213",
+        "F214",
+        "F215"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E9",
+     "sentences": [
+      {
+       "text": "PT progress note, visit 10 of 16; pain 4/10 mostly at end range and at night; reports tingling in left ring and small fingers at night over the past week; QuickDASH 52.3.",
+       "facts": [
+        "F216",
+        "F217",
+        "F218",
+        "F219",
+        "F220"
+       ]
+      },
+      {
+       "text": "PROM flexion 150 deg, abduction 130 deg, ER 50 deg, IR 45 deg; AROM flexion 120 deg, abduction 100 deg, ER 40 deg; sensation intact, Tinel at cubital tunnel negative.",
+       "facts": [
+        "F221",
+        "F222",
+        "F223",
+        "F224"
+       ]
+      },
+      {
+       "text": "Reduce to 1x/week to spread 6 remaining authorized visits; light isometrics at 8 weeks per protocol.",
+       "facts": [
+        "F225",
+        "F226"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E10",
+     "sentences": [
+      {
+       "text": "12-week post-op follow-up; pain 3/10 mostly with reaching, sleeping better, tingling in left ring and small fingers mostly resolved; AROM flexion 150 deg, abduction 140 deg, ER 55 deg, IR to L1; supraspinatus 4/5, ER 4+/5, drop arm negative; neurovascularly intact with sensation intact in ulnar distribution.",
+       "facts": [
+        "F228",
+        "F229",
+        "F230",
+        "F231",
+        "F234",
+        "F235",
+        "F236",
+        "F237",
+        "F238"
+       ]
+      },
+      {
+       "text": "Transient ulnar-sided paresthesias resolved with normal EMG/NCS per outside report; continue PT and begin strengthening phase with 12 more visits requested from Ironwood Mutual; will consider FCE once strengthening is complete; return in 6 weeks.",
+       "facts": [
+        "F239",
+        "F240",
+        "F241",
+        "F242"
+       ]
+      },
+      {
+       "text": "Return to modified duty with no lifting over 10 lb, no overhead work, and no pallet jack operation with the left arm; right arm unrestricted.",
+       "facts": [
+        "F243",
+        "F244",
+        "F245",
+        "F246",
+        "F247"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E11",
+     "sentences": [
+      {
+       "text": "PT discharge summary, visit 16 of 16; all authorized visits used; pain 2/10; no tingling; QuickDASH 34.1 (was 77.3 at initial evaluation); back at work on modified duty doing returns and labeling; has trouble reaching to high shelves and carrying more than a few pounds with the left arm.",
+       "facts": [
+        "F248",
+        "F249",
+        "F252",
+        "F256",
+        "F257",
+        "F253",
+        "F254",
+        "F255"
+       ]
+      },
+      {
+       "text": "AROM flexion 155 deg, abduction 145 deg, ER 60 deg, IR to T12; MMT flexion 4/5, abduction 4-/5, ER 4/5; lift test waist to shoulder 10 lb x 5 with good form and mild pain; goals met for independent home program and AROM flexion 150 deg or more; goal to lift 25 lb to shoulder height not met; goal to return to full duty not met.",
+       "facts": [
+        "F258",
+        "F259",
+        "F260",
+        "F261",
+        "F262",
+        "F263",
+        "F264",
+        "F266",
+        "F267",
+        "F268",
+        "F269",
+        "F270"
+       ]
+      },
+      {
+       "text": "Request for 12 more PT visits sent to Ironwood Mutual with no approval received; discharged to home exercise program with band strengthening; recommend further skilled PT or work conditioning program if authorized.",
+       "facts": [
+        "F250",
+        "F251",
+        "F271",
+        "F272"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E12",
+     "sentences": [
+      {
+       "text": "FCE with 46 of 50 validity criteria met; pain 3/10 at start of testing; QuickDASH 29.5; working modified duty; doing home exercises 3 to 4 times a week.",
+       "facts": [
+        "F273",
+        "F275",
+        "F276",
+        "F277",
+        "F278",
+        "F279"
+       ]
+      },
+      {
+       "text": "Floor to waist lift 50 lb, waist to shoulder lift 35 lb, shoulder to overhead lift 15 lb limited by left shoulder pain and substitution, two-hand carry 50 ft 45 lb, push/pull cart 70 lb / 65 lb; sustained overhead reach left tolerated 2 minutes then stopped for fatigue; grip right 118 lb, left 104 lb.",
+       "facts": [
+        "F280",
+        "F281",
+        "F282",
+        "F283",
+        "F284",
+        "F285",
+        "F286",
+        "F287"
+       ]
+      },
+      {
+       "text": "Currently works safely at the MEDIUM physical demand level; job is rated HEAVY; does not meet job demands for overhead lifting (job requires 35 lb overhead occasionally) or sustained overhead stocking with the left arm; restrictions as tested; 4-week work conditioning program may improve overhead capacity; final restrictions per treating surgeon.",
+       "facts": [
+        "F288",
+        "F289",
+        "F290",
+        "F291",
+        "F292",
+        "F293",
+        "F294"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E13",
+     "sentences": [
+      {
+       "text": "MMI evaluation 6 months after left arthroscopic rotator cuff repair and subacromial decompression; s/p arthroscopic rotator cuff repair and s/p subacromial decompression; reached MMI as of today, further improvement not expected; pain 2/10 with overhead reaching, none at rest; QuickDASH 27.3; no more PT approved after July.",
+       "facts": [
+        "F296",
+        "F297",
+        "F320",
+        "F321",
+        "F298",
+        "F299",
+        "F300",
+        "F301",
+        "F322"
+       ]
+      },
+      {
+       "text": "AROM flexion 160 deg, abduction 150 deg, ER 65 deg, IR to T10; supraspinatus 4+/5, ER 4+/5, drop arm negative, Hawkins mild pain; impairment rating 5% upper extremity converting to 3% whole person (Class 1, default grade C).",
+       "facts": [
+        "F302",
+        "F303",
+        "F304",
+        "F305",
+        "F306",
+        "F307",
+        "F309",
+        "F310",
+        "F312"
+       ]
+      },
+      {
+       "text": "Return to work with permanent restrictions: no lifting over 15 lb above shoulder height, no repetitive or sustained overhead work with the left arm (no more than occasional), lifting floor to waist up to 50 lb occasionally; home exercise program; follow up as needed; may need subacromial injection for flare-ups.",
+       "facts": [
+        "F313",
+        "F314",
+        "F315",
+        "F316",
+        "F317",
+        "F318",
+        "F319"
+       ]
+      }
+     ]
+    }
+   ],
+   "disagreements": [
+    {
+     "facts": [
+      "F34",
+      "F82"
+     ],
+     "about": "how",
+     "text": "pulling a loaded pallet jack up the dock ramp vs lifting a box onto an overhead shelf"
+    }
+   ]
+  }
+ }
+}

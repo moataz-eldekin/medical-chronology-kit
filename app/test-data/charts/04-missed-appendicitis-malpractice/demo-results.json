@@ -1,0 +1,4140 @@
+{
+ "chunks": {
+  "b7fed02136c7acd6": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Lucia Marchetti",
+     "dob": "1997-03-02",
+     "document_type": "Certification of Medical Records",
+     "date_of_service": "2026-11-20",
+     "time_of_service": null,
+     "event_kind": "not_medical",
+     "author": "Denise Whitaker, RHIA",
+     "facility": "Cedar Hollow Regional Medical Center"
+    },
+    {
+     "page": 2,
+     "patient_name": "Lucia Marchetti",
+     "dob": "1997-03-02",
+     "document_type": "Emergency Department Physician Note",
+     "date_of_service": "2026-08-14",
+     "time_of_service": "21:14",
+     "event_kind": "emergency",
+     "author": "Neil Hartsell, MD",
+     "facility": "Cedar Hollow Regional Medical Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 1,
+     "type": "other",
+     "name": "Records request",
+     "value": "Your request dated: 11/09/2026 (signed patient authorization on file)",
+     "date": "2026-11-09",
+     "negative": false,
+     "quote": "Your request dated: 11/09/2026 (signed patient authorization on file)"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Emergency Department records (two visits), including physician addenda",
+     "value": "enclosed 14 pages are true and complete copies",
+     "date": null,
+     "negative": false,
+     "quote": "Emergency Department records (two visits), including physician addenda"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Laboratory results",
+     "value": "enclosed",
+     "date": null,
+     "negative": false,
+     "quote": "Laboratory results"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Radiology report",
+     "value": "enclosed",
+     "date": null,
+     "negative": false,
+     "quote": "Radiology report"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Operative report and surgical pathology report",
+     "value": "enclosed",
+     "date": null,
+     "negative": false,
+     "quote": "Operative report and surgical pathology report"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Inpatient progress notes and discharge summary",
+     "value": "enclosed",
+     "date": null,
+     "negative": false,
+     "quote": "Inpatient progress notes and discharge summary"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Cedar Hollow General Surgery Associates clinic note",
+     "value": "enclosed",
+     "date": null,
+     "negative": false,
+     "quote": "Cedar Hollow General Surgery Associates clinic note"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Nurse advice line telephone record",
+     "value": "Also enclosed at your request: a copy of the nurse advice line telephone record that the patient supplied",
+     "date": null,
+     "negative": false,
+     "quote": "nurse advice line telephone record that the patient supplied to our patient relations"
+    },
+    {
+     "page": 2,
+     "type": "encounter",
+     "name": "Emergency department visit",
+     "value": "Arrived/triaged: 21:14, Discharged home at 23:40",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Date of Service: 08/14/2026 Arrived/triaged: 21:14"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Abdominal pain",
+     "value": "crampy abdominal pain that began around the umbilicus this morning, Pain 7/10 at triage",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "crampy abdominal pain that began around the umbilicus this morning"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Nausea and vomiting",
+     "value": "3 episodes of nonbloody emesis",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "nausea and vomiting since this morning"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Loose stool",
+     "value": "1 loose stool",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "1 loose stool"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Decreased appetite",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Decreased appetite"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Felt warm at home",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Felt warm at home"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Sick contacts",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "No sick contacts known"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Urinary symptoms",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "No urinary symptoms"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Vaginal bleeding or discharge",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "No vaginal bleeding or discharge"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Prior abdominal surgery",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "No prior abdominal surgery"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Nonsmoker",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "dental hygienist, nonsmoker"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Oral contraceptive",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "med_status": "active",
+     "dose": null,
+     "quote": "Meds: oral contraceptive"
+    },
+    {
+     "page": 2,
+     "type": "allergy",
+     "name": "NKDA",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "Allergies: NKDA"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "100.1 F (37.8 C)",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Temp 100.1 F (37.8 C)"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "104",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "HR 104"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "122/78",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "BP 122/78"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Respiratory rate",
+     "value": "18",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "RR 18"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "99% RA",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "SpO2 99% RA"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "General appearance",
+     "value": "Uncomfortable but nontoxic",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Uncomfortable but nontoxic"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Mucous membranes",
+     "value": "dry",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Mucous membranes dry"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Abdomen exam",
+     "value": "soft, nondistended, mild diffuse periumbilical tenderness",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Abdomen soft, nondistended, mild diffuse periumbilical tenderness"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Right lower quadrant tenderness",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "No right lower quadrant tenderness"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Rebound or guarding",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "No rebound or guarding"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Rovsing sign",
+     "value": "negative",
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "Rovsing negative"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Psoas sign",
+     "value": "negative",
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "Psoas sign negative"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "CVA tenderness",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "No CVA tenderness"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Pelvic exam",
+     "value": "deferred",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Pelvic exam deferred"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "WBC",
+     "value": "13.8 (high)",
+     "date": "2026-08-14",
+     "negative": false,
+     "flag": "high",
+     "quote": "WBC 13.8 (high)"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "Neutrophils",
+     "value": "84%",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "neutrophils 84%"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "Lipase",
+     "value": "normal",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Lipase normal"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "UA",
+     "value": "negative for infection",
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "UA negative for infection"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "Urine hCG",
+     "value": "negative",
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "Urine hCG negative"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Ondansetron",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "med_status": "started",
+     "dose": "4 mg IV",
+     "quote": "Ondansetron 4 mg IV"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Normal saline",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "med_status": "started",
+     "dose": "1 L IV bolus",
+     "quote": "Normal saline 1 L IV bolus"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Ketorolac",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "med_status": "started",
+     "dose": "15 mg IV",
+     "quote": "Ketorolac 15 mg IV"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Re-exam abdomen",
+     "value": "abdomen soft and nontender",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Re-exam: abdomen soft and nontender"
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Pain score",
+     "value": "Pain improved",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Pain improved"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Gastroenteritis, presumed viral (K52.9)",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Gastroenteritis, presumed viral (K52.9)"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "CT abdomen/pelvis",
+     "value": "not ordered at this time",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "CT abdomen/pelvis not ordered at this time"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Ondansetron ODT",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "med_status": "started",
+     "dose": "4 mg ODT, 1 tab q8h PRN nausea, disp 12",
+     "quote": "Ondansetron 4 mg ODT, 1 tab q8h PRN nausea, disp 12"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Follow up with primary care",
+     "value": "in 2 to 3 days",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Follow up with primary care in 2 to 3 days"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Return precautions",
+     "value": "Return to the ED for pain that moves to the right lower abdomen, fever over 101 F, persistent vomiting or worsening pain",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Return to the ED for pain that moves to the right lower abdomen"
+    }
+   ]
+  },
+  "e1bd9cc33f77ada7": {
+   "pages": [
+    {
+     "page": 3,
+     "patient_name": "Lucia Marchetti",
+     "dob": "1997-03-02",
+     "document_type": "Laboratory Report",
+     "date_of_service": "2026-08-14",
+     "time_of_service": "21:38",
+     "event_kind": "lab",
+     "author": "J. Ruiz, MLS(ASCP)",
+     "facility": "Cedar Hollow Regional Medical Center"
+    },
+    {
+     "page": 4,
+     "patient_name": "Lucia Marchetti",
+     "dob": "1997-03-02",
+     "document_type": "Telephone Encounter Record",
+     "date_of_service": "2026-08-15",
+     "time_of_service": "10:05",
+     "event_kind": "phone_call",
+     "author": "Karen Lisowski, RN",
+     "facility": "Brookmere Health Plan"
+    }
+   ],
+   "facts": [
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "WBC",
+     "value": "13.8 x10^3/uL",
+     "date": "2026-08-14",
+     "negative": false,
+     "flag": "high",
+     "quote": "WBC 13.8 H 4.0 - 11.0 x10^3/uL"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Neutrophils",
+     "value": "84 %",
+     "date": "2026-08-14",
+     "negative": false,
+     "flag": "high",
+     "quote": "Neutrophils 84 H 40 - 75 %"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Absolute neutrophils",
+     "value": "11.6 x10^3/uL",
+     "date": "2026-08-14",
+     "negative": false,
+     "flag": "high",
+     "quote": "Absolute neutrophils 11.6 H 1.8 - 7.7 x10^3/uL"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Lymphocytes",
+     "value": "10 %",
+     "date": "2026-08-14",
+     "negative": false,
+     "flag": "low",
+     "quote": "Lymphocytes 10 L 20 - 45 %"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Hemoglobin",
+     "value": "13.1 g/dL",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Hemoglobin 13.1 12.0 - 15.5 g/dL"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Hematocrit",
+     "value": "39.4 %",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Hematocrit 39.4 36.0 - 46.0 %"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Platelets",
+     "value": "284 x10^3/uL",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Platelets 284 150 - 400 x10^3/uL"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "137 mmol/L",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Sodium 137 135 - 145 mmol/L"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "3.6 mmol/L",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Potassium 3.6 3.5 - 5.1 mmol/L"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Chloride",
+     "value": "101 mmol/L",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Chloride 101 98 - 107 mmol/L"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "CO2",
+     "value": "22 mmol/L",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "CO2 22 22 - 29 mmol/L"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "BUN",
+     "value": "14 mg/dL",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "BUN 14 7 - 20 mg/dL"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "0.8 mg/dL",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Creatinine 0.8 0.5 - 1.1 mg/dL"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Glucose",
+     "value": "112 mg/dL",
+     "date": "2026-08-14",
+     "negative": false,
+     "flag": "high",
+     "quote": "Glucose 112 H 70 - 99 mg/dL"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "AST",
+     "value": "22 U/L",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "AST 22 10 - 40 U/L"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "ALT",
+     "value": "19 U/L",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "ALT 19 7 - 35 U/L"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Alkaline phosphatase",
+     "value": "71 U/L",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Alkaline phosphatase 71 40 - 129 U/L"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Total bilirubin",
+     "value": "0.9 mg/dL",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Total bilirubin 0.9 0.2 - 1.2 mg/dL"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Lipase",
+     "value": "28 U/L",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Lipase 28 13 - 60 U/L"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Specific gravity",
+     "value": "1.025",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Specific gravity 1.025 1.005 - 1.030"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Ketones",
+     "value": "1+",
+     "date": "2026-08-14",
+     "negative": false,
+     "flag": "abnormal",
+     "quote": "Ketones 1+ A Negative"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Leukocyte esterase",
+     "value": "Negative",
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "Leukocyte esterase Negative Negative"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Nitrite",
+     "value": "Negative",
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "Nitrite Negative Negative"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Blood",
+     "value": "Negative",
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "Blood Negative Negative"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Urine hCG, qualitative",
+     "value": "Negative",
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "Urine hCG, qualitative Negative Negative"
+    },
+    {
+     "page": 4,
+     "type": "encounter",
+     "name": "Telephone encounter",
+     "value": "Abdominal pain, fever and vomiting",
+     "date": "2026-08-15",
+     "negative": false,
+     "quote": "REASON FOR CALL: Abdominal pain, fever and vomiting."
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Abdominal pain",
+     "value": "Pain started around the belly button yesterday and since early this morning it is in the lower right abdomen",
+     "date": "2026-08-15",
+     "negative": false,
+     "quote": "Pain started around the belly button yesterday and since early this morning it is in the lower right abdomen"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "8/10, worse when walking or going over bumps in the car",
+     "date": "2026-08-15",
+     "negative": false,
+     "quote": "Pain 8/10, worse when walking or going over bumps in the car"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Fever",
+     "value": "Temp 101.3 F by oral thermometer at 09:30",
+     "date": "2026-08-15",
+     "negative": false,
+     "quote": "Temp 101.3 F by oral thermometer at 09:30"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Vomiting",
+     "value": "Vomited twice this morning",
+     "date": "2026-08-15",
+     "negative": false,
+     "quote": "Vomited twice this morning, cannot keep the ondansetron down"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "ondansetron",
+     "value": null,
+     "date": "2026-08-15",
+     "negative": false,
+     "med_status": "active",
+     "quote": "cannot keep the ondansetron down"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Decreased urination",
+     "value": "Last urinated about 6 hours ago",
+     "date": "2026-08-15",
+     "negative": false,
+     "quote": "Last urinated about 6 hours ago"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Diarrhea",
+     "value": null,
+     "date": "2026-08-15",
+     "negative": true,
+     "quote": "No diarrhea since last night"
+    },
+    {
+     "page": 4,
+     "type": "record_ref",
+     "name": "Cedar Hollow ER visit",
+     "value": "Seen in the Cedar Hollow ER last night, told she had a stomach virus",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "seen in the Cedar Hollow ER last night and told she had a stomach virus"
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "Stomach virus",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "told she had a stomach virus"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "ED referral",
+     "value": "Go to the emergency department now",
+     "date": "2026-08-15",
+     "negative": false,
+     "quote": "PROTOCOL DISPOSITION: Go to the emergency department now."
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Nurse advice",
+     "value": "Pain moving to the lower right abdomen with fever can be appendicitis and needs to be checked today. Advised not to eat. Advised to go to the ED now or call 911 if pain becomes severe, if she cannot walk, or if she faints.",
+     "date": "2026-08-15",
+     "negative": false,
+     "quote": "pain moving to the lower right abdomen with fever can be appendicitis"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Follow-up plan",
+     "value": "Caller declined recommended level of care. Plan: contact PCP today.",
+     "date": "2026-08-15",
+     "negative": false,
+     "quote": "Caller declined recommended level of care. Plan: contact PCP today."
+    },
+    {
+     "page": 4,
+     "type": "function",
+     "name": "Pain score",
+     "value": "8/10",
+     "date": "2026-08-15",
+     "negative": false,
+     "quote": "Pain 8/10, worse when walking or going over bumps in the car"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "101.3 F",
+     "date": "2026-08-15",
+     "negative": false,
+     "quote": "Temp 101.3 F by oral thermometer at 09:30"
+    }
+   ]
+  },
+  "301f82573889049e": {
+   "pages": [
+    {
+     "page": 5,
+     "patient_name": "Lucia Marchetti",
+     "dob": "1997-03-02",
+     "document_type": "Emergency Department Physician Note",
+     "date_of_service": "2026-08-16",
+     "time_of_service": "04:47",
+     "event_kind": "emergency",
+     "author": "Danielle Osei, MD",
+     "facility": "Cedar Hollow Regional Medical Center"
+    },
+    {
+     "page": 6,
+     "patient_name": "Lucia Marchetti",
+     "dob": "1997-03-02",
+     "document_type": "Radiology Report",
+     "date_of_service": "2026-08-16",
+     "time_of_service": "06:12",
+     "event_kind": "imaging",
+     "author": "Celeste Ambrose, MD",
+     "facility": "Cedar Hollow Regional Medical Center"
+    },
+    {
+     "page": 7,
+     "patient_name": "Lucia Marchetti",
+     "dob": "1997-03-02",
+     "document_type": "Physician Addendum - Late Entry",
+     "date_of_service": "2026-08-14",
+     "time_of_service": null,
+     "event_kind": "emergency",
+     "author": "Neil Hartsell, MD",
+     "facility": "Cedar Hollow Regional Medical Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "abdominal pain",
+     "value": "right lower abdominal pain, constant, moved from original location",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "the pain has moved to the right lower abdomen and become constant"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "fever",
+     "value": "fever and chills overnight",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Fever and chills overnight"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "chills",
+     "value": "chills overnight",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Fever and chills overnight"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "vomiting",
+     "value": "4 episodes of vomiting",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "4 episodes of vomiting"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "inability to keep fluids down",
+     "value": "Unable to keep fluids down",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Unable to keep fluids down"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "pain score",
+     "value": "9/10",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Pain 9/10"
+    },
+    {
+     "page": 5,
+     "type": "encounter",
+     "name": "Prior ED visit",
+     "value": "diagnosed with gastroenteritis and discharged",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "returns 2 days after an ED visit here on 08/14/2026, when she was diagnosed with gastroenteritis and discharged"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "did not see PCP",
+     "value": "Did not see her PCP",
+     "date": "2026-08-16",
+     "negative": true,
+     "quote": "Did not see her PCP"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "102.4 F (39.1 C)",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Temp 102.4 F (39.1 C)"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "122",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "HR 122"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "104/66",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "BP 104/66"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "Respiratory rate",
+     "value": "22",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "RR 22"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "98% RA",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "SpO2 98% RA"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "General appearance",
+     "value": "Ill appearing, lying still",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Ill appearing, lying still"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Abdomen tenderness",
+     "value": "marked right lower quadrant tenderness",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "marked right lower quadrant tenderness"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Abdomen guarding",
+     "value": "voluntary guarding",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "voluntary guarding"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Rebound tenderness",
+     "value": "rebound",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "rebound"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Rovsing sign",
+     "value": "positive",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Rovsing positive"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Psoas sign",
+     "value": "positive",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Psoas sign positive"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Bowel sounds",
+     "value": "Hypoactive",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Hypoactive bowel sounds"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "WBC",
+     "value": "19.6 with 89% neutrophils",
+     "date": "2026-08-16",
+     "negative": false,
+     "flag": "high",
+     "quote": "WBC 19.6 with 89% neutrophils"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Lactate",
+     "value": "2.4 mmol/L",
+     "date": "2026-08-16",
+     "negative": false,
+     "flag": "high",
+     "quote": "lactate 2.4 mmol/L"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.0",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "creatinine 1.0"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Urine hCG",
+     "value": "negative",
+     "date": "2026-08-16",
+     "negative": true,
+     "quote": "Urine hCG negative"
+    },
+    {
+     "page": 5,
+     "type": "procedure",
+     "name": "CT abdomen/pelvis with IV contrast",
+     "value": "ordered",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "CT abdomen/pelvis with IV contrast ordered"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Normal saline",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "med_status": "started",
+     "dose": "2 L IV",
+     "quote": "Normal saline 2 L IV"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Morphine",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "med_status": "started",
+     "dose": "4 mg IV",
+     "quote": "Morphine 4 mg IV"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Ondansetron",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "med_status": "started",
+     "dose": "4 mg IV",
+     "quote": "Ondansetron 4 mg IV"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Piperacillin-tazobactam",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "med_status": "started",
+     "dose": "4.5 g IV",
+     "quote": "Piperacillin-tazobactam 4.5 g IV"
+    },
+    {
+     "page": 5,
+     "type": "record_ref",
+     "name": "CT abdomen/pelvis result",
+     "value": "perforated appendicitis with periappendiceal abscess",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Radiology called critical result: perforated appendicitis with periappendiceal abscess"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "General surgery consult",
+     "value": "Dr. Langholm consulted, will take to OR today",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "General surgery (Dr. Langholm) consulted, will take to OR today"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Perforated acute appendicitis with periappendiceal abscess",
+     "value": "K35.33",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Perforated acute appendicitis with periappendiceal abscess (K35.33)"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Sepsis",
+     "value": "A41.9",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Sepsis (A41.9)"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Lactate repeat",
+     "value": "1.6 after fluids",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Lactate repeat 1.6 after fluids"
+    },
+    {
+     "page": 5,
+     "type": "encounter",
+     "name": "Admitted to General Surgery",
+     "value": "Admitted to General Surgery, Dr. Victor Langholm",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Admitted to General Surgery, Dr. Victor Langholm, at 07:35"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "sepsis",
+     "value": "Sepsis from perforated acute appendicitis with abscess",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Sepsis from perforated acute appendicitis with abscess"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "broad-spectrum antibiotics",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "med_status": "started",
+     "dose": null,
+     "quote": "Started broad-spectrum antibiotics"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "CT abdomen and pelvis with IV contrast",
+     "value": "Perforated acute appendicitis with appendicolith and 3.8 cm periappendiceal abscess. Small pelvic free fluid.",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Perforated acute appendicitis with an appendicolith and a 3.8 cm periappendiceal abscess."
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "Appendix",
+     "value": "Dilated to 14 mm with wall thickening and an 8 mm appendicolith at the base. Focal wall discontinuity near the tip.",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Dilated to 14 mm with wall thickening and an 8 mm appendicolith at the base."
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "Periappendiceal abscess",
+     "value": "rim-enhancing fluid collection measuring 3.8 x 3.1 x 2.9 cm containing small foci of gas",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "rim-enhancing fluid collection measuring 3.8 x 3.1 x 2.9 cm containing small foci of gas"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "Periappendiceal fat stranding",
+     "value": "Marked periappendiceal fat stranding",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Marked periappendiceal fat stranding"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "Pelvic free fluid",
+     "value": "Small amount of free fluid in the pelvis",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Small amount of free fluid in the pelvis"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "Free intraperitoneal air",
+     "value": "No free intraperitoneal air outside the collection",
+     "date": "2026-08-16",
+     "negative": true,
+     "quote": "No free intraperitoneal air outside the collection"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "Bowel",
+     "value": "Mild reactive thickening of the cecum and terminal ileum. No bowel obstruction.",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Mild reactive thickening of the cecum and terminal ileum."
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "Bowel obstruction",
+     "value": "No bowel obstruction",
+     "date": "2026-08-16",
+     "negative": true,
+     "quote": "No bowel obstruction"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "Liver, gallbladder, pancreas, spleen, adrenals",
+     "value": "unremarkable",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Liver, gallbladder, pancreas, spleen, adrenals: unremarkable"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "Kidneys",
+     "value": "no hydronephrosis or stones",
+     "date": "2026-08-16",
+     "negative": true,
+     "quote": "no hydronephrosis or stones"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "Uterus and ovaries",
+     "value": "normal for age. No adnexal mass.",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Uterus and ovaries: normal for age. No adnexal mass."
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "Lung bases",
+     "value": "clear",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Lung bases: clear"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "Omnipaque 350",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "med_status": "started",
+     "dose": "100 mL IV",
+     "quote": "100 mL Omnipaque 350 IV"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Abdomen tenderness",
+     "value": "mild tenderness in the right lower quadrant without rebound or guarding",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "mild tenderness in the right lower quadrant without rebound or guarding"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Rebound tenderness",
+     "value": "no rebound",
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "without rebound or guarding"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Guarding",
+     "value": "no guarding",
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "without rebound or guarding"
+    },
+    {
+     "page": 7,
+     "type": "lab",
+     "name": "WBC",
+     "value": "elevated white count",
+     "date": "2026-08-14",
+     "negative": false,
+     "flag": "high",
+     "quote": "elevated white count"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "CT abdomen and pelvis",
+     "value": "discussed option of CT to evaluate for appendicitis",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "discussed the option of CT of the abdomen and pelvis to evaluate for appendicitis"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "CT imaging declined",
+     "value": "patient declined CT imaging, preferred to go home and return if worse",
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "The patient declined CT imaging and stated she preferred to go home"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Return precautions",
+     "value": "Return precautions specific to appendicitis were reviewed in detail",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Return precautions specific to appendicitis were reviewed in detail"
+    },
+    {
+     "page": 7,
+     "type": "other",
+     "name": "Informed refusal form",
+     "value": "not completed",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Informed refusal form: not completed"
+    }
+   ]
+  },
+  "4d4a8876d6f136e8": {
+   "pages": [
+    {
+     "page": 8,
+     "patient_name": "Lucia Marchetti",
+     "dob": "1997-03-02",
+     "document_type": "Operative Report",
+     "date_of_service": "2026-08-16",
+     "time_of_service": "11:32",
+     "event_kind": "surgery",
+     "author": "Victor Langholm, MD, FACS",
+     "facility": "Cedar Hollow Regional Medical Center"
+    },
+    {
+     "page": 9,
+     "patient_name": "Lucia Marchetti",
+     "dob": "1997-03-02",
+     "document_type": "Surgical Pathology Report",
+     "date_of_service": "2026-08-16",
+     "time_of_service": null,
+     "event_kind": "pathology",
+     "author": "Owen Tibbets, MD, Pathologist",
+     "facility": "Cedar Hollow Regional Medical Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Perforated acute appendicitis with periappendiceal abscess",
+     "value": "preoperative diagnosis",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "PREOPERATIVE DIAGNOSIS: Perforated acute appendicitis with periappendiceal abscess."
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Gangrenous perforated appendicitis with periappendiceal abscess and localized purulent peritonitis",
+     "value": "postoperative diagnosis",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "POSTOPERATIVE DIAGNOSIS: Gangrenous perforated appendicitis with periappendiceal abscess and localized purulent peritonitis."
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "Laparoscopic appendectomy",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "1. Laparoscopic appendectomy."
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "Drainage of periappendiceal abscess",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "2. Drainage of periappendiceal abscess."
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "Placement of 19 Fr Blake drain in the right lower quadrant",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "3. Placement of 19 Fr Blake drain in the right lower quadrant."
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Sepsis",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "29 y/o female with sepsis and CT-proven perforated appendicitis with a 3.8 cm abscess."
+    },
+    {
+     "page": 8,
+     "type": "imaging",
+     "name": "CT abdomen",
+     "value": "perforated appendicitis with a 3.8 cm abscess",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "CT-proven perforated appendicitis with a 3.8 cm abscess."
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Piperacillin-tazobactam",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "med_status": "active",
+     "dose": null,
+     "quote": "She received piperacillin-tazobactam in the ED."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Operative findings",
+     "value": "About 60 mL of purulent fluid in the right lower quadrant and pelvis. Gangrenous appendix with perforation near the tip, walled off by omentum and cecum. Extruded appendicolith found in the abscess cavity and removed. Base of the appendix viable.",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "About 60 mL of purulent fluid in the right lower quadrant and pelvis."
+    },
+    {
+     "page": 8,
+     "type": "vital",
+     "name": "EBL",
+     "value": "25 mL",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "EBL: 25 mL."
+    },
+    {
+     "page": 8,
+     "type": "vital",
+     "name": "Fluids",
+     "value": "1,800 mL crystalloid",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Fluids: 1,800 mL crystalloid."
+    },
+    {
+     "page": 8,
+     "type": "vital",
+     "name": "Urine output",
+     "value": "200 mL",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Urine output: 200 mL."
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Peritoneal fluid culture",
+     "value": "aerobic and anaerobic culture",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Peritoneal fluid for aerobic and anaerobic culture."
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "Specimen to pathology",
+     "value": "Appendix with appendicolith",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Appendix with appendicolith to pathology."
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Disposition",
+     "value": "Extubated, to PACU in stable condition",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Extubated, to PACU in stable condition."
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Piperacillin-tazobactam",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "med_status": "active",
+     "dose": null,
+     "quote": "Continue piperacillin-tazobactam."
+    },
+    {
+     "page": 8,
+     "type": "other",
+     "name": "Complications",
+     "value": "None",
+     "date": "2026-08-16",
+     "negative": true,
+     "quote": "COMPLICATIONS: None."
+    },
+    {
+     "page": 8,
+     "type": "other",
+     "name": "Anesthesia",
+     "value": "General endotracheal",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Anesthesia: General endotracheal (Marcus Feld, MD)"
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "Foley catheter placement",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Foley placed."
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "Acute gangrenous appendicitis with perforation and periappendiceal abscess",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Acute gangrenous appendicitis with perforation and periappendiceal abscess."
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "Appendicolith",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "- Appendicolith."
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "Margin viable",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "- Margin viable."
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "Dysplasia or malignancy",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": true,
+     "quote": "No dysplasia or malignancy."
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Gross specimen",
+     "value": "Appendix 7.2 cm long and up to 1.3 cm in diameter. Serosa dusky and covered by fibrinopurulent exudate. 0.4 cm perforation 1.0 cm from the tip. Separate hard tan-brown appendicolith 0.8 cm. Stapled margin unremarkable.",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "appendix, 7.2 cm long and up to 1.3 cn in diameter"
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Microscopic",
+     "value": "Transmural acute inflammation with mucosal ulceration and extensive necrosis of the wall near the tip, with a perforation and serosal abscess formation. Proximal appendix and margin show acute inflammation without necrosis. No dysplasia or neoplasm.",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "Transmural acute inflammation with mucosal ulceration and extensive necrosis"
+    }
+   ]
+  },
+  "ad2b991b17d1a606": {
+   "pages": [
+    {
+     "page": 10,
+     "patient_name": "Lucia Marchetti",
+     "dob": "1997-03-02",
+     "document_type": "Progress Note",
+     "date_of_service": "2026-08-17",
+     "time_of_service": "07:45",
+     "event_kind": "inpatient_note",
+     "author": "Ingrid Sato, MD (PGY-4) for Victor Langholm, MD, FACS",
+     "facility": "Cedar Hollow Regional Medical Center"
+    },
+    {
+     "page": 11,
+     "patient_name": "Lena Marchetti",
+     "dob": "1961-11-23",
+     "document_type": "Progress Note",
+     "date_of_service": "2026-08-22",
+     "time_of_service": "07:30",
+     "event_kind": "inpatient_note",
+     "author": "Ingrid Sato, MD (PGY-4) for Victor Langholm, MD, FACS",
+     "facility": "Cedar Hollow Regional Medical Center"
+    },
+    {
+     "page": 12,
+     "patient_name": "Lucia Marchetti",
+     "dob": "1997-03-02",
+     "document_type": "Progress Note",
+     "date_of_service": "2026-08-20",
+     "time_of_service": "09:40",
+     "event_kind": "inpatient_note",
+     "author": "Victor Langholm, MD, FACS",
+     "facility": "Cedar Hollow Regional Medical Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 10,
+     "type": "function",
+     "name": "Pain score",
+     "value": "5/10 at incisions",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Pain 5/10 at incisions, controlled with acetaminophen and oxycodone PRN"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "acetaminophen",
+     "value": null,
+     "date": "2026-08-17",
+     "negative": false,
+     "med_status": "active",
+     "dose": "PRN",
+     "quote": "controlled with acetaminophen and oxycodone PRN"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "oxycodone",
+     "value": null,
+     "date": "2026-08-17",
+     "negative": false,
+     "med_status": "active",
+     "dose": "PRN",
+     "quote": "controlled with acetaminophen and oxycodone PRN"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Nausea",
+     "value": "improved",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Nausea improved, no vomiting overnight"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Vomiting",
+     "value": "no vomiting overnight",
+     "date": "2026-08-17",
+     "negative": true,
+     "quote": "no vomiting overnight"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Flatus",
+     "value": "no flatus yet",
+     "date": "2026-08-17",
+     "negative": true,
+     "quote": "No flatus yet"
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "Ambulation",
+     "value": "ambulated in hall twice with nursing",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Ambulated in hall twice with nursing"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Tmax",
+     "value": "100.9 F",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Tmax 100.9 F, current 99.6 F"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "99.6 F",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "current 99.6 F"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "HR",
+     "value": "98",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "HR 98, BP 112/70, RR 16, SpO2 97% RA"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "BP",
+     "value": "112/70",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "BP 112/70"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "RR",
+     "value": "16",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "RR 16"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "97% RA",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "SpO2 97% RA"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Intake",
+     "value": "2,600 mL",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "in 2,600 mL"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Urine output",
+     "value": "1,350 mL",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "urine 1,350 mL"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Drain output",
+     "value": "80 mL serosanguinous with purulent tinge",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Drain 80 mL serosanguinous with purulent tinge"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Abdomen",
+     "value": "soft, appropriately tender at port sites, mildly distended",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Abdomen: soft, appropriately tender at port sites, mildly distended"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Incisions",
+     "value": "clean and dry",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Incisions clean and dry"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Drain site",
+     "value": "intact",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Drain site intact"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "WBC",
+     "value": "15.2",
+     "date": "2026-08-17",
+     "negative": false,
+     "flag": "high",
+     "quote": "WBC 15.2"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Hgb",
+     "value": "11.8",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Hgb 11.8"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "K",
+     "value": "3.4",
+     "date": "2026-08-17",
+     "negative": false,
+     "flag": "low",
+     "quote": "K 3.4"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Cr",
+     "value": "0.8",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Cr 0.8"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Peritoneal fluid culture",
+     "value": "gram-negative rods, preliminary E. coli",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Peritoneal fluid culture with gram-negative rods, preliminary E. coli"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Sensitivities",
+     "value": "pending",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Sensitivities pending"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Gangrenous perforated appendicitis",
+     "value": "POD1 after laparoscopic appendectomy and abscess drainage",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "POD1 after laparoscopic appendectomy and abscess drainage for gangrenous perforated appendicitis"
+    },
+    {
+     "page": 10,
+     "type": "procedure",
+     "name": "Laparoscopic appendectomy and abscess drainage",
+     "value": "postoperative day 1",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "laparoscopic appendectomy and abscess drainage for gangrenous perforated appendicitis"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Clinically improving",
+     "value": null,
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Clinically improving"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Piperacillin-tazobactam",
+     "value": "continue 4.5 g IV q8h, adjust to culture results",
+     "date": "2026-08-17",
+     "negative": false,
+     "med_status": "active",
+     "dose": "4.5 g IV q8h",
+     "quote": "Continue piperacillin-tazobactam 4.5 g IV q8h. Adjust to culture results"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Diet",
+     "value": "clear liquid diet, advance as tolerated",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Clear liquid diet, advance as tolerated"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Potassium chloride",
+     "value": null,
+     "date": "2026-08-17",
+     "negative": false,
+     "med_status": "started",
+     "dose": "20 mEq PO x 1",
+     "quote": "Potassium chloride 20 mEq PO x 1"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Enoxaparin",
+     "value": "for DVT prophylaxis",
+     "date": "2026-08-17",
+     "negative": false,
+     "med_status": "active",
+     "dose": "40 mg SC daily",
+     "quote": "Enoxaparin 40 mg SC daily for DVT prophylaxis"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Incentive spirometry",
+     "value": null,
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Incentive spirometry"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Ambulation",
+     "value": "4 times a day",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Ambulate 4 times a day"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Drain management",
+     "value": "drain to bulb suction, record output",
+     "date": "2026-08-17",
+     "negative": false,
+     "quote": "Drain to bulb suction, record output"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Pain score",
+     "value": "4/10 at right upper quadrant port sites and right shoulder",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "Pain 4/10 at the right upper quadrant port sites and right shoulder"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Right shoulder pain",
+     "value": "present",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "right upper quadrant port sites and right shoulder"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Diet tolerance",
+     "value": "tolerated clear liquids last evening",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "Tolerated clear liquids last evening"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Nausea",
+     "value": "mild nausea",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "Mild nausea, no vomiting"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Vomiting",
+     "value": "no vomiting",
+     "date": "2026-08-22",
+     "negative": true,
+     "quote": "no vomiting"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Flatus",
+     "value": "passing flatus",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "Passing flatus"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Voiding",
+     "value": "voiding without difficulty",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "Voiding without difficulty"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "Tmax",
+     "value": "99.0 F",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "Tmax 99.0 F"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "HR",
+     "value": "82",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "HR 82, BP 138/84, RR 14, SpO2 96% RA"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "BP",
+     "value": "138/84",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "BP 138/84"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "RR",
+     "value": "14",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "RR 14"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "96% RA",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "SpO2 96% RA"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Abdomen",
+     "value": "soft, mild tenderness at port sites, no distension",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "Abdomen: soft, mild tenderness at port sites, no distension"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Incisions",
+     "value": "clean, dry and intact",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "Incisions clean, dry and intact"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Drain",
+     "value": "no drain",
+     "date": "2026-08-22",
+     "negative": true,
+     "quote": "No drain"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "WBC",
+     "value": "8.9",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "WBC 8.9"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "Total bilirubin",
+     "value": "0.8",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "total bilirubin 0.8"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "Alkaline phosphatase",
+     "value": "102",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "alkaline phosphatase 102"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "ALT",
+     "value": "41",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "ALT 41"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "Lipase",
+     "value": "54",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "lipase 54"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Acute calculous cholecystitis",
+     "value": "POD1 after laparoscopic cholecystectomy",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "POD1 after laparoscopic cholecystectomy for acute calculous cholecystitis"
+    },
+    {
+     "page": 11,
+     "type": "procedure",
+     "name": "Laparoscopic cholecystectomy",
+     "value": "postoperative day 1",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "laparoscopic cholecystectomy for acute calculous cholecystitis"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Diet",
+     "value": "advance to regular low-fat diet",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "Advance to regular low-fat diet"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "Ceftriaxone",
+     "value": null,
+     "date": "2026-08-22",
+     "negative": false,
+     "med_status": "stopped",
+     "quote": "Stop IV ceftriaxone; no antibiotics needed after surgery"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "Oxycodone",
+     "value": null,
+     "date": "2026-08-22",
+     "negative": false,
+     "med_status": "active",
+     "dose": "5 mg PO q6h PRN severe pain",
+     "quote": "Oxycodone 5 mg PO q6h PRN severe pain"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "Acetaminophen",
+     "value": null,
+     "date": "2026-08-22",
+     "negative": false,
+     "med_status": "active",
+     "dose": "1,000 mg PO q8h scheduled",
+     "quote": "acetaminophen 1,000 mg PO q8h scheduled"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "Metformin",
+     "value": null,
+     "date": "2026-08-22",
+     "negative": false,
+     "med_status": "active",
+     "dose": "500 mg BID",
+     "quote": "Continue home metformin 500 mg BID"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "Lisinopril",
+     "value": null,
+     "date": "2026-08-22",
+     "negative": false,
+     "med_status": "active",
+     "dose": "10 mg daily",
+     "quote": "lisinopril 10 mg daily"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Discharge",
+     "value": "plan discharge home this afternoon if tolerating diet",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "Plan discharge home this afternoon if tolerating diet"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "General Surgery clinic in 2 weeks",
+     "date": "2026-08-22",
+     "negative": false,
+     "quote": "Follow up in General Surgery clinic in 2 weeks"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Pain score",
+     "value": "3/10",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "Pain 3/10, using acetaminophen only since yesterday"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Diet tolerance",
+     "value": "tolerating a regular diet",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "Tolerating a regular diet"
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "Flatus",
+     "value": "passing flatus",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "Passing flatus"
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "Bowel movement",
+     "value": "small bowel movement this morning",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "small bowel movement this morning"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Ambulation",
+     "value": "walking the halls independently",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "Walking the halls independently"
+    },
+    {
+     "page": 12,
+     "type": "vital",
+     "name": "Tmax",
+     "value": "99.1 F",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "Tmax 99.1 F"
+    },
+    {
+     "page": 12,
+     "type": "vital",
+     "name": "HR",
+     "value": "84",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "HR 84, BP 118/74"
+    },
+    {
+     "page": 12,
+     "type": "vital",
+     "name": "BP",
+     "value": "118/74",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "BP 118/74"
+    },
+    {
+     "page": 12,
+     "type": "vital",
+     "name": "Drain output",
+     "value": "15 mL over 24 hours, serous",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "Drain output 15 mL over 24 hours, serous"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Abdomen",
+     "value": "soft, nondistended, mild port site tenderness",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "Abdomen: soft, nondistended, mild port site tenderness"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Incisions",
+     "value": "healing, no erythema",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "Incisions healing, no erythema"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "WBC",
+     "value": "10.4",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "WBC 10.4"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Peritoneal fluid culture",
+     "value": "E. coli, resistant to ampicillin, sensitive to amoxicillin-clavulanate, ceftriaxone and ciprofloxacin. No anaerobes isolated.",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "Peritoneal fluid culture final: E. coli, resistant to ampicillin"
+    },
+    {
+     "page": 12,
+     "type": "other",
+     "name": "Pathology",
+     "value": "acute gangrenous appendicitis with perforation and periappendiceal abscess; no neoplasm",
+     "date": "2026-08-19",
+     "negative": false,
+     "quote": "Pathology (reported 08/19/2026): acute gangrenous appendicitis with perforation"
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Laparoscopic appendectomy and abscess drainage",
+     "value": "POD4",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "POD4 after laparoscopic appendectomy and abscess drainage"
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Ileus",
+     "value": "resolved",
+     "date": "2026-08-20",
+     "negative": true,
+     "quote": "Ileus resolved"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Piperacillin-tazobactam",
+     "value": null,
+     "date": "2026-08-20",
+     "negative": false,
+     "med_status": "stopped",
+     "quote": "Change piperacillin-tazobactam to amoxicillin-clavulanate"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Amoxicillin-clavulanate",
+     "value": null,
+     "date": "2026-08-20",
+     "negative": false,
+     "med_status": "started",
+     "dose": "875/125 mg PO BID",
+     "quote": "amoxicillin-clavulanate 875/125 mg PO BID to complete 7 days of antibiotics"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Drain removal",
+     "value": "remove drain tomorrow if output remains low",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "Remove drain tomorrow if output remains low"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Discharge",
+     "value": "anticipate discharge home tomorrow",
+     "date": "2026-08-20",
+     "negative": false,
+     "quote": "Anticipate discharge home tomorrow"
+    }
+   ]
+  },
+  "077e8d8a43b28c55": {
+   "pages": [
+    {
+     "page": 13,
+     "patient_name": "Lucia Marchetti",
+     "dob": "1997-03-02",
+     "document_type": "Discharge Summary",
+     "date_of_service": "2026-08-16",
+     "time_of_service": null,
+     "event_kind": "discharge",
+     "author": "Victor Langholm, MD, FACS",
+     "facility": "Cedar Hollow Regional Medical Center"
+    },
+    {
+     "page": 14,
+     "patient_name": "Lucia Marchetti",
+     "dob": "1997-03-02",
+     "document_type": "Postoperative Clinic Visit",
+     "date_of_service": "2026-09-01",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Victor Langholm, MD, FACS",
+     "facility": "Cedar Hollow General Surgery Associates"
+    }
+   ],
+   "facts": [
+    {
+     "page": 13,
+     "type": "encounter",
+     "name": "Hospital admission",
+     "value": null,
+     "date": "2026-08-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Admission date: 08/16/2026"
+    },
+    {
+     "page": 13,
+     "type": "encounter",
+     "name": "Hospital discharge",
+     "value": null,
+     "date": "2026-08-21",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Discharge date: 08/21/2026"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Perforated acute appendicitis with periappendiceal abscess, sepsis",
+     "value": "Admitting diagnosis",
+     "date": "2026-08-16",
+     "side": null,
+     "body_site": "appendix",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "ADMITTING DIAGNOSIS: Perforated acute appendicitis with periappendiceal abscess, sepsis"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Acute gangrenous perforated appendicitis with periappendiceal abscess (K35.33)",
+     "value": "Resolved after surgery",
+     "date": "2026-08-16",
+     "side": null,
+     "body_site": "appendix",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Acute gangrenous perforated appendicitis with periappendiceal abscess (K35.33), resolved after surgery"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Sepsis",
+     "value": "Resolved",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Sepsis, resolved"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Postoperative ileus",
+     "value": "Resolved",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Postoperative ileus, resolved"
+    },
+    {
+     "page": 13,
+     "type": "procedure",
+     "name": "Laparoscopic appendectomy, drainage of abscess and drain placement",
+     "value": "Dr. Langholm",
+     "date": "2026-08-16",
+     "side": null,
+     "body_site": "appendix",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Laparoscopic appendectomy, drainage of abscess and drain placement on 08/16/2026 (Dr. Langholm)"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "RLQ pain",
+     "value": null,
+     "date": "2026-08-16",
+     "side": "right",
+     "body_site": "abdomen",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "presented to the ED with RLQ pain"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Fever",
+     "value": "102.4 F",
+     "date": "2026-08-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "fever to 102.4 F"
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "WBC",
+     "value": "19.6",
+     "date": "2026-08-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "WBC 19.6"
+    },
+    {
+     "page": 13,
+     "type": "record_ref",
+     "name": "ED visit for presumed gastroenteritis",
+     "value": "Two days prior to admission",
+     "date": "2026-08-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "two days after an ED visit for presumed gastroenteritis"
+    },
+    {
+     "page": 13,
+     "type": "imaging",
+     "name": "CT",
+     "value": "Perforated appendicitis with a 3.8 cm abscess",
+     "date": "2026-08-16",
+     "side": null,
+     "body_site": "appendix",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "CT showed perforated appendicitis with a 3.8 cm abscess"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Piperacillin-tazobactam",
+     "value": null,
+     "date": "2026-08-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "started",
+     "dose": null,
+     "topic": null,
+     "quote": "She was started on piperacillin-tazobactam"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Postoperative ileus",
+     "value": "Resolved by POD3",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "brief ileus that resolved by POD3"
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "Peritoneal culture",
+     "value": "E. coli sensitive to amoxicillin-clavulanate",
+     "date": null,
+     "side": null,
+     "body_site": "peritoneum",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Peritoneal culture grew E. coli sensitive to amoxicillin-clavulanate"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Amoxicillin-clavulanate",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "started",
+     "dose": null,
+     "topic": null,
+     "quote": "she was changed to oral antibiotics on POD4"
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "Pathology",
+     "value": "Gangrenous perforated appendicitis without neoplasm",
+     "date": null,
+     "side": null,
+     "body_site": "appendix",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Pathology confirmed gangrenous perforated appendicitis without neoplasm"
+    },
+    {
+     "page": 13,
+     "type": "procedure",
+     "name": "Drain removal",
+     "value": null,
+     "date": "2026-08-21",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "The drain was removed today before discharge"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Pain score",
+     "value": "2/10",
+     "date": "2026-08-21",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Pain 2/10 at discharge"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Condition at discharge",
+     "value": "Stable. Afebrile for more than 48 hours, tolerating a regular diet, ambulating independently.",
+     "date": "2026-08-21",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Stable. Afebrile for more than 48 hours, tolerating a regular diet, ambulating independently."
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Amoxicillin-clavulanate",
+     "value": null,
+     "date": "2026-08-21",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "875/125 mg PO BID x 5 days",
+     "topic": null,
+     "quote": "Amoxicillin-clavulanate 875/125 mg PO BID x 5 days"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Acetaminophen",
+     "value": null,
+     "date": "2026-08-21",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "1,000 mg PO q8h PRN pain",
+     "topic": null,
+     "quote": "Acetaminophen 1,000 mg PO q8h PRN pain"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Oxycodone",
+     "value": null,
+     "date": "2026-08-21",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "5 mg PO q6h PRN severe pain, disp 8, no refills",
+     "topic": null,
+     "quote": "Oxycodone 5 mg PO q6h PRN severe pain, disp 8, no refills"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Docusate",
+     "value": null,
+     "date": "2026-08-21",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "100 mg PO BID while taking oxycodone",
+     "topic": null,
+     "quote": "Docusate 100 mg PO BID while taking oxycodone"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Oral contraceptive",
+     "value": "Resume",
+     "date": "2026-08-21",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": null,
+     "topic": null,
+     "quote": "Resume oral contraceptive"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Lifting restriction",
+     "value": "No lifting over 15 lb for 4 weeks",
+     "date": "2026-08-21",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "lifting",
+     "quote": "No lifting over 15 lb for 4 weeks"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Work status",
+     "value": "Off work for 2 weeks",
+     "date": "2026-08-21",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "work_status",
+     "quote": "Off work for 2 weeks"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Follow-up with Dr. Langholm",
+     "value": "Cedar Hollow General Surgery Associates, in 10 to 14 days",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Cedar Hollow General Surgery Associates, Dr. Langholm, in 10 to 14 days"
+    },
+    {
+     "page": 14,
+     "type": "encounter",
+     "name": "Postoperative clinic visit",
+     "value": null,
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "POSTOPERATIVE CLINIC VISIT"
+    },
+    {
+     "page": 14,
+     "type": "record_ref",
+     "name": "Laparoscopic appendectomy and abscess drainage",
+     "value": "16 days prior to this visit",
+     "date": "2026-08-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "16 days after laparoscopic appendectomy and abscess drainage for perforated appendicitis"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "Amoxicillin-clavulanate",
+     "value": null,
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "stopped",
+     "dose": null,
+     "topic": null,
+     "quote": "Finished amoxicillin-clavulanate as prescribed"
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Fever",
+     "value": null,
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No fever"
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Eating normally",
+     "value": null,
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Eating normally, normal bowel movements"
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Pain score",
+     "value": "1/10",
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Pain 1/10, only when she twists or gets up from a chair"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "Oxycodone",
+     "value": null,
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "stopped",
+     "dose": null,
+     "topic": null,
+     "quote": "Has not needed oxycodone for over a week"
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "98.2 F",
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Temp 98.2 F"
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "72",
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "HR 72"
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "116/72",
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "BP 116/72"
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "Weight",
+     "value": "Stable",
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Weight stable"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Abdomen exam",
+     "value": "Soft, nontender, nondistended. Umbilical and suprapubic incisions healed.",
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": "abdomen",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Abdomen: soft, nontender, nondistended"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Left lower quadrant drain site",
+     "value": "Healed with a small scab, no erythema or drainage",
+     "date": "2026-09-01",
+     "side": "left",
+     "body_site": "abdomen",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Left lower quadrant drain site healed with a small scab, no erythema or drainage"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Hernia on Valsalva",
+     "value": "No hernia on Valsalva",
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": "abdomen",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No hernia on Valsalva"
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "Gangrenous perforated appendicitis with abscess",
+     "value": "Status post laparoscopic appendectomy, doing well",
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": "appendix",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Doing well after laparoscopic appendectomy for gangrenous perforated appendicitis with abscess"
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "Residual abscess",
+     "value": null,
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": "abdomen",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No signs of residual abscess or wound infection"
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "Wound infection",
+     "value": null,
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": "abdomen",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No signs of residual abscess or wound infection"
+    },
+    {
+     "page": 14,
+     "type": "lab",
+     "name": "Pathology",
+     "value": "Benign",
+     "date": null,
+     "side": null,
+     "body_site": "appendix",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Pathology reviewed again: benign"
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Work status",
+     "value": "May return to work next week",
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "work_status",
+     "quote": "May return to work next week"
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Lifting restriction",
+     "value": "No lifting over 15 lb for 2 more weeks, then no restrictions",
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "lifting",
+     "quote": "no lifting over 15 lb for 2 more weeks, then no restrictions"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Imaging",
+     "value": "No imaging needed unless fever or pain returns",
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No imaging needed unless fever or pain returns"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Colonoscopy",
+     "value": "Not needed at her age given benign pathology",
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "interval imaging or colonoscopy is not needed at her age given benign pathology"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "Follow up as needed",
+     "date": "2026-09-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Follow up as needed"
+    }
+   ]
+  },
+  "be97d0a4435c1259": {
+   "pages": [
+    {
+     "page": 15,
+     "patient_name": "Lucia Marchetti",
+     "dob": null,
+     "document_type": "Memorandum",
+     "date_of_service": "2026-09-03",
+     "time_of_service": null,
+     "event_kind": "not_medical",
+     "author": "Patricia Wendt, JD, CPHRM, Director of Risk Management",
+     "facility": "Cedar Hollow Regional Medical Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 15,
+     "type": "record_ref",
+     "name": "ED visit",
+     "value": "seen in ED by Dr. Hartsell, discharged with diagnosis of gastroenteritis",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "The patient was seen in the ED on 08/14/2026 by Dr. Hartsell and discharged with a diagnosis of gastroenteritis."
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "gastroenteritis",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "discharged with a diagnosis of gastroenteritis"
+    },
+    {
+     "page": 15,
+     "type": "encounter",
+     "name": "ED return visit",
+     "value": "returned with perforated appendicitis and abscess, admitted to General Surgery",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "She returned on 08/16/2026 with perforated appendicitis and abscess, was admitted to General Surgery"
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "perforated appendicitis",
+     "value": "with abscess",
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "She returned on 08/16/2026 with perforated appendicitis and abscess"
+    },
+    {
+     "page": 15,
+     "type": "procedure",
+     "name": "laparoscopic appendectomy",
+     "value": null,
+     "date": "2026-08-16",
+     "negative": false,
+     "quote": "underwent laparoscopic appendectomy the same day"
+    },
+    {
+     "page": 15,
+     "type": "encounter",
+     "name": "Hospital discharge",
+     "value": null,
+     "date": "2026-08-21",
+     "negative": false,
+     "quote": "She was discharged on 08/21/2026"
+    },
+    {
+     "page": 15,
+     "type": "record_ref",
+     "name": "Surgery clinic visit",
+     "value": "doing well",
+     "date": "2026-09-01",
+     "negative": false,
+     "quote": "was seen in the surgery clinic on 09/01/2026 doing well"
+    },
+    {
+     "page": 15,
+     "type": "record_ref",
+     "name": "Late addendum to 08/14/2026 ED note",
+     "value": "Dr. Hartsell entered a late addendum stating that CT was offered and declined; no informed refusal form was completed",
+     "date": "2026-08-18",
+     "negative": false,
+     "quote": "Dr. Hartsell entered a late addendum to the 08/14/2026 note on 08/18/2026 stating that CT was offered and declined."
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "Informed refusal form",
+     "value": "No informed refusal form was completed",
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "No informed refusal form was completed."
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "CT scan",
+     "value": "CT was offered and declined",
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "stating that CT was offered and declined"
+    },
+    {
+     "page": 15,
+     "type": "record_ref",
+     "name": "Discharge instructions",
+     "value": "listed return precautions",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "The discharge instructions given to the patient listed return precautions."
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "Patient complaint",
+     "value": "Patient relations received a complaint from the patient's mother by phone",
+     "date": null,
+     "negative": false,
+     "quote": "Patient relations received a complaint from the patient's mother by phone."
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Notify professional liability carrier",
+     "value": null,
+     "date": "2026-09-03",
+     "negative": false,
+     "quote": "Notify the professional liability carrier."
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Preserve full ED record including audit trail for addendum",
+     "value": null,
+     "date": "2026-09-03",
+     "negative": false,
+     "quote": "Preserve the full ED record, including audit trail for the addendum."
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "ED Medical Director to complete focused peer review",
+     "value": null,
+     "date": "2026-09-03",
+     "negative": false,
+     "quote": "ED Medical Director to complete focused peer review."
+    }
+   ]
+  }
+ },
+ "summaries": {
+  "malpractice": {
+   "overview": [
+    {
+     "text": "Records cover August 14 through September 1, 2026, spanning an initial ED visit, a next-day phone call, a return ED visit with admission, surgery, hospitalization, and a postoperative clinic visit.",
+     "facts": [
+      "F1",
+      "F67",
+      "F198",
+      "F257"
+     ]
+    },
+    {
+     "text": "On August 14, a 29-year-old female presented to the ED with crampy periumbilical pain (7/10), nausea, vomiting, and a WBC of 13.8; she was diagnosed with presumed viral gastroenteritis, treated with ondansetron, normal saline, and ketorolac, and discharged after a CT to evaluate for appendicitis was discussed but declined by the patient.",
+     "facts": [
+      "F2",
+      "F28",
+      "F33",
+      "F34",
+      "F35",
+      "F38",
+      "F72",
+      "F73"
+     ]
+    },
+    {
+     "text": "On August 15, a nurse triage call documented pain migration to the right lower abdomen (8/10), fever of 101.3 F, and continued vomiting; the nurse advised going to the ED for possible appendicitis, but the caller declined and was told to contact her PCP.",
+     "facts": [
+      "F82",
+      "F83",
+      "F84",
+      "F90",
+      "F91",
+      "F93"
+     ]
+    },
+    {
+     "text": "On August 16, the patient returned to the ED with constant right lower quadrant pain (9/10), fever, rebound, positive Rovsing and psoas signs, WBC 19.6, and lactate 2.4; CT showed perforated acute appendicitis with a 3.8 cm periappendiceal abscess, and she was diagnosed with sepsis and admitted to General Surgery.",
+     "facts": [
+      "F96",
+      "F101",
+      "F109",
+      "F112",
+      "F115",
+      "F116",
+      "F126",
+      "F127",
+      "F129",
+      "F132"
+     ]
+    },
+    {
+     "text": "She underwent laparoscopic appendectomy with abscess drainage and drain placement; pathology confirmed acute gangrenous appendicitis with perforation and periappendiceal abscess.",
+     "facts": [
+      "F147",
+      "F148",
+      "F149",
+      "F164"
+     ]
+    },
+    {
+     "text": "She was discharged on amoxicillin-clavulanate with pain 2/10, and at her September 1 postoperative visit she was doing well with pain 1/10, cleared to return to work the following week.",
+     "facts": [
+      "F185",
+      "F188",
+      "F271",
+      "F275"
+     ]
+    }
+   ],
+   "rows": [
+    {
+     "row": "E1",
+     "sentences": [
+      {
+       "text": "Patient arrived at 21:14 with crampy periumbilical pain that began this morning (7/10), 3 episodes of nonbloody emesis, 1 loose stool, decreased appetite, and feeling warm at home.",
+       "facts": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+       ]
+      },
+      {
+       "text": "Exam showed mild diffuse periumbilical tenderness with no right lower quadrant tenderness, no rebound or guarding, negative Rovsing and psoas signs, and no CVA tenderness; pelvic exam was deferred.",
+       "facts": [
+        "F21",
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26",
+        "F27"
+       ]
+      },
+      {
+       "text": "The addendum documents mild right lower quadrant tenderness without rebound or guarding. See conflict C4.",
+       "facts": [
+        "F68",
+        "F69",
+        "F70"
+       ]
+      },
+      {
+       "text": "WBC was 13.8 (high) with 84% neutrophils, lipase normal, UA negative for infection, and urine hCG negative.",
+       "facts": [
+        "F28",
+        "F29",
+        "F30",
+        "F31",
+        "F32"
+       ]
+      },
+      {
+       "text": "Ondansetron 4 mg IV, normal saline 1 L IV bolus, and ketorolac 15 mg IV were started; on re-exam the abdomen was soft and nontender and pain had improved.",
+       "facts": [
+        "F33",
+        "F34",
+        "F35",
+        "F36",
+        "F37"
+       ]
+      },
+      {
+       "text": "Diagnosis was gastroenteritis, presumed viral (K52.9); CT abdomen/pelvis was not ordered at this time, though the option of CT to evaluate for appendicitis was discussed and the patient declined CT imaging, preferring to go home and return if worse.",
+       "facts": [
+        "F38",
+        "F39",
+        "F72",
+        "F73"
+       ]
+      },
+      {
+       "text": "An informed refusal form was not completed, and return precautions specific to appendicitis were reviewed in detail.",
+       "facts": [
+        "F74",
+        "F75"
+       ]
+      },
+      {
+       "text": "Ondansetron ODT 4 mg, 1 tab q8h PRN nausea (disp 12) was started, with follow-up with primary care in 2 to 3 days and return precautions for pain moving to the right lower abdomen, fever over 101 F, persistent vomiting, or worsening pain.",
+       "facts": [
+        "F40",
+        "F41",
+        "F42"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E2",
+     "sentences": [
+      {
+       "text": "WBC was 13.8 x10^3/uL (high), absolute neutrophils 11.6 x10^3/uL (high), neutrophils 84%, and lymphocytes 10% (low).",
+       "facts": [
+        "F29",
+        "F43",
+        "F44",
+        "F45"
+       ]
+      },
+      {
+       "text": "Glucose was 112 mg/dL (high), hemoglobin 13.1 g/dL, hematocrit 39.4%, platelets 284 x10^3/uL, sodium 137 mmol/L, potassium 3.6 mmol/L, chloride 101 mmol/L, CO2 22 mmol/L, BUN 14 mg/dL, and creatinine 0.8 mg/dL.",
+       "facts": [
+        "F46",
+        "F47",
+        "F48",
+        "F49",
+        "F50",
+        "F51",
+        "F52",
+        "F53",
+        "F54",
+        "F55"
+       ]
+      },
+      {
+       "text": "AST was 22 U/L, ALT 19 U/L, alkaline phosphatase 71 U/L, total bilirubin 0.9 mg/dL, and lipase 28 U/L.",
+       "facts": [
+        "F56",
+        "F57",
+        "F58",
+        "F59",
+        "F60"
+       ]
+      },
+      {
+       "text": "Urinalysis showed specific gravity 1.025, ketones 1+ (abnormal), negative leukocyte esterase, negative nitrite, negative blood, and negative urine hCG qualitative.",
+       "facts": [
+        "F61",
+        "F62",
+        "F63",
+        "F64",
+        "F65",
+        "F66"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E3",
+     "sentences": [
+      {
+       "text": "Telephone encounter for abdominal pain, fever, and vomiting; pain started around the belly button yesterday and since early this morning is in the lower right abdomen, rated 8/10, worse when walking or going over bumps in the car.",
+       "facts": [
+        "F81",
+        "F82",
+        "F83",
+        "F94"
+       ]
+      },
+      {
+       "text": "Fever was 101.3 F by oral thermometer at 09:30, patient vomited twice this morning and cannot keep ondansetron down, last urinated about 6 hours ago, and no diarrhea since last night.",
+       "facts": [
+        "F84",
+        "F85",
+        "F86",
+        "F87",
+        "F88"
+       ]
+      },
+      {
+       "text": "Patient was told she had a stomach virus; the nurse advised that pain moving to the lower right abdomen with fever can be appendicitis, advised not to eat, and disposition was to go to the ED now.",
+       "facts": [
+        "F90",
+        "F91",
+        "F92"
+       ]
+      },
+      {
+       "text": "The caller declined the recommended level of care; plan was to contact PCP today.",
+       "facts": [
+        "F93"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E4",
+     "sentences": [
+      {
+       "text": "Patient presented with constant right lower abdominal pain (9/10) that moved from the original location, fever and chills overnight, 4 episodes of vomiting, inability to keep fluids down, and did not see her PCP.",
+       "facts": [
+        "F96",
+        "F97",
+        "F98",
+        "F99",
+        "F100",
+        "F101",
+        "F102"
+       ]
+      },
+      {
+       "text": "Exam showed ill appearance with lying still, marked right lower quadrant tenderness, voluntary guarding, rebound, positive Rovsing sign, positive psoas sign, and hypoactive bowel sounds.",
+       "facts": [
+        "F108",
+        "F109",
+        "F110",
+        "F111",
+        "F112",
+        "F113",
+        "F114"
+       ]
+      },
+      {
+       "text": "WBC was 19.6 with 89% neutrophils, lactate 2.4 mmol/L (high), creatinine 1.0, and urine hCG negative.",
+       "facts": [
+        "F115",
+        "F116",
+        "F117",
+        "F118"
+       ]
+      },
+      {
+       "text": "CT abdomen/pelvis with IV contrast was ordered; normal saline 2 L IV, morphine 4 mg IV, ondansetron 4 mg IV, and piperacillin-tazobactam 4.5 g IV were started, and broad-spectrum antibiotics were started.",
+       "facts": [
+        "F119",
+        "F120",
+        "F121",
+        "F122",
+        "F123",
+        "F131"
+       ]
+      },
+      {
+       "text": "Diagnosis was perforated acute appendicitis with periappendiceal abscess (K35.33) and sepsis (A41.9); Dr. Langholm was consulted and took the patient to OR, and she was admitted to General Surgery at 07:35.",
+       "facts": [
+        "F125",
+        "F126",
+        "F127",
+        "F129",
+        "F130"
+       ]
+      },
+      {
+       "text": "Lactate repeat was 1.6 after fluids.",
+       "facts": [
+        "F128"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E5",
+     "sentences": [
+      {
+       "text": "CT abdomen and pelvis with IV contrast showed perforated acute appendicitis with appendicolith and 3.8 cm periappendiceal abscess, with small pelvic free fluid.",
+       "facts": [
+        "F132",
+        "F136"
+       ]
+      },
+      {
+       "text": "Appendix was dilated to 14 mm with wall thickening and an 8 mm appendicolith at the base, with focal wall discontinuity near the tip.",
+       "facts": [
+        "F133"
+       ]
+      },
+      {
+       "text": "The periappendiceal abscess was a rim-enhancing fluid collection measuring 3.8 x 3.1 x 2.9 cm containing small foci of gas, with marked periappendiceal fat stranding.",
+       "facts": [
+        "F134",
+        "F135"
+       ]
+      },
+      {
+       "text": "No free intraperitoneal air outside the collection; mild reactive thickening of the cecum and terminal ileum with no bowel obstruction.",
+       "facts": [
+        "F137",
+        "F138",
+        "F139"
+       ]
+      },
+      {
+       "text": "Liver, gallbladder, pancreas, spleen, adrenals unremarkable; kidneys with no hydronephrosis or stones; uterus and ovaries normal for age with no adnexal mass; lung bases clear.",
+       "facts": [
+        "F140",
+        "F141",
+        "F142",
+        "F143"
+       ]
+      },
+      {
+       "text": "Omnipaque 350 100 mL IV was started.",
+       "facts": [
+        "F144"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E6",
+     "sentences": [
+      {
+       "text": "Preoperative diagnosis was perforated acute appendicitis with periappendiceal abscess; postoperative diagnosis was gangrenous perforated appendicitis with periappendiceal abscess and localized purulent peritonitis.",
+       "facts": [
+        "F145",
+        "F146"
+       ]
+      },
+      {
+       "text": "Procedures were laparoscopic appendectomy, drainage of periappendiceal abscess, placement of 19 Fr Blake drain in the right lower quadrant, and Foley catheter placement.",
+       "facts": [
+        "F147",
+        "F148",
+        "F149",
+        "F163"
+       ]
+      },
+      {
+       "text": "Operative findings included about 60 mL of purulent fluid in the right lower quadrant and pelvis, gangrenous appendix with perforation near the tip walled off by omentum and cecum, and extruded appendicolith found in the abscess cavity.",
+       "facts": [
+        "F153"
+       ]
+      },
+      {
+       "text": "Anesthesia was general endotracheal; peritoneal fluid was sent for aerobic and anaerobic culture, and appendix with appendicolith was sent to pathology.",
+       "facts": [
+        "F157",
+        "F158",
+        "F162"
+       ]
+      },
+      {
+       "text": "Piperacillin-tazobactam was continued; patient was extubated and to PACU in stable condition with no complications.",
+       "facts": [
+        "F150",
+        "F151",
+        "F152",
+        "F159",
+        "F160",
+        "F161"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E7",
+     "sentences": [
+      {
+       "text": "Diagnosis was acute gangrenous appendicitis with perforation and periappendiceal abscess, with appendicolith and viable margin; no dysplasia or malignancy.",
+       "facts": [
+        "F164",
+        "F165",
+        "F166",
+        "F167"
+       ]
+      },
+      {
+       "text": "Gross specimen: appendix 7.2 cm long and up to 1.3 cm in diameter, serosa dusky and covered by fibrinopurulent exudate, 0.4 cm perforation 1.0 cm from the tip, separate hard tan-brown appendicolith 0.8 cm, stapled margin.",
+       "facts": [
+        "F168"
+       ]
+      },
+      {
+       "text": "Microscopic: transmural acute inflammation with mucosal ulceration and extensive necrosis of the wall near the tip, with perforation and serosal abscess formation; proximal appendix and margin show acute inflammation.",
+       "facts": [
+        "F169"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E8",
+     "sentences": [
+      {
+       "text": "Hospital admission and discharge with admitting diagnosis of perforated acute appendicitis with periappendiceal abscess and sepsis.",
+       "facts": [
+        "F170",
+        "F171",
+        "F172"
+       ]
+      },
+      {
+       "text": "Patient presented with right lower quadrant pain and fever to 102.4 F, WBC 19.6, CT showed perforated appendicitis with a 3.8 cm abscess, and piperacillin-tazobactam was started.",
+       "facts": [
+        "F177",
+        "F178",
+        "F179",
+        "F181",
+        "F182"
+       ]
+      },
+      {
+       "text": "Laparoscopic appendectomy, drainage of abscess, and drain placement were performed by Dr. Langholm; postoperative ileus resolved by POD3, and peritoneal culture grew E. coli sensitive to amoxicillin-clavulanate.",
+       "facts": [
+        "F176",
+        "F183",
+        "F184"
+       ]
+      },
+      {
+       "text": "Acute gangrenous perforated appendicitis with periappendiceal abscess (K35.33) and sepsis resolved after surgery; pathology confirmed gangrenous perforated appendicitis without neoplasm.",
+       "facts": [
+        "F173",
+        "F174",
+        "F186"
+       ]
+      },
+      {
+       "text": "The drain was removed before discharge; pain was 2/10, patient was stable, afebrile for more than 48 hours, tolerating a regular diet, and ambulating independently.",
+       "facts": [
+        "F187",
+        "F188",
+        "F189"
+       ]
+      },
+      {
+       "text": "Amoxicillin-clavulanate 875/125 mg PO BID x 5 days was started, with acetaminophen 1,000 mg PO q8h PRN pain, oxycodone 5 mg PO q6h PRN severe pain (disp 8, no refills), docusate 100 mg PO BID while taking oxycodone, and oral contraceptive resumed.",
+       "facts": [
+        "F185",
+        "F190",
+        "F191",
+        "F192",
+        "F193",
+        "F194"
+       ]
+      },
+      {
+       "text": "No lifting over 15 lb for 4 weeks, off work for 2 weeks, follow-up with Dr. Langholm in 10 to 14 days.",
+       "facts": [
+        "F195",
+        "F196",
+        "F197"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E9",
+     "sentences": [
+      {
+       "text": "Pain was 5/10 at incisions, controlled with acetaminophen and oxycodone PRN; nausea improved with no vomiting overnight, no flatus yet, and patient ambulated in hall twice with nursing.",
+       "facts": [
+        "F200",
+        "F201",
+        "F202",
+        "F203",
+        "F204",
+        "F205",
+        "F206"
+       ]
+      },
+      {
+       "text": "Abdomen was soft, appropriately tender at port sites, mildly distended; incisions clean and dry.",
+       "facts": [
+        "F216",
+        "F217"
+       ]
+      },
+      {
+       "text": "WBC 15.2 (high), Hgb 11.8, K 3.4 (low), Cr 0.8; peritoneal fluid culture showed gram-negative rods, preliminary E. coli, with sensitivities pending.",
+       "facts": [
+        "F219",
+        "F220",
+        "F221",
+        "F222",
+        "F223",
+        "F224"
+       ]
+      },
+      {
+       "text": "Diagnosis was POD1 after laparoscopic appendectomy and abscess drainage for gangrenous perforated appendicitis; patient was clinically improving.",
+       "facts": [
+        "F225",
+        "F226",
+        "F227"
+       ]
+      },
+      {
+       "text": "Piperacillin-tazobactam 4.5 g IV q8h to continue and adjust to culture results; clear liquid diet to advance as tolerated; potassium chloride 20 mEq PO x 1 started, enoxaparin 40 mg SC daily for DVT prophylaxis, incentive spirometry, ambulation 4 times a day, and drain to bulb suction with output recorded.",
+       "facts": [
+        "F228",
+        "F229",
+        "F230",
+        "F231",
+        "F232",
+        "F233",
+        "F234"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E10",
+     "sentences": [
+      {
+       "text": "Pain was 3/10 using acetaminophen only since yesterday, tolerating a regular diet, passing flatus, with a small bowel movement this morning, and walking the halls independently.",
+       "facts": [
+        "F237",
+        "F238",
+        "F239",
+        "F240",
+        "F241"
+       ]
+      },
+      {
+       "text": "Abdomen was soft, nondistended with mild port site tenderness; incisions healing with no erythema.",
+       "facts": [
+        "F246",
+        "F247"
+       ]
+      },
+      {
+       "text": "WBC 10.4; peritoneal fluid culture final was E. coli, resistant to ampicillin, sensitive to amoxicillin-clavulanate, ceftriaxone, and ciprofloxacin, with no anaerobes isolated.",
+       "facts": [
+        "F248",
+        "F249"
+       ]
+      },
+      {
+       "text": "Diagnosis was POD4 after laparoscopic appendectomy and abscess drainage with ileus resolved; piperacillin-tazobactam was stopped and amoxicillin-clavulanate 875/125 mg PO BID was started to complete 7 days of antibiotics.",
+       "facts": [
+        "F250",
+        "F251",
+        "F252",
+        "F253"
+       ]
+      },
+      {
+       "text": "Plan was to remove drain tomorrow if output remains low and anticipate discharge home tomorrow.",
+       "facts": [
+        "F254",
+        "F255"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E11",
+     "sentences": [
+      {
+       "text": "Postoperative clinic visit; patient finished amoxicillin-clavulanate as prescribed, stopped oxycodone (not needed for over a week), no fever, eating normally with normal bowel movements, and pain 1/10 only when twisting or getting up from a chair.",
+       "facts": [
+        "F257",
+        "F259",
+        "F260",
+        "F261",
+        "F262",
+        "F263"
+       ]
+      },
+      {
+       "text": "Abdomen was soft, nontender, nondistended; umbilical and suprapubic incisions healed; left lower quadrant drain site healed with a small scab, no erythema or drainage; no hernia on Valsalva.",
+       "facts": [
+        "F268",
+        "F269",
+        "F270"
+       ]
+      },
+      {
+       "text": "Patient was doing well after laparoscopic appendectomy for gangrenous perforated appendicitis with abscess, with no signs of residual abscess or wound infection; pathology reviewed again was benign.",
+       "facts": [
+        "F271",
+        "F272",
+        "F273",
+        "F274"
+       ]
+      },
+      {
+       "text": "May return to work next week; no lifting over 15 lb for 2 more weeks, then no restrictions; no imaging needed unless fever or pain returns; colonoscopy not needed at her age given benign pathology; follow up as needed.",
+       "facts": [
+        "F275",
+        "F276",
+        "F277",
+        "F278",
+        "F279"
+       ]
+      }
+     ]
+    }
+   ],
+   "disagreements": [
+    {
+     "facts": [
+      "F22",
+      "F68"
+     ],
+     "about": "finding",
+     "text": "right lower quadrant tenderness absent vs present"
+    }
+   ]
+  }
+ }
+}

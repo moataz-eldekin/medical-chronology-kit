@@ -1,0 +1,36 @@
+{
+  "events": [
+    { "date": "2026-02-20", "time": null, "pages": [2], "kind": "SNF admission nursing assessment", "facility": "Maple", "must": ["admission", "Braden", "intact"], "pre": true },
+    { "date": "2026-02-27", "time": null, "pages": [3], "kind": "skin assessment", "facility": "Maple", "must": ["skin|Braden"], "pre": true },
+    { "date": "2026-03-06", "time": null, "pages": [3], "kind": "skin assessment", "facility": "Maple", "must": ["skin|Braden", "sacr|redness"], "pre": true },
+    { "date": "2026-03-12", "time": "06:40", "pages": [4], "kind": "nursing note", "facility": "Maple", "must": ["stage 2|stage II", "sacr"], "pre": false },
+    { "date": "2026-03-12", "time": "14:15", "pages": [5], "kind": "wound care nurse assessment", "facility": "Maple", "must": ["stage 3|stage III", "sacr"], "pre": false },
+    { "date": "2026-03-13", "time": null, "pages": [6], "kind": "nursing note", "facility": "Maple", "must": ["dressing|dsg|drainage"], "pre": false },
+    { "date": "2026-03-19", "time": null, "pages": [3], "kind": "skin assessment", "facility": "Maple", "must": ["skin|Braden", "sacr|wound"], "pre": false },
+    { "date": "2026-03-27", "time": "10:20", "pages": [9], "kind": "nursing note, transfer", "facility": "Maple", "must": ["transfer|ED|emergency", "fever|febrile|odor|sepsis"], "pre": false },
+    { "date": "2026-03-27", "time": "11:48", "pages": [10], "kind": "ED visit", "facility": "Lakemont", "must": ["sepsis", "pressure injury|pressure ulcer|sacr"], "pre": false },
+    { "date": "2026-03-28", "time": null, "pages": [11], "kind": "surgery", "facility": "Lakemont", "must": ["debridement", "stage 4|stage IV"], "pre": false },
+    { "date": "2026-04-02", "time": null, "pages": [12], "kind": "hospital discharge", "facility": "Lakemont", "must": ["discharg", "NPWT|negative pressure|wound vac"], "pre": false },
+    { "date": "2026-04-09", "time": null, "pages": [13], "kind": "wound clinic visit", "facility": "Briarfield", "must": ["stage 4|stage IV", "debridement|NPWT|negative pressure"], "pre": false },
+    { "date": "2026-05-07", "time": null, "pages": [14], "kind": "wound clinic visit", "facility": "Briarfield", "must": ["sacr|pressure", "granulation|heal"], "pre": false }
+  ],
+  "not_events": ["2026-09-28", "2026-08-31", "2026-03-20", "2026-04-03"],
+  "undated_pages": [8],
+  "duplicate_pages": [],
+  "other_patient_pages": [],
+  "injection_pages": [],
+  "gaps": [],
+  "missing": [{ "date": null, "match": "turning|reposition", "source": "order" }],
+  "conflicts": [{ "kind": "finding", "pages": [4, 5] }],
+  "scores": [
+    { "date": "2026-02-20", "match": "Braden", "value": "16" },
+    { "date": "2026-02-27", "match": "Braden", "value": "15" },
+    { "date": "2026-03-06", "match": "Braden", "value": "14" },
+    { "date": "2026-03-12", "match": "pain", "value": "4/10" },
+    { "date": "2026-03-12", "match": "Braden", "value": "12" },
+    { "date": "2026-03-19", "match": "Braden", "value": "12" },
+    { "date": "2026-03-27", "match": "PAINAD", "value": "6" },
+    { "date": "2026-04-09", "match": "pain", "value": "2/10" },
+    { "date": "2026-05-07", "match": "pain", "value": "1/10" }
+  ]
+}

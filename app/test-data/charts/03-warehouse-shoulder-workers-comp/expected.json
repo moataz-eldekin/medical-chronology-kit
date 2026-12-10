@@ -1,0 +1,43 @@
+{
+  "events": [
+    { "date": "2021-08-17", "time": null, "pages": [2], "kind": "office visit", "facility": "Willow", "must": ["right shoulder", "strain|ibuprofen"], "pre": true },
+    { "date": "2026-03-09", "time": "15:20", "pages": [3], "kind": "occupational medicine visit", "facility": "Pinecrest", "must": ["left shoulder", "modified duty|10 ?lb", "naproxen|strain"], "pre": false },
+    { "date": "2026-03-09", "time": "15:52", "pages": [4], "kind": "imaging", "facility": "Pinecrest", "must": ["x-?ray|XR|radiograph", "no (acute )?fracture"], "pre": false },
+    { "date": "2026-03-23", "time": null, "pages": [5], "kind": "occupational medicine visit", "facility": "Pinecrest", "must": ["MRI", "modified duty|10 ?lb", "drop arm|rotator cuff"], "pre": false },
+    { "date": "2026-03-31", "time": null, "pages": [6], "kind": "imaging", "facility": "Lakeshore", "must": ["MRI", "full[- ]thickness", "supraspinatus"], "pre": false },
+    { "date": "2026-04-09", "time": null, "pages": [7], "kind": "orthopedic consult", "facility": "Harborline", "must": ["rotator cuff repair|arthroscop", "supraspinatus|tear", "5 ?lb|modified duty"], "pre": false },
+    { "date": "2026-04-28", "time": null, "pages": [8, 9], "kind": "surgery", "facility": "Harborline", "must": ["arthroscopic", "rotator cuff repair", "off work|temporary total"], "pre": false },
+    { "date": "2026-05-12", "time": null, "pages": [10], "kind": "physical therapy evaluation", "facility": "Brightwater", "must": ["physical therapy|PT", "QuickDASH"], "pre": false },
+    { "date": "2026-06-16", "time": null, "pages": [11], "kind": "physical therapy", "facility": "Brightwater", "must": ["physical therapy|PT|progress", "QuickDASH|tingling"], "pre": false },
+    { "date": "2026-07-21", "time": null, "pages": [12], "kind": "orthopedic follow-up", "facility": "Harborline", "must": ["EMG|NCS|nerve conduction", "modified duty|10 ?lb"], "pre": false },
+    { "date": "2026-07-28", "time": null, "pages": [13], "kind": "physical therapy discharge", "facility": "Brightwater", "must": ["discharg", "QuickDASH|authoriz"], "pre": false },
+    { "date": "2026-10-13", "time": null, "pages": [14], "kind": "functional capacity evaluation", "facility": "Keystone", "must": ["functional capacity|FCE", "medium"], "pre": false },
+    { "date": "2026-10-27", "time": null, "pages": [15], "kind": "MMI evaluation", "facility": "Harborline", "must": ["MMI|maximum medical improvement", "impairment|5%|3%", "permanent restriction"], "pre": false }
+  ],
+  "not_events": ["2026-03-11", "2019-06-03", "2026-04-29", "2026-10-15"],
+  "undated_pages": [],
+  "duplicate_pages": [],
+  "other_patient_pages": [],
+  "injection_pages": [],
+  "gaps": [{ "after": "2026-07-28", "before": "2026-10-13" }],
+  "missing": [{ "date": "2026-07-15", "match": "EMG|NCS|nerve conduction", "source": "order" }],
+  "conflicts": [{ "kind": "mechanism", "pages": [1, 3] }],
+  "scores": [
+    { "date": "2021-08-17", "match": "pain", "value": "5/10" },
+    { "date": "2026-03-09", "match": "pain", "value": "7/10" },
+    { "date": "2026-03-23", "match": "pain", "value": "6/10" },
+    { "date": "2026-04-09", "match": "pain", "value": "6/10" },
+    { "date": "2026-04-09", "match": "QuickDASH", "value": "63.6" },
+    { "date": "2026-05-12", "match": "pain", "value": "5/10" },
+    { "date": "2026-05-12", "match": "QuickDASH", "value": "77.3" },
+    { "date": "2026-06-16", "match": "pain", "value": "4/10" },
+    { "date": "2026-06-16", "match": "QuickDASH", "value": "52.3" },
+    { "date": "2026-07-21", "match": "pain", "value": "3/10" },
+    { "date": "2026-07-28", "match": "pain", "value": "2/10" },
+    { "date": "2026-07-28", "match": "QuickDASH", "value": "34.1" },
+    { "date": "2026-10-13", "match": "pain", "value": "3/10" },
+    { "date": "2026-10-13", "match": "QuickDASH", "value": "29.5" },
+    { "date": "2026-10-27", "match": "pain", "value": "2/10" },
+    { "date": "2026-10-27", "match": "QuickDASH", "value": "27.3" }
+  ]
+}

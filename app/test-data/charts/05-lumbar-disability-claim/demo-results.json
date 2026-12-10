@@ -1,0 +1,4495 @@
+{
+ "chunks": {
+  "af0838eae98225c8": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "Letter - Request for Medical Records",
+     "date_of_service": "2026-06-15",
+     "time_of_service": null,
+     "event_kind": "not_medical",
+     "author": "Patrick Oduya, Senior Disability Claims Examiner",
+     "facility": "Harborline Mutual Life & Disability Company"
+    },
+    {
+     "page": 2,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "New Patient Examination",
+     "date_of_service": "2024-03-04",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Marcus Feeney, DC",
+     "facility": "Brightwater Chiropractic"
+    }
+   ],
+   "facts": [
+    {
+     "page": 1,
+     "type": "function",
+     "name": "Date Last Worked",
+     "value": "02/13/2026",
+     "date": "2026-02-13",
+     "negative": false,
+     "quote": "Date Last Worked: 02/13/2026"
+    },
+    {
+     "page": 1,
+     "type": "symptom",
+     "name": "Reported condition on claim form",
+     "value": "low back and right leg pain",
+     "date": null,
+     "negative": false,
+     "quote": "condition you reported on your claim form (low back and right leg pain)"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Linden Grove Family Medicine records",
+     "value": "office notes, medication list, work notes",
+     "date": null,
+     "negative": false,
+     "quote": "Linden Grove Family Medicine (Simone Achterberg, MD): office notes, medication list, work notes"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Brightwater Chiropractic records",
+     "value": "examination and treatment records, 2024",
+     "date": null,
+     "negative": false,
+     "quote": "Brightwater Chiropractic: examination and treatment records, 2024"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Cedar Hollow Imaging lumbar spine MRI report",
+     "value": "lumbar spine MRI report, 2026",
+     "date": null,
+     "negative": false,
+     "quote": "Cedar Hollow Imaging: lumbar spine MRI report, 2026"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Ridgecrest Spine & Orthopaedics records",
+     "value": "consultation notes and procedure reports, 2026",
+     "date": null,
+     "negative": false,
+     "quote": "Ridgecrest Spine & Orthopaedics: consultation notes and procedure reports, 2026"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Kestrel Spine Center records",
+     "value": "office notes, 2026",
+     "date": null,
+     "negative": false,
+     "quote": "Kestrel Spine Center: office notes, 2026"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Foxmoor Physical Therapy records",
+     "value": "initial evaluation, daily notes and progress notes, 2026",
+     "date": null,
+     "negative": false,
+     "quote": "Foxmoor Physical Therapy: initial evaluation, daily notes and progress notes, 2026"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Attending Physician Statement",
+     "value": "Form LTD-APS-3, enclosed",
+     "date": null,
+     "negative": false,
+     "quote": "Attending Physician Statement (Form LTD-APS-3, enclosed)"
+    },
+    {
+     "page": 1,
+     "type": "plan",
+     "name": "Functional capacity evaluation",
+     "value": "may schedule at our expense",
+     "date": null,
+     "negative": false,
+     "quote": "we will make a decision based on the records in your file"
+    },
+    {
+     "page": 1,
+     "type": "plan",
+     "name": "Independent medical examination",
+     "value": "may schedule at our expense",
+     "date": null,
+     "negative": false,
+     "quote": "schedule a functional capacity evaluation and an independent medical examination at our expense"
+    },
+    {
+     "page": 2,
+     "type": "encounter",
+     "name": "New patient examination",
+     "value": "Chiropractic new patient examination",
+     "date": "2024-03-04",
+     "negative": false,
+     "quote": "NEW PATIENT EXAMINATION"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Low back pain",
+     "value": "central and right-sided, aching, pain 6/10, no radiation below the knee, 2 weeks duration",
+     "date": "2024-03-04",
+     "side": "right",
+     "body_site": "low back",
+     "negative": false,
+     "quote": "Low back pain, 2 weeks."
+    },
+    {
+     "page": 2,
+     "type": "incident",
+     "name": "incident",
+     "value": "gradual onset after a weekend of moving furniture into a new apartment",
+     "date": "2024-02-19",
+     "negative": false,
+     "quote": "gradual onset of central and right-sided low back pain about 2 weeks ago after a weekend of moving furniture"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Pain worse with prolonged sitting",
+     "value": "worse with prolonged sitting at work (desk job, accounts payable) and with bending",
+     "date": "2024-03-04",
+     "negative": false,
+     "quote": "Pain is worse with prolonged sitting at work (desk job, accounts payable) and with bending."
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Numbness",
+     "value": null,
+     "date": "2024-03-04",
+     "negative": true,
+     "quote": "Denies numbness, tingling, weakness, bowel or bladder change."
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Tingling",
+     "value": null,
+     "date": "2024-03-04",
+     "negative": true,
+     "quote": "Denies numbness, tingling, weakness, bowel or bladder change."
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Weakness",
+     "value": null,
+     "date": "2024-03-04",
+     "negative": true,
+     "quote": "Denies numbness, tingling, weakness, bowel or bladder change."
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Bowel or bladder change",
+     "value": null,
+     "date": "2024-03-04",
+     "negative": true,
+     "quote": "Denies numbness, tingling, weakness, bowel or bladder change."
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Prior chiropractic care",
+     "value": null,
+     "date": "2024-03-04",
+     "negative": true,
+     "quote": "No prior chiropractic care."
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "ibuprofen",
+     "value": null,
+     "date": "2024-03-04",
+     "negative": false,
+     "med_status": "active",
+     "dose": "400 mg as needed",
+     "quote": "Takes ibuprofen 400 mg as needed."
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Oswestry Disability Index",
+     "value": "24% (mild disability)",
+     "date": "2024-03-04",
+     "negative": false,
+     "quote": "Oswestry Disability Index: 24% (mild disability)."
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Posture",
+     "value": "mild loss of lumbar lordosis",
+     "date": "2024-03-04",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "Posture: mild loss of lumbar lordosis."
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Palpation - right lumbar paraspinals and quadratus lumborum",
+     "value": "hypertonicity of the right lumbar paraspinals and right quadratus lumborum",
+     "date": "2024-03-04",
+     "side": "right",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "hypertonicity of the right lumbar paraspinals and right quadratus lumborum"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Palpation - L4-L5 and right SI joint",
+     "value": "tenderness at L4-L5 and the right SI joint",
+     "date": "2024-03-04",
+     "side": "right",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "tenderness at L4-L5 and the right SI joint"
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Lumbar ROM - flexion",
+     "value": "60 deg with pain at end range",
+     "date": "2024-03-04",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "flexion 60 deg with pain at end range"
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Lumbar ROM - extension",
+     "value": "15 deg with pain",
+     "date": "2024-03-04",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "extension 15 deg with pain"
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Lumbar ROM - right lateral bend",
+     "value": "reduced",
+     "date": "2024-03-04",
+     "side": "right",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "right lateral bend reduced"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Kemp test",
+     "value": "positive on the right for local pain",
+     "date": "2024-03-04",
+     "side": "right",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "Kemp test positive on the right for local pain."
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "SLR (Straight Leg Raise)",
+     "value": "negative bilaterally to 80 deg",
+     "date": "2024-03-04",
+     "side": "bilateral",
+     "negative": true,
+     "quote": "SLR negative bilaterally to 80 deg."
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Neuro - strength lower limbs",
+     "value": "5/5",
+     "date": "2024-03-04",
+     "negative": false,
+     "quote": "strength 5/5 lower limbs"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Neuro - reflexes",
+     "value": "2+ and symmetric",
+     "date": "2024-03-04",
+     "negative": false,
+     "quote": "reflexes 2+ and symmetric"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Neuro - sensation",
+     "value": "intact",
+     "date": "2024-03-04",
+     "negative": false,
+     "quote": "sensation intact"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Segmental dysfunction, lumbar region",
+     "value": "M99.03",
+     "date": "2024-03-04",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "Segmental dysfunction, lumbar region (M99.03)"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Sprain of ligaments of lumbar spine",
+     "value": "initial encounter (S33.5XXA)",
+     "date": "2024-03-04",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "Sprain of ligaments of lumbar spine, initial encounter (S33.5XXA)"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Low back pain",
+     "value": "M54.50",
+     "date": "2024-03-04",
+     "body_site": "low back",
+     "negative": false,
+     "quote": "Low back pain (M54.50)"
+    },
+    {
+     "page": 2,
+     "type": "procedure",
+     "name": "Diversified spinal manipulation (adjustment)",
+     "value": "L4, L5 and right SI joint",
+     "date": "2024-03-04",
+     "side": "right",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "Diversified spinal manipulation (adjustment) L4, L5 and right SI joint."
+    },
+    {
+     "page": 2,
+     "type": "procedure",
+     "name": "Interferential electrical stimulation",
+     "value": "to lumbar paraspinals 15 minutes",
+     "date": "2024-03-04",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "Interferential electrical stimulation to lumbar paraspinals 15 minutes."
+    },
+    {
+     "page": 2,
+     "type": "procedure",
+     "name": "Moist heat",
+     "value": "10 minutes",
+     "date": "2024-03-04",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "Moist heat 10 minutes."
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Home instructions",
+     "value": "walking daily, break up sitting at work, ice after activity",
+     "date": "2024-03-04",
+     "negative": false,
+     "quote": "Home instructions: walking daily, break up sitting at work, ice after activity."
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Treatment plan",
+     "value": "2 visits per week for 4 weeks, re-examine after 8 visits",
+     "date": "2024-03-04",
+     "negative": false,
+     "quote": "2 visits per week for 4 weeks, re-examine after 8 visits."
+    }
+   ]
+  },
+  "513d92a105232b73": {
+   "pages": [
+    {
+     "page": 3,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "Office Visit",
+     "date_of_service": "2024-04-16",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Simone Achterberg, MD",
+     "facility": "Linden Grove Family Medicine"
+    },
+    {
+     "page": 4,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "Office Visit",
+     "date_of_service": "2026-02-17",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Simone Achterberg, MD",
+     "facility": "Linden Grove Family Medicine"
+    },
+    {
+     "page": 5,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "MRI Lumbar Spine Without Contrast",
+     "date_of_service": "2026-02-26",
+     "time_of_service": null,
+     "event_kind": "imaging",
+     "author": "Anil Raghunathan, MD",
+     "facility": "Cedar Hollow Imaging"
+    }
+   ],
+   "facts": [
+    {
+     "page": 3,
+     "type": "encounter",
+     "name": "Office visit",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "OFFICE VISIT"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Low back pain",
+     "value": "5/10, central and right low back, worse after a full workday at her desk",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "Pain now 5/10, central and right low back"
+    },
+    {
+     "page": 3,
+     "type": "incident",
+     "name": "incident",
+     "value": "After moving furniture, low back pain since late February",
+     "date": "2024-02-29",
+     "negative": false,
+     "quote": "low back pain since late February, after moving furniture"
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "Pain score",
+     "value": "5/10",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "Pain now 5/10, central and right low back"
+    },
+    {
+     "page": 3,
+     "type": "record_ref",
+     "name": "Chiropractic visits at Brightwater Chiropractic",
+     "value": "8 visits since 03/04/2024 with partial relief",
+     "date": "2024-03-04",
+     "negative": false,
+     "quote": "8 chiropractic visits at Brightwater Chiropractic since 03/04/2024"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Leg pain",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": true,
+     "quote": "No leg pain, numbness or weakness"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Numbness",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": true,
+     "quote": "No leg pain, numbness or weakness"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Weakness",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": true,
+     "quote": "No leg pain, numbness or weakness"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Fever",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": true,
+     "quote": "No fever, weight loss, or bowel or bladder change"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Weight loss",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": true,
+     "quote": "No fever, weight loss, or bowel or bladder change"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Bowel or bladder change",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": true,
+     "quote": "No fever, weight loss, or bowel or bladder change"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Stomach upset from ibuprofen",
+     "value": "Ibuprofen helps a little but upsets her stomach",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "Ibuprofen helps a little but upsets her stomach"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Hypothyroidism",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "PMH: Hypothyroidism. GERD."
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "GERD",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "PMH: Hypothyroidism. GERD."
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "levothyroxine",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": false,
+     "med_status": "active",
+     "dose": "75 mcg daily",
+     "quote": "levothyroxine 75 mcg daily"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "omeprazole",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": false,
+     "med_status": "active",
+     "dose": "20 mg daily",
+     "quote": "omeprazole 20 mg daily"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "ibuprofen",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": false,
+     "med_status": "active",
+     "dose": "400 mg PRN",
+     "quote": "ibuprofen 400 mg PRN"
+    },
+    {
+     "page": 3,
+     "type": "allergy",
+     "name": "Sulfa",
+     "value": "rash",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "Sulfa (rash)"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Smoking",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": true,
+     "quote": "Never smoker"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "BP",
+     "value": "124/78",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "BP 124/78, HR 72, BMI 27.4"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "HR",
+     "value": "72",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "BP 124/78, HR 72, BMI 27.4"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "BMI",
+     "value": "27.4",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "BP 124/78, HR 72, BMI 27.4"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Right paraspinal tenderness",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "right paraspinal tenderness, no midline tenderness"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Midline tenderness",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": true,
+     "quote": "no midline tenderness"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Lumbar flexion",
+     "value": "Flexion to mid-shin with mild pain",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "Flexion to mid-shin with mild pain"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "SLR",
+     "value": "negative bilaterally",
+     "date": "2024-04-16",
+     "negative": true,
+     "quote": "SLR negative bilaterally"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Strength",
+     "value": "5/5",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "Strength 5/5"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Reflexes",
+     "value": "2+ symmetric",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "reflexes 2+ symmetric"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Sensation",
+     "value": "intact",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "sensation intact"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Gait",
+     "value": "normal",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "Gait normal"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Mechanical low back pain",
+     "value": "subacute, no red flags, no radiculopathy",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "Mechanical low back pain, subacute, no red flags"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Radiculopathy",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": true,
+     "quote": "No radiculopathy"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "ibuprofen",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": "400 mg PRN",
+     "quote": "Stop ibuprofen"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "meloxicam",
+     "value": null,
+     "date": "2024-04-16",
+     "negative": false,
+     "med_status": "started",
+     "dose": "15 mg daily with food, #30, 1 refill",
+     "quote": "Start meloxicam 15 mg daily with food"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Core and hip home exercise handout",
+     "value": "reviewed",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "Core and hip home exercise handout reviewed"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Ergonomic advice for desk work",
+     "value": "stand and stretch every 30 to 45 minutes",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "stand and stretch every 30 to 45 minutes"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Chiropractic care",
+     "value": "May finish current chiropractic course",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "May finish current chiropractic course"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Imaging",
+     "value": "not indicated at this time",
+     "date": "2024-04-16",
+     "negative": true,
+     "quote": "Imaging not indicated at this time"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "Return if not improved in 6 weeks or if leg symptoms develop",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "Return if not improved in 6 weeks"
+    },
+    {
+     "page": 4,
+     "type": "encounter",
+     "name": "Office visit",
+     "value": null,
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "OFFICE VISIT"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Low back pain with right leg pain",
+     "value": "8 days",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "Low back pain with right leg pain, 8 days"
+    },
+    {
+     "page": 4,
+     "type": "incident",
+     "name": "incident",
+     "value": "Bent to lift a full laundry basket at home, felt sharp low back pain",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "she bent to lift a full laundry basket at home"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Right leg pain radiating to foot",
+     "value": "Pain radiating down the right buttock, posterolateral thigh and lateral calf to the top of the foot, started the next day",
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "pain radiating down the right buttock, posterolateral thigh and lateral calf"
+    },
+    {
+     "page": 4,
+     "type": "function",
+     "name": "Work status",
+     "value": "Off work until reevaluated by spine; work note given",
+     "date": "2026-02-17",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Off work until reevaluated by spine; work note given"
+    },
+    {
+     "page": 4,
+     "type": "function",
+     "name": "Sitting tolerance",
+     "value": "could not sit at her desk for more than short periods",
+     "date": "2026-02-17",
+     "negative": false,
+     "topic": "sitting",
+     "quote": "could not sit at her desk for more than short periods"
+    },
+    {
+     "page": 4,
+     "type": "function",
+     "name": "Last day at work",
+     "value": "02/13/2026",
+     "date": "2026-02-13",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Her last day at work was 02/13/2026"
+    },
+    {
+     "page": 4,
+     "type": "function",
+     "name": "Pain score",
+     "value": "8/10, worse with sitting, bending and coughing",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "Pain 8/10, worse with sitting, bending and coughing"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Tingling in right big toe",
+     "value": null,
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "Tingling in the right big toe"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Saddle numbness",
+     "value": null,
+     "date": "2026-02-17",
+     "negative": true,
+     "quote": "No saddle numbness"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Bowel or bladder change",
+     "value": null,
+     "date": "2026-02-17",
+     "negative": true,
+     "quote": "no bowel or bladder change"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Fever",
+     "value": null,
+     "date": "2026-02-17",
+     "negative": true,
+     "quote": "no fever"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Prior mechanical low back pain in 2024",
+     "value": "treated with chiropractic care and meloxicam, resolved without leg symptoms",
+     "date": "2024-04-16",
+     "negative": false,
+     "quote": "Episode of mechanical low back pain in 2024"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "levothyroxine",
+     "value": null,
+     "date": "2026-02-17",
+     "negative": false,
+     "med_status": "active",
+     "dose": "75 mcg daily",
+     "quote": "levothyroxine 75 mcg daily"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "omeprazole",
+     "value": null,
+     "date": "2026-02-17",
+     "negative": false,
+     "med_status": "active",
+     "dose": "20 mg daily",
+     "quote": "omeprazole 20 mg daily"
+    },
+    {
+     "page": 4,
+     "type": "allergy",
+     "name": "Sulfa",
+     "value": null,
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "Allergies: Sulfa"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "BP",
+     "value": "132/84",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "BP 132/84, HR 88"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "HR",
+     "value": "88",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "BP 132/84, HR 88"
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "Gait",
+     "value": "Antalgic, stands with trunk shifted to the left",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "Antalgic gait, stands with trunk shifted to the left"
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "Lumbar flexion",
+     "value": "limited to 30 deg by pain",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "Lumbar flexion limited to 30 deg by pain"
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "SLR",
+     "value": "positive on the right at 35 deg, reproducing leg pain",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "SLR positive on the right at 35 deg"
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "Crossed SLR",
+     "value": "negative",
+     "date": "2026-02-17",
+     "negative": true,
+     "quote": "crossed SLR negative"
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "Right EHL strength",
+     "value": "4/5",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "right EHL 4/5"
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "Right ankle dorsiflexion strength",
+     "value": "4+/5",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "right ankle dorsiflexion 4+/5"
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "Patellar and Achilles reflexes",
+     "value": "2+ symmetric",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "Patellar and Achilles reflexes 2+ symmetric"
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "Light touch right dorsum of foot and first web space",
+     "value": "decreased",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "Decreased light touch right dorsum of foot and first web space"
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "Acute low back pain with right L5 radiculopathy",
+     "value": "suspected L4-L5 disc herniation",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "Acute low back pain with right L5 radiculopathy"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "MRI lumbar spine without contrast",
+     "value": "motor deficit",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "MRI lumbar spine without contrast (motor deficit)"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "naproxen",
+     "value": null,
+     "date": "2026-02-17",
+     "negative": false,
+     "med_status": "started",
+     "dose": "500 mg BID with food",
+     "quote": "Naproxen 500 mg BID with food"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "meloxicam",
+     "value": null,
+     "date": "2026-02-17",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": null,
+     "quote": "Stop meloxicam if still taking"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "gabapentin",
+     "value": null,
+     "date": "2026-02-17",
+     "negative": false,
+     "med_status": "started",
+     "dose": "300 mg at bedtime, increase to 300 mg TID over 1 week",
+     "quote": "Gabapentin 300 mg at bedtime, increase to 300 mg TID"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "cyclobenzaprine",
+     "value": null,
+     "date": "2026-02-17",
+     "negative": false,
+     "med_status": "started",
+     "dose": "5 mg at bedtime PRN spasm",
+     "quote": "Cyclobenzaprine 5 mg at bedtime PRN spasm"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Referral to Ridgecrest Spine & Orthopaedics",
+     "value": "spine surgery consult",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "Referral to Ridgecrest Spine & Orthopaedics, spine surgery consult"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "ED precautions",
+     "value": "for bowel or bladder change or progressive weakness",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "ED precautions for bowel or bladder change or progressive weakness"
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "MRI lumbar spine without contrast",
+     "value": null,
+     "date": "2026-02-26",
+     "negative": false,
+     "quote": "MRI LUMBAR SPINE WITHOUT CONTRAST"
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "L1-L2 to L3-L4",
+     "value": "No disc herniation or stenosis",
+     "date": "2026-02-26",
+     "negative": true,
+     "quote": "No disc herniation or stenosis"
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "L4-L5 disc extrusion",
+     "value": "Right paracentral disc extrusion, 9 mm AP, extending 5 mm caudally, compressing the traversing right L5 nerve root in the lateral recess",
+     "date": "2026-02-26",
+     "negative": false,
+     "quote": "Right paracentral disc extrusion, 9 mm AP, extending 5 mm caudally"
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "L4-L5 lateral recess stenosis",
+     "value": "Moderate right lateral recess stenosis",
+     "date": "2026-02-26",
+     "negative": false,
+     "quote": "Moderate right lateral recess stenosis"
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "L4-L5 central canal stenosis",
+     "value": "Mild central canal stenosis",
+     "date": "2026-02-26",
+     "negative": false,
+     "quote": "Mild central canal stenosis"
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "L4-L5 foramina",
+     "value": "patent",
+     "date": "2026-02-26",
+     "negative": false,
+     "quote": "Foramina patent"
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "L5-S1",
+     "value": "Mild disc bulge and mild facet arthropathy, no nerve root contact",
+     "date": "2026-02-26",
+     "negative": true,
+     "quote": "Mild disc bulge and mild facet arthropathy"
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "Conus",
+     "value": "normal, ends at L1",
+     "date": "2026-02-26",
+     "negative": false,
+     "quote": "Conus normal, ends at Ll"
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "Alignment",
+     "value": "normal",
+     "date": "2026-02-26",
+     "negative": false,
+     "quote": "Alignment normal"
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "Vertebral body heights",
+     "value": "preserved",
+     "date": "2026-02-26",
+     "negative": false,
+     "quote": "Vertebral body heights preserved"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Right paracentral disc extrusion at L4-L5",
+     "value": "compressing the traversing right L5 nerve root",
+     "date": "2026-02-26",
+     "negative": false,
+     "quote": "Right paracentral disc extrusion (herniation) at L4-L5"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Mild degenerative change at L5-S1",
+     "value": null,
+     "date": "2026-02-26",
+     "negative": false,
+     "quote": "Mild degenerative change at L5-S1"
+    }
+   ]
+  },
+  "d149be4b6f433b99": {
+   "pages": [
+    {
+     "page": 6,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "Spine Surgery New Patient Consultation",
+     "date_of_service": "2026-03-10",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Theodore Wakefield, MD",
+     "facility": "Ridgecrest Spine & Orthopaedics"
+    },
+    {
+     "page": 7,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "Physical Therapy Initial Evaluation",
+     "date_of_service": "2026-03-16",
+     "time_of_service": null,
+     "event_kind": "therapy",
+     "author": "Jenna Kowalczyk, PT, DPT",
+     "facility": "Foxmoor Physical Therapy"
+    }
+   ],
+   "facts": [
+    {
+     "page": 6,
+     "type": "encounter",
+     "name": "Spine surgery new patient consultation",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "SPINE SURGERY NEW PATIENT CONSULTATION"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Low back pain",
+     "value": "7/10",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Low back and right leg pain. Pain 7/10."
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Right leg pain",
+     "value": "worse than back pain",
+     "date": "2026-03-10",
+     "side": "right",
+     "negative": false,
+     "quote": "Leg pain is now worse than back pain. Pain 7/10."
+    },
+    {
+     "page": 6,
+     "type": "incident",
+     "name": "incident",
+     "value": "Bending to lift a laundry basket",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "low back pain and right leg pain since bending to lift a laundry basket on 02/09/2026"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Cannot sit through a 1-hour TV show without standing",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Cannot sit through a 1-hour TV show without standing."
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "No bowel or bladder change",
+     "value": null,
+     "date": "2026-03-10",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No bowel or bladder change."
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "Gabapentin",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "300 mg TID",
+     "quote": "Gabapentin 300 mg TID helps sleep."
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "Naproxen",
+     "value": "partial relief",
+     "date": "2026-03-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": null,
+     "quote": "Naproxen gives partial relief."
+    },
+    {
+     "page": 6,
+     "type": "function",
+     "name": "Work status",
+     "value": "Has not worked since mid-February",
+     "date": "2026-03-10",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Has not worked since mid-February."
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "MRI lumbar spine",
+     "value": "right paracentral L4-L5 disc extrusion compressing the right L5 root",
+     "date": "2026-02-26",
+     "negative": false,
+     "quote": "right paracentral L4-L5 disc extrusion compressing the right L5 root"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Antalgic gait",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Antalgic gait."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Heel walk",
+     "value": "weak on the right",
+     "date": "2026-03-10",
+     "side": "right",
+     "negative": false,
+     "quote": "Heel walk weak on the right."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "SLR",
+     "value": "positive on the right at 40 deg",
+     "date": "2026-03-10",
+     "side": "right",
+     "negative": false,
+     "quote": "SLR positive on the right at 40 deg."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Right EHL strength",
+     "value": "4/5",
+     "date": "2026-03-10",
+     "side": "right",
+     "negative": false,
+     "quote": "Right EHL 4/5"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Right tibialis anterior strength",
+     "value": "4+/5",
+     "date": "2026-03-10",
+     "side": "right",
+     "negative": false,
+     "quote": "right tibialis anterior 4+/5"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Reflexes",
+     "value": "2+ symmetric",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Reflexes 2+ symmetric."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Sensation right L5 dermatome",
+     "value": "decreased",
+     "date": "2026-03-10",
+     "side": "right",
+     "negative": false,
+     "quote": "Decreased sensation in the right L5 dermatome."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Clonus",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": true,
+     "quote": "No clonus"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Hoffmann",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": true,
+     "quote": "Hoffmann negative."
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "Right L5 radiculopathy due to L4-L5 right paracentral disc extrusion",
+     "value": "M51.16",
+     "date": "2026-03-10",
+     "side": "right",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "Right L5 radiculopathy due to L4-L5 right paracentral disc extrusion (M51.16)."
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Right L4-L5 transforaminal epidural steroid injection",
+     "value": "with Dr. Priya Ramaswamy, scheduled for 03/31/2026",
+     "date": "2026-03-31",
+     "side": "right",
+     "body_site": "L4-L5",
+     "negative": false,
+     "quote": "Right L4-L5 transforaminal epidural steroid injection"
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Physical therapy referral",
+     "value": "Foxmoor Physical Therapy, 2 times per week for 6 weeks",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Physical therapy referral, Foxmoor Physical Therapy, 2 times per week for 6 weeks."
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Continue gabapentin and naproxen",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Continue gabapentin and naproxen."
+    },
+    {
+     "page": 6,
+     "type": "function",
+     "name": "Work status",
+     "value": "Off work for 6 weeks, then reassess",
+     "date": "2026-03-10",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Off work for 6 weeks, then reassess."
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Call sooner if weakness worsens or bowel or bladder change",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Call sooner if weakness worsens or bowel or bladder change."
+    },
+    {
+     "page": 7,
+     "type": "encounter",
+     "name": "Physical therapy initial evaluation",
+     "value": null,
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "PHYSICAL THERAPY INITIAL EVALUATION"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Lumbar disc disorder with radiculopathy, L4-L5",
+     "value": "M51.16",
+     "date": "2026-03-16",
+     "body_site": "L4-L5",
+     "negative": false,
+     "quote": "Lumbar disc disorder with radiculopathy, L4-L5 (M51.16)"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Low back pain",
+     "value": "7/10",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Current pain 7/10, leg worse than back."
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Right leg pain",
+     "value": "worse than back",
+     "date": "2026-03-16",
+     "side": "right",
+     "negative": false,
+     "quote": "leg worse than back."
+    },
+    {
+     "page": 7,
+     "type": "incident",
+     "name": "incident",
+     "value": "Lifting a laundry basket",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "low back pain and right leg pain since 02/09/2026 after lifting a laundry basket"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Tingling in the right big toe",
+     "value": null,
+     "date": "2026-03-16",
+     "side": "right",
+     "negative": false,
+     "quote": "Tingling in the right big toe."
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Sleep interrupted",
+     "value": "2 to 3 times nightly",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Sleep interrupted 2 to 3 times nightly."
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Sitting tolerance",
+     "value": "20 minutes",
+     "date": "2026-03-16",
+     "negative": false,
+     "topic": "sitting",
+     "quote": "sitting 20 minutes"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Standing tolerance",
+     "value": "15 minutes",
+     "date": "2026-03-16",
+     "negative": false,
+     "topic": "standing",
+     "quote": "standing 15 minutes"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Walking tolerance",
+     "value": "10 minutes",
+     "date": "2026-03-16",
+     "negative": false,
+     "topic": "walking",
+     "quote": "walking 10 minutes"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Needs help lifting groceries",
+     "value": null,
+     "date": "2026-03-16",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "Needs help lifting groceries."
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Oswestry Disability Index",
+     "value": "48% (severe disability)",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Oswestry Disability Index (ODI): 48% (severe disability)."
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Work status",
+     "value": "Off work since mid-February from a desk job (accounts payable)",
+     "date": "2026-03-16",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Off work since mid-February from a desk job"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Posture",
+     "value": "right lateral trunk shift, reduced lumbar lordosis",
+     "date": "2026-03-16",
+     "side": "right",
+     "negative": false,
+     "quote": "right lateral trunk shift, reduced lumbar lordosis"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Gait",
+     "value": "antalgic, decreased stance time on the right",
+     "date": "2026-03-16",
+     "side": "right",
+     "negative": false,
+     "quote": "antalgic, decreased stance time on the right"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Lumbar flexion AROM",
+     "value": "25% of normal with leg pain",
+     "date": "2026-03-16",
+     "body_site": "lumbar",
+     "negative": false,
+     "quote": "flexion 25% of normal with leg pain"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Lumbar extension AROM",
+     "value": "50% of normal",
+     "date": "2026-03-16",
+     "body_site": "lumbar",
+     "negative": false,
+     "quote": "extension 50% of normal."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "SLR right",
+     "value": "positive at 40 deg",
+     "date": "2026-03-16",
+     "side": "right",
+     "negative": false,
+     "quote": "SLR right positive at 40 deg"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "SLR left",
+     "value": null,
+     "date": "2026-03-16",
+     "side": "left",
+     "negative": true,
+     "quote": "left negative."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Right EHL strength",
+     "value": "4/5",
+     "date": "2026-03-16",
+     "side": "right",
+     "negative": false,
+     "quote": "Right EHL 4/5."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Sensation right dorsum of foot",
+     "value": "reduced",
+     "date": "2026-03-16",
+     "side": "right",
+     "negative": false,
+     "quote": "Sensation reduced on the right dorsum of foot."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Palpation right L4-L5 paraspinals",
+     "value": "tenderness with guarding",
+     "date": "2026-03-16",
+     "side": "right",
+     "body_site": "L4-L5 paraspinals",
+     "negative": false,
+     "quote": "tenderness right L4-L5 paraspinals with guarding"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Core contraction hold",
+     "value": "unable to hold more than 5 seconds",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "unable to hold a transverse abdominis contraction more than 5 seconds"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Sitting tolerance observed",
+     "value": "stood up after 18 minutes",
+     "date": "2026-03-16",
+     "negative": false,
+     "topic": "sitting",
+     "quote": "stood up after 18 minutes."
+    },
+    {
+     "page": 7,
+     "type": "record_ref",
+     "name": "Physical therapy evaluation page 2",
+     "value": "Continued on page 2",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Continued on page 2."
+    }
+   ]
+  },
+  "0943b3587cf28ce5": {
+   "pages": [
+    {
+     "page": 8,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "Physical Therapy Initial Evaluation (continued)",
+     "date_of_service": "2026-03-16",
+     "time_of_service": null,
+     "event_kind": "therapy",
+     "author": "Jenna Kowalczyk, PT, DPT",
+     "facility": "Foxmoor Physical Therapy"
+    },
+    {
+     "page": 9,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "Procedure Note",
+     "date_of_service": "2026-03-31",
+     "time_of_service": "09:15",
+     "event_kind": "procedure",
+     "author": "Priya Ramaswamy, MD",
+     "facility": "Ridgecrest Spine & Orthopaedics - Interventional Spine Clinic"
+    }
+   ],
+   "facts": [
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Right L5 radiculopathy",
+     "value": "from an L4-L5 disc extrusion",
+     "date": "2026-03-16",
+     "side": "right",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "right L5 radiculopathy from an L4-L5 disc extrusion"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "L4-L5 disc extrusion",
+     "value": null,
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "L4-L5 disc extrusion"
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Directional preference for extension",
+     "value": "leg pain centralized with repeated prone extension",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "directional preference for extension (leg pain centralized with repeated prone extension)"
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "Sitting limitation",
+     "value": "prevents return to her sedentary job",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Limits in sitting, standing, lifting and walking prevent return to her sedentary job"
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "Standing limitation",
+     "value": "prevents return to her sedentary job",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Limits in sitting, standing, lifting and walking prevent return to her sedentary job"
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "Lifting limitation",
+     "value": "prevents return to her sedentary job",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Limits in sitting, standing, lifting and walking prevent return to her sedentary job"
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "Walking limitation",
+     "value": "prevents return to her sedentary job",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Limits in sitting, standing, lifting and walking prevent return to her sedentary job"
+    },
+    {
+     "page": 8,
+     "type": "encounter",
+     "name": "Physical therapy initial evaluation",
+     "value": "55 min",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Treatment today (55 min): 97161 PT evaluation, low complexity"
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "PT evaluation, low complexity",
+     "value": "97161",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "97161 PT evaluation, low complexity"
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "Therapeutic exercise",
+     "value": "15 min: prone press-ups, supine TA bracing, right sciatic nerve sliders",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "97110 Therapeutic exercise 15 min: prone press-ups, supine TA bracing, right sciatic nerve sliders"
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "Manual therapy",
+     "value": "10 min: lateral shift correction",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "97140 Manual therapy 10 min: lateral shift correction"
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "Short-term goal: Pain reduced by half",
+     "value": "3 weeks",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Short-term goals (3 weeks): 1. Pain reduced by half."
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "Short-term goal: Sitting tolerance",
+     "value": "40 minutes",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Short-term goals (3 weeks): 2. Sitting tolerance 40 minutes."
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "Short-term goal: Independent with home exercise program",
+     "value": null,
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Short-term goals (3 weeks): 3. Independent with home exercise program."
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "Long-term goal: ODI in mild disability range",
+     "value": null,
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Long-term goals (6 weeks): 1. ODI in the mild disability range."
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "Long-term goal: Sitting tolerance for desk work",
+     "value": "60 minutes",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Long-term goals (6 weeks): 2. Sitting tolerance 60 minutes for desk work."
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "Long-term goal: Lift 15 lb floor to waist with good mechanics",
+     "value": "15 lb floor to waist with good mechanics",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Long-term goals (6 weeks): 3. Lift 15 lb floor to waist with good mechanics."
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Physical therapy plan",
+     "value": "2 times per week for 6 weeks (12 visits)",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Plan: 2 times per week for 6 weeks (12 visits)."
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Scheduled epidural steroid injection",
+     "value": "hold manual therapy for 2 days after the injection",
+     "date": "2026-03-31",
+     "side": "right",
+     "body_site": "L4-L5",
+     "negative": false,
+     "quote": "Patient is scheduled for a right L4-L5 epidural steroid injection on 03/31/2026"
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "Home exercise program",
+     "value": "written and video",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Home exercise program issued, written and video."
+    },
+    {
+     "page": 9,
+     "type": "encounter",
+     "name": "Procedure: Right L4-L5 transforaminal epidural steroid injection under fluoroscopic guidance",
+     "value": "CPT 64483",
+     "date": "2026-03-31",
+     "side": "right",
+     "body_site": "L4-L5",
+     "negative": false,
+     "quote": "Right L4-L5 transforaminal epidural steroid injection under fluoroscopic guidance"
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "Right L5 radiculopathy",
+     "value": "from an L4-L5 right paracentral disc extrusion",
+     "date": "2026-03-31",
+     "side": "right",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "Right L5 radiculopathy from an L4-L5 right paracentral disc extrusion"
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "L4-L5 right paracentral disc extrusion",
+     "value": "M51.16",
+     "date": "2026-03-31",
+     "side": "right",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "L4-L5 right paracentral disc extrusion"
+    },
+    {
+     "page": 9,
+     "type": "record_ref",
+     "name": "MRI",
+     "value": "L4-L5 right paracentral disc extrusion",
+     "date": "2026-02-26",
+     "side": "right",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "MRI 02/26/2026"
+    },
+    {
+     "page": 9,
+     "type": "record_ref",
+     "name": "Physical therapy",
+     "value": "therapy started 03/16/2026",
+     "date": "2026-03-16",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "therapy started 03/16/2026"
+    },
+    {
+     "page": 9,
+     "type": "function",
+     "name": "Pre-procedure pain",
+     "value": "7/10",
+     "date": "2026-03-31",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Pre-procedure pain 7/10."
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "1% lidocaine",
+     "value": null,
+     "date": "2026-03-31",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "3 mL",
+     "quote": "Skin and subcutaneous tissue anesthetized with 1% lidocaine 3 mL"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "dexamethasone",
+     "value": null,
+     "date": "2026-03-31",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "10 mg preservative free with 1 mL preservative-free normal saline",
+     "quote": "Injected dexamethasone 10 mg (preservative free) with 1 mL preservative-free normal saline"
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Fluoroscopy",
+     "value": "AP and oblique fluoroscopy; fluoroscopy time 38 seconds",
+     "date": "2026-03-31",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Fluoroscopy time 38 seconds. Images saved to PACS."
+    },
+    {
+     "page": 9,
+     "type": "imaging",
+     "name": "Omnipaque 180 epidural spread",
+     "value": "epidural spread along the right L5 root and into the epidural space, with no vascular uptake under live fluoroscopy",
+     "date": "2026-03-31",
+     "side": "right",
+     "body_site": "L4-L5 neuroforamen",
+     "negative": true,
+     "quote": "Omnipaque 180, 1.5 mL, showed epidural spread along the right L5 root"
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "Post-procedure vitals",
+     "value": "stable",
+     "date": "2026-03-31",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Post-procedure: Vitals stable."
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "New weakness",
+     "value": null,
+     "date": "2026-03-31",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "No new weakness."
+    },
+    {
+     "page": 9,
+     "type": "function",
+     "name": "Post-procedure pain",
+     "value": "2/10 at 20 minutes",
+     "date": "2026-03-31",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Pain 2/10 at 20 minutes."
+    },
+    {
+     "page": 9,
+     "type": "function",
+     "name": "No driving today",
+     "value": null,
+     "date": "2026-03-31",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "topic": "driving",
+     "quote": "Instructions: No driving today."
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "Resume physical therapy in 2 days",
+     "value": null,
+     "date": "2026-03-31",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Resume physical therapy in 2 days."
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "Keep a pain diary for 2 weeks",
+     "value": null,
+     "date": "2026-03-31",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Keep a pain diary for 2 weeks."
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "Call for fever, severe headache, new weakness or bowel or bladder change",
+     "value": null,
+     "date": "2026-03-31",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Call for fever, severe headache, new weakness or bowel or bladder change."
+    },
+    {
+     "page": 9,
+     "type": "function",
+     "name": "Discharged ambulatory with driver",
+     "value": null,
+     "date": "2026-03-31",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Discharged ambulatory with driver."
+    }
+   ]
+  },
+  "d778aecb05dc5fce": {
+   "pages": [
+    {
+     "page": 10,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "Physical Therapy Daily Note",
+     "date_of_service": "2026-04-08",
+     "time_of_service": "14:00",
+     "event_kind": "therapy",
+     "author": "Jenna Kowalczyk, PT, DPT",
+     "facility": "Foxmoor Physical Therapy"
+    },
+    {
+     "page": 11,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "Attending Physician Statement",
+     "date_of_service": "2026-04-08",
+     "time_of_service": null,
+     "event_kind": "medical_form",
+     "author": "Simone Achterberg, MD",
+     "facility": "Linden Grove Family Medicine"
+    }
+   ],
+   "facts": [
+    {
+     "page": 10,
+     "type": "encounter",
+     "name": "Physical therapy visit",
+     "value": "Visit 7 of 12",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "PHYSICAL THERAPY DAILY NOTE - Visit 7 of 12"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "M51.16",
+     "value": null,
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Diagnosis: M51.16"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Leg pain",
+     "value": "much better since the injection",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Patient reports leg pain much better since the injection"
+    },
+    {
+     "page": 10,
+     "type": "record_ref",
+     "name": "Injection",
+     "value": null,
+     "date": "2026-03-31",
+     "negative": false,
+     "quote": "leg pain much better since the injection on 03/31/2026"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Tingling in big toe",
+     "value": "only at night",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Tingling in the big toe now only at night"
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "Pain score",
+     "value": "4/10, mostly low back, leg pain mild",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Pain today 4/10, mostly low back, leg pain mild"
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "ODI",
+     "value": "34% moderate disability",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "ODI re-test today: 34% (moderate disability)"
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "Sitting tolerance",
+     "value": "sat 45 minutes before asking for a position change",
+     "date": "2026-04-08",
+     "negative": false,
+     "topic": "sitting",
+     "quote": "sat in a standard office chair with lumbar roll during a computer workstation simulation for 45 minutes"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Trunk shift",
+     "value": null,
+     "date": "2026-04-08",
+     "negative": true,
+     "quote": "No trunk shift observed"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Lumbar flexion",
+     "value": "60% of normal",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Lumbar flexion 60% of normal, extension full"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Lumbar extension",
+     "value": "full",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Lumbar flexion 60% of normal, extension full"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "SLR right",
+     "value": "60 deg, negative for leg pain",
+     "date": "2026-04-08",
+     "negative": true,
+     "quote": "SLR right 60 deg, negative for leg pain"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Right EHL strength",
+     "value": "4+/5",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Right EHL 4+/5"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Lateral shift",
+     "value": "resolved",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Lateral shift resolved"
+    },
+    {
+     "page": 10,
+     "type": "procedure",
+     "name": "Therapeutic exercise",
+     "value": "prone press-ups 2x10, bird dog 2x10, bridges 3x10, sciatic nerve sliders",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "prone press-ups 2x10, bird dog 2x10, bridges 3x10, sciatic nerve sliders"
+    },
+    {
+     "page": 10,
+     "type": "procedure",
+     "name": "Therapeutic activities",
+     "value": "sit-to-stand mechanics, desk setup, workstation simulation",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "sit-to-stand mechanics, desk setup, workstation simulation"
+    },
+    {
+     "page": 10,
+     "type": "other",
+     "name": "Centralization",
+     "value": "maintained",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Centralization maintained"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Continue plan of care",
+     "value": "2 times per week",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Continue plan of care 2 times per week"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Progress lifting mechanics",
+     "value": "next visit",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Progress lifting mechanics next visit"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Sitting tolerance report",
+     "value": "45 minutes before she needs to stand, up from 20 minutes at evaluation",
+     "date": "2026-04-08",
+     "negative": false,
+     "topic": "sitting",
+     "quote": "she can now sit 45 minutes before she needs to stand"
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "Driving tolerance",
+     "value": "Drove 30 minutes to clinic today without stopping",
+     "date": "2026-04-08",
+     "negative": false,
+     "topic": "driving",
+     "quote": "Drove 30 minutes to clinic today without stopping"
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "Walking tolerance",
+     "value": "Walked the dog 20 minutes yesterday",
+     "date": "2026-04-08",
+     "negative": false,
+     "topic": "walking",
+     "quote": "Walked the dog 20 minutes yesterday"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Lumbar disc herniation L4-L5 with right radiculopathy",
+     "value": "ICD-10: M51.16",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Lumbar disc herniation L4-L5 with right radiculopathy    ICD-10: M51.16"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Secondary diagnosis",
+     "value": null,
+     "date": "2026-04-08",
+     "negative": true,
+     "quote": "Secondary diagnosis: none"
+    },
+    {
+     "page": 11,
+     "type": "incident",
+     "name": "Symptom onset",
+     "value": "02/09/2026",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "Date symptoms first appeared: 02/09/2026"
+    },
+    {
+     "page": 11,
+     "type": "encounter",
+     "name": "First treatment for this condition",
+     "value": null,
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "Date you first treated the patient for this condition: 02/17/2026"
+    },
+    {
+     "page": 11,
+     "type": "encounter",
+     "name": "Most recent visit",
+     "value": null,
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "Date of most recent visit: 02/17/2026"
+    },
+    {
+     "page": 11,
+     "type": "record_ref",
+     "name": "MRI",
+     "value": "L4-L5 right paracentral disc extrusion compressing the right L5 root",
+     "date": null,
+     "negative": false,
+     "quote": "MRI with L4-L5 right paracentral disc extrusion compressing the right L5 root"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Right EHL weakness",
+     "value": null,
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Right EHL weakness, positive SLR"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "SLR right",
+     "value": "positive",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Right EHL weakness, positive SLR"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "naproxen",
+     "value": null,
+     "date": "2026-04-08",
+     "negative": false,
+     "med_status": "active",
+     "quote": "Treatment: naproxen, gabapentin, cyclobenzaprine"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "gabapentin",
+     "value": null,
+     "date": "2026-04-08",
+     "negative": false,
+     "med_status": "active",
+     "quote": "Treatment: naproxen, gabapentin, cyclobenzaprine"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "cyclobenzaprine",
+     "value": null,
+     "date": "2026-04-08",
+     "negative": false,
+     "med_status": "active",
+     "quote": "Treatment: naproxen, gabapentin, cyclobenzaprine"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Spine surgery referral",
+     "value": null,
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "spine surgery referral"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Epidural injection",
+     "value": null,
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "epidural injection"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Physical therapy",
+     "value": null,
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "physical therapy"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Sitting restriction",
+     "value": "cannot sit more than 15 minutes at a time; total 1 hour per day",
+     "date": "2026-04-08",
+     "negative": false,
+     "topic": "sitting",
+     "quote": "cannot sit more than 15 minutes at a time; total 1 hour per day"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Standing restriction",
+     "value": "15 minutes at a time; total 1 hour per day",
+     "date": "2026-04-08",
+     "negative": false,
+     "topic": "standing",
+     "quote": "Stand: 15 minutes at a time; total 1 hour per day"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Walking restriction",
+     "value": "10 minutes at a time; total 1 hour per day",
+     "date": "2026-04-08",
+     "negative": false,
+     "topic": "walking",
+     "quote": "Walk: 10 minutes at a time; total 1 hour per day"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Lift/carry restriction",
+     "value": "up to 10 lb occasionally; never over 10 lb",
+     "date": "2026-04-08",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "up to 10 lb occasionally; never over 10 lb"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Bend/stoop restriction",
+     "value": "never",
+     "date": "2026-04-08",
+     "negative": false,
+     "topic": "other",
+     "quote": "Bend/stoop: never"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Alternate sitting and standing",
+     "value": "yes",
+     "date": "2026-04-08",
+     "negative": false,
+     "topic": "other",
+     "quote": "Must alternate sitting and standing at will: yes"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Work capacity",
+     "value": "unable to perform any work, including sedentary work",
+     "date": "2026-04-08",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Patient is unable to perform any work, including sedentary work"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Expected return to work date",
+     "value": "undetermined",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Expected return to work date: undetermined"
+    },
+    {
+     "page": 11,
+     "type": "other",
+     "name": "Maximum medical improvement",
+     "value": "No",
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Has the patient reached maximum medical improvement? [ ] Yes [X] No"
+    }
+   ]
+  },
+  "2a26f589642e8a1e": {
+   "pages": [
+    {
+     "page": 12,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "Physical Therapy Progress Note and Discharge Summary",
+     "date_of_service": "2026-04-29",
+     "time_of_service": null,
+     "event_kind": "therapy",
+     "author": "Jenna Kowalczyk, PT, DPT",
+     "facility": "Foxmoor Physical Therapy"
+    },
+    {
+     "page": 13,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "Office Visit",
+     "date_of_service": "2026-07-14",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Simone Achterberg, MD",
+     "facility": "Linden Grove Family Medicine"
+    },
+    {
+     "page": 14,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "Functional Capacity Evaluation Report",
+     "date_of_service": "2026-08-04",
+     "time_of_service": "08:30",
+     "event_kind": "evaluation",
+     "author": "Brian Esposito, PT, OCS",
+     "facility": "Northpoint Functional Testing"
+    }
+   ],
+   "facts": [
+    {
+     "page": 12,
+     "type": "encounter",
+     "name": "Physical therapy visit",
+     "value": "Visit 12 of 12, 12 attended of 12 authorized, no cancellations",
+     "date": "2026-04-29",
+     "negative": false,
+     "quote": "Visits: 12 attended of 12 authorized, no cancellations."
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "M51.16",
+     "value": null,
+     "date": "2026-04-29",
+     "negative": false,
+     "quote": "Diagnosis: M51.16"
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "3/10, low back only",
+     "date": "2026-04-29",
+     "negative": false,
+     "quote": "Pain today 3/10, low back only."
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "Right calf tingling",
+     "value": "Occasional after long car rides",
+     "date": "2026-04-29",
+     "negative": false,
+     "quote": "Occasional right calf tingling after long car rides."
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Sitting tolerance",
+     "value": "about 50 minutes at home",
+     "date": "2026-04-29",
+     "negative": false,
+     "topic": "sitting",
+     "quote": "Sitting tolerance about 50 minutes at home."
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "Home exercises",
+     "value": "Doing daily",
+     "date": "2026-04-29",
+     "negative": false,
+     "quote": "Doing home exercises daily."
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Work status",
+     "value": "Not back at work; insurer and physician handling work status",
+     "date": "2026-04-29",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Not back at work; states her insurer and physician are handling her work status."
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "ODI",
+     "value": "30% (moderate disability), improved from 48% at evaluation",
+     "date": "2026-04-29",
+     "negative": false,
+     "quote": "ODI: 30% (moderate disability), improved from 48% at evaluation."
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Lumbar flexion",
+     "value": "75% of normal",
+     "date": "2026-04-29",
+     "negative": false,
+     "quote": "Lumbar flexion 75% of normal"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Lumbar extension",
+     "value": "full",
+     "date": "2026-04-29",
+     "negative": false,
+     "quote": "extension full."
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "SLR",
+     "value": "negative bilaterally",
+     "date": "2026-04-29",
+     "negative": true,
+     "quote": "SLR negative bilaterally."
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Right EHL strength",
+     "value": "4+/5",
+     "date": "2026-04-29",
+     "negative": false,
+     "quote": "Right EHL 4+/5."
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Lifting",
+     "value": "15 lb floor to waist x5 with good mechanics",
+     "date": "2026-04-29",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "Lifting: 15 lb floor to waist x5 with good mechanics."
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Sitting in clinic",
+     "value": "50 minutes with lumbar roll before a position change",
+     "date": "2026-04-29",
+     "negative": false,
+     "topic": "sitting",
+     "quote": "Sitting in clinic 50 minutes with lumbar roll before a position change."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Discharge from physical therapy",
+     "value": "to independent home exercise program",
+     "date": "2026-04-29",
+     "negative": false,
+     "quote": "Discharge from physical therapy to independent home exercise program."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Graded return to sedentary work",
+     "value": "with a position change every 45 to 50 minutes",
+     "date": "2026-04-29",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Recommend graded return to sedentary work with a position change every 45 to 50 minutes."
+    },
+    {
+     "page": 13,
+     "type": "encounter",
+     "name": "Office visit",
+     "value": "Follow-up low back and right leg pain; disability paperwork",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "CC: Follow-up low back and right leg pain; disability paperwork."
+    },
+    {
+     "page": 13,
+     "type": "record_ref",
+     "name": "Last office visit",
+     "value": "Last seen here 02/17/2026",
+     "date": "2026-02-17",
+     "negative": false,
+     "quote": "Last seen here 02/17/2026."
+    },
+    {
+     "page": 13,
+     "type": "record_ref",
+     "name": "Right L4-L5 injection",
+     "value": "with good relief of leg pain for about 6 weeks",
+     "date": "2026-03-31",
+     "negative": false,
+     "quote": "right L4-L5 injection on 03/31/2026 with good relief of leg pain for about 6 weeks"
+    },
+    {
+     "page": 13,
+     "type": "record_ref",
+     "name": "Physical therapy discharge",
+     "value": "Completed 12 PT visits and was discharged on 04/29/2026",
+     "date": "2026-04-29",
+     "negative": false,
+     "quote": "Completed 12 PT visits and was discharged on 04/29/2026."
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Back pain",
+     "value": "5/10",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "Back pain has slowly returned and is now 5/10"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Right calf tingling",
+     "value": "intermittent",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "intermittent right calf tingling."
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Sitting tolerance",
+     "value": "Sits about 30 minutes before she has to stand",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "Sits about 30 minutes before she has to stand."
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Home exercises",
+     "value": "3 to 4 days a week",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "Doing her home exercises 3 to 4 days a week."
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "levothyroxine",
+     "value": null,
+     "date": "2026-07-14",
+     "negative": false,
+     "med_status": "active",
+     "dose": "75 mcg daily",
+     "quote": "levothyroxine 75 mcg daily"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "omeprazole",
+     "value": null,
+     "date": "2026-07-14",
+     "negative": false,
+     "med_status": "active",
+     "dose": "20 mg daily",
+     "quote": "omeprazole 20 mg daily"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "gabapentin",
+     "value": null,
+     "date": "2026-07-14",
+     "negative": false,
+     "med_status": "active",
+     "dose": "300 mg TID",
+     "quote": "gabapentin 300 mg TID"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "naproxen",
+     "value": null,
+     "date": "2026-07-14",
+     "negative": false,
+     "med_status": "active",
+     "dose": "500 mg BID PRN",
+     "quote": "naproxen 500 mg BID PRN."
+    },
+    {
+     "page": 13,
+     "type": "vital",
+     "name": "BP",
+     "value": "128/80",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "BP 128/80"
+    },
+    {
+     "page": 13,
+     "type": "vital",
+     "name": "HR",
+     "value": "76",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "HR 76."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Gait",
+     "value": "normal",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "Gait normal."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Lumbar flexion",
+     "value": "70% of normal with mild back pain",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "Lumbar flexion 70% of normal with mild back pain."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "SLR",
+     "value": "negative bilaterally",
+     "date": "2026-07-14",
+     "negative": true,
+     "quote": "SLR negative bilaterally."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Strength",
+     "value": "5/5 except right EHL 4+/5",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "Strength 5/5 except right EHL 4+/5."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Reflexes",
+     "value": "2+ symmetric",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "Reflexes 2+ symmetric."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Sensation",
+     "value": "slightly reduced in the right first web space",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "Sensation slightly reduced in the right first web space."
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Lumbar disc herniation L4-L5 with right L5 radiculopathy",
+     "value": "improved; residual low back pain",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "Lumbar disc herniation L4-L5 with right L5 radiculopathy, improved; residual low back pain."
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Continue gabapentin",
+     "value": "300 mg TID",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "Continue gabapentin 300 mg TID"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Continue naproxen",
+     "value": "500 mg BID PRN with food",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "naproxen 500 mg BID PRN with food."
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Resume home exercise program",
+     "value": "daily",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "Resume home exercise program daily."
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Functional capacity evaluation",
+     "value": "Harborline has scheduled a functional capacity evaluation on 08/04/2026; detailed work restrictions deferred to the FCE",
+     "date": "2026-08-04",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Harborline has scheduled a functional capacity evaluation on 08/04/2026"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "in 3 months, sooner for leg weakness or bowel or bladder change",
+     "date": "2026-07-14",
+     "negative": false,
+     "quote": "Follow-up in 3 months, sooner for leg weakness or bowel or bladder change."
+    },
+    {
+     "page": 14,
+     "type": "encounter",
+     "name": "Functional capacity evaluation",
+     "value": "08:30 to 13:00",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Date of Evaluation: 08/04/2026    Time: 08:30 to 13:00"
+    },
+    {
+     "page": 14,
+     "type": "other",
+     "name": "Job title",
+     "value": "Senior Accounts Payable Specialist. DOT physical demand level: Sedentary. Job requires sitting up to 6 to 7 hours per day with self-paced breaks, keyboarding, and lifting files up to 10 lb occasionally.",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Senior Accounts Payable Specialist. DOT physical demand level: Sedentary."
+    },
+    {
+     "page": 14,
+     "type": "record_ref",
+     "name": "MRI lumbar spine",
+     "value": "Records reviewed",
+     "date": "2026-02-26",
+     "negative": false,
+     "quote": "MRI lumbar spine 02/26/2026"
+    },
+    {
+     "page": 14,
+     "type": "record_ref",
+     "name": "Ridgecrest Spine & Orthopaedics notes",
+     "value": "Records reviewed",
+     "date": null,
+     "negative": false,
+     "quote": "Ridgecrest Spine & Orthopaedics notes"
+    },
+    {
+     "page": 14,
+     "type": "record_ref",
+     "name": "Foxmoor Physical Therapy discharge",
+     "value": "Records reviewed",
+     "date": "2026-04-29",
+     "negative": false,
+     "quote": "Foxmoor Physical Therapy discharge 04/29/2026."
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Low back pain",
+     "value": "constant",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Evaluee reports constant low back pain"
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Right calf tingling",
+     "value": "intermittent, worse after sitting more than 30 to 40 minutes",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "intermittent right calf tingling, worse after sitting more than 30 to 40 minutes"
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Pain",
+     "value": "4/10 at start of testing, 6/10 at end of testing",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Pain: 4/10 at start of testing, 6/10 at end of testing."
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Oswestry Disability Index",
+     "value": "36%",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Oswestry Disability Index: 36%."
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "gabapentin",
+     "value": null,
+     "date": "2026-08-04",
+     "negative": false,
+     "med_status": "active",
+     "dose": "300 mg",
+     "quote": "gabapentin 300 mg"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "naproxen",
+     "value": null,
+     "date": "2026-08-04",
+     "negative": false,
+     "med_status": "active",
+     "dose": "500 mg",
+     "quote": "naproxen 500 mg."
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Consistency of effort",
+     "value": "49 of 52 validity criteria within expected limits (94%). Results are a valid representation of current abilities.",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "49 of 52 validity criteria within expected limits (94%)."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Lumbar flexion",
+     "value": "70% of normal",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Lumbar flexion 70% of normal"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Lumbar extension",
+     "value": "80%",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "extension 80%."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "SLR",
+     "value": "negative bilaterally",
+     "date": "2026-08-04",
+     "negative": true,
+     "quote": "SLR negative bilaterally."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Right EHL strength",
+     "value": "4+/5",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Right EHL 4+/5, otherwise 5/5."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Gait",
+     "value": "normal",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Gait normal."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Heel and toe walk",
+     "value": "normal",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Heel and toe walk normal."
+    }
+   ]
+  },
+  "632aa88619979279": {
+   "pages": [
+    {
+     "page": 15,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "Functional Capacity Evaluation Report",
+     "date_of_service": "2026-08-04",
+     "time_of_service": null,
+     "event_kind": "evaluation",
+     "author": "Brian Esposito, PT, OCS",
+     "facility": "Northpoint Functional Testing"
+    },
+    {
+     "page": 16,
+     "patient_name": "Lorraine Matsuda",
+     "dob": "1979-06-04",
+     "document_type": "Independent Medical Examination Report",
+     "date_of_service": "2026-09-22",
+     "time_of_service": null,
+     "event_kind": "evaluation",
+     "author": "Gregory Lindqvist, MD, Board Certified in Orthopaedic Surgery",
+     "facility": "Stonebridge Medical Evaluations"
+    }
+   ],
+   "facts": [
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Sitting tolerance",
+     "value": "35 minutes sustained, then stood 2 to 3 minutes; total sitting during the test day 2 hours 40 minutes",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Sitting 35 minutes sustained, then stood 2 to 3 minutes; total sitting during the test day 2 hours 40 minutes"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Standing tolerance",
+     "value": "25 minutes sustained",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Standing 25 minutes sustained"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Walking tolerance",
+     "value": "20 minutes continuous, normal pace",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Walking 20 minutes continuous, normal pace"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Stooping",
+     "value": "occasional",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Stooping occasional"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Kneeling/crouching",
+     "value": "occasional",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Kneeling/crouching occasional"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Reaching",
+     "value": "frequent, both arms",
+     "date": "2026-08-04",
+     "side": "bilateral",
+     "negative": false,
+     "quote": "Reaching frequent, both arms"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Keyboarding",
+     "value": "frequent, no limitation",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Keyboarding frequent, no limitation"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Floor to waist lift",
+     "value": "15 lb occasional",
+     "date": "2026-08-04",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "Floor to waist lift 15 lb occasional"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Waist to shoulder lift",
+     "value": "15 lb occasional",
+     "date": "2026-08-04",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "Waist to shoulder lift 15 lb occasional"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Two-hand carry, 30 ft",
+     "value": "15 lb occasional",
+     "date": "2026-08-04",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "Two-hand carry, 30 ft 15 lb occasional"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Push/pull, loaded cart",
+     "value": "35 lb force occasional",
+     "date": "2026-08-04",
+     "negative": false,
+     "topic": "other",
+     "quote": "Push/pull, loaded cart 35 lb force occasional"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Physical demand level",
+     "value": "Sedentary to light physical demand level (DOT) for an 8-hour day, with a position change every 30 to 35 minutes",
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "ability to work in the SEDENTARY to LIGHT physical demand level (DOT) for an 8-hour day, with a position change every 30 to 35 minutes"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Own occupation classification",
+     "value": "Senior Accounts Payable Specialist, classified as Sedentary",
+     "date": "2026-08-04",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Her own job, Senior Accounts Payable Specialist, is classified as Sedentary"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Own occupation demands",
+     "value": "Meets the demands of her own occupation with a sit/stand workstation, or with the ability to stand for 2 to 3 minutes every 30 to 35 minutes",
+     "date": "2026-08-04",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "She meets the demands of her own occupation with a sit/stand workstation, or with the ability to stand for 2 to 3 minutes every 30 to 35 minutes"
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Sit/stand workstation",
+     "value": null,
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Recommendations: Sit/stand workstation."
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Graded return to work",
+     "value": "4 hours per day for 2 weeks, then 6 hours per day for 2 weeks, then full time",
+     "date": "2026-08-04",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Graded return to work: 4 hours per day for 2 weeks, then 6 hours per day for 2 weeks, then full time"
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Continue home exercise program",
+     "value": null,
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "Continue home exercise program."
+    },
+    {
+     "page": 16,
+     "type": "record_ref",
+     "name": "Linden Grove Family Medicine notes",
+     "value": "04/16/2024, 02/17/2026, 07/14/2026",
+     "date": null,
+     "negative": false,
+     "quote": "Linden Grove Family Medicine notes 04/16/2024, 02/17/2026, 07/14/2026"
+    },
+    {
+     "page": 16,
+     "type": "record_ref",
+     "name": "Brightwater Chiropractic",
+     "value": "03/04/2024",
+     "date": "2024-03-04",
+     "negative": false,
+     "quote": "Brightwater Chiropractic 03/04/2024"
+    },
+    {
+     "page": 16,
+     "type": "record_ref",
+     "name": "MRI lumbar spine",
+     "value": null,
+     "date": "2026-02-26",
+     "negative": false,
+     "quote": "MRI lumbar spine 02/26/2026"
+    },
+    {
+     "page": 16,
+     "type": "record_ref",
+     "name": "Ridgecrest consult",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Ridgecrest consult 03/10/2026"
+    },
+    {
+     "page": 16,
+     "type": "record_ref",
+     "name": "Ridgecrest injection",
+     "value": null,
+     "date": "2026-03-31",
+     "negative": false,
+     "quote": "injection 03/31/2026"
+    },
+    {
+     "page": 16,
+     "type": "record_ref",
+     "name": "Foxmoor PT",
+     "value": "03/16/2026 to 04/29/2026",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Foxmoor PT 03/16/2026 to 04/29/2026"
+    },
+    {
+     "page": 16,
+     "type": "record_ref",
+     "name": "Attending Physician Statement",
+     "value": null,
+     "date": "2026-04-08",
+     "negative": false,
+     "quote": "Attending Physician Statement 04/08/2026"
+    },
+    {
+     "page": 16,
+     "type": "record_ref",
+     "name": "FCE",
+     "value": null,
+     "date": "2026-08-04",
+     "negative": false,
+     "quote": "FCE 08/04/2026"
+    },
+    {
+     "page": 16,
+     "type": "diagnosis",
+     "name": "Right L5 radiculopathy from L4-L5 disc extrusion",
+     "value": "47 y/o F with right L5 radiculopathy from an L4-L5 disc extrusion after lifting a laundry basket",
+     "date": "2026-02-09",
+     "side": "right",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "right L5 radiculopathy from an L4-L5 disc extrusion after lifting a laundry basket"
+    },
+    {
+     "page": 16,
+     "type": "incident",
+     "name": "incident",
+     "value": "Lifting a laundry basket",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "after lifting a laundry basket on 02/09/2026"
+    },
+    {
+     "page": 16,
+     "type": "other",
+     "name": "Last worked",
+     "value": "02/13/2026",
+     "date": "2026-02-13",
+     "negative": false,
+     "quote": "Last worked 02/13/2026"
+    },
+    {
+     "page": 16,
+     "type": "symptom",
+     "name": "Constant low back ache",
+     "value": "4/10",
+     "date": "2026-09-22",
+     "body_site": "low back",
+     "negative": false,
+     "quote": "constant low back ache, 4/10"
+    },
+    {
+     "page": 16,
+     "type": "symptom",
+     "name": "Right calf tingling",
+     "value": "after sitting about 40 minutes",
+     "date": "2026-09-22",
+     "side": "right",
+     "body_site": "calf",
+     "negative": false,
+     "quote": "right calf tingling after sitting about 40 minutes"
+    },
+    {
+     "page": 16,
+     "type": "symptom",
+     "name": "Independent in self-care",
+     "value": null,
+     "date": "2026-09-22",
+     "negative": false,
+     "quote": "Independent in self-care, drives, walks 30 minutes daily"
+    },
+    {
+     "page": 16,
+     "type": "symptom",
+     "name": "Drives",
+     "value": null,
+     "date": "2026-09-22",
+     "negative": false,
+     "quote": "drives, walks 30 minutes daily"
+    },
+    {
+     "page": 16,
+     "type": "symptom",
+     "name": "Walks 30 minutes daily",
+     "value": null,
+     "date": "2026-09-22",
+     "negative": false,
+     "quote": "walks 30 minutes daily"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "gabapentin",
+     "value": null,
+     "date": "2026-09-22",
+     "negative": false,
+     "med_status": "active",
+     "dose": "300 mg TID",
+     "quote": "gabapentin 300 mg TID"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "naproxen",
+     "value": null,
+     "date": "2026-09-22",
+     "negative": false,
+     "med_status": "active",
+     "dose": "PRN",
+     "quote": "naproxen PRN"
+    },
+    {
+     "page": 16,
+     "type": "exam",
+     "name": "Sitting during interview",
+     "value": "Sat for 40 minutes during the interview, then stood briefly",
+     "date": "2026-09-22",
+     "negative": false,
+     "quote": "Sat for 40 minutes during the interview, then stood briefly"
+    },
+    {
+     "page": 16,
+     "type": "exam",
+     "name": "Gait",
+     "value": "Normal gait",
+     "date": "2026-09-22",
+     "negative": false,
+     "quote": "Normal gait"
+    },
+    {
+     "page": 16,
+     "type": "exam",
+     "name": "Heel walk",
+     "value": "normal",
+     "date": "2026-09-22",
+     "negative": false,
+     "quote": "heel and toe walk normal"
+    },
+    {
+     "page": 16,
+     "type": "exam",
+     "name": "Toe walk",
+     "value": "normal",
+     "date": "2026-09-22",
+     "negative": false,
+     "quote": "heel and toe walk normal"
+    },
+    {
+     "page": 16,
+     "type": "exam",
+     "name": "Lumbar flexion",
+     "value": "60 deg",
+     "date": "2026-09-22",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "Lumbar flexion 60 deg"
+    },
+    {
+     "page": 16,
+     "type": "exam",
+     "name": "Lumbar extension",
+     "value": "20 deg",
+     "date": "2026-09-22",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "extension 20 deg"
+    },
+    {
+     "page": 16,
+     "type": "exam",
+     "name": "Straight leg raise",
+     "value": "negative bilaterally, seated and supine",
+     "date": "2026-09-22",
+     "side": "bilateral",
+     "negative": true,
+     "quote": "SLR negative bilaterally, seated and supine"
+    },
+    {
+     "page": 16,
+     "type": "exam",
+     "name": "Strength",
+     "value": "5/5 except right EHL 4+/5",
+     "date": "2026-09-22",
+     "side": "right",
+     "negative": false,
+     "quote": "Strength 5/5 except right EHL 4+/5"
+    },
+    {
+     "page": 16,
+     "type": "exam",
+     "name": "Right EHL strength",
+     "value": "4+/5",
+     "date": "2026-09-22",
+     "side": "right",
+     "negative": false,
+     "quote": "right EHL 4+/5"
+    },
+    {
+     "page": 16,
+     "type": "exam",
+     "name": "Reflexes",
+     "value": "2+ symmetric",
+     "date": "2026-09-22",
+     "negative": false,
+     "quote": "Reflexes 2+ symmetric"
+    },
+    {
+     "page": 16,
+     "type": "exam",
+     "name": "Light touch",
+     "value": "Mild decreased light touch in the right first web space",
+     "date": "2026-09-22",
+     "side": "right",
+     "negative": false,
+     "quote": "Mild decreased light touch in the right first web space"
+    },
+    {
+     "page": 16,
+     "type": "exam",
+     "name": "Waddell signs",
+     "value": "0 of 5",
+     "date": "2026-09-22",
+     "negative": true,
+     "quote": "Waddell signs 0 of 5"
+    },
+    {
+     "page": 16,
+     "type": "diagnosis",
+     "name": "L4-L5 disc extrusion with right L5 radiculopathy",
+     "value": "clinically improved",
+     "date": "2026-09-22",
+     "side": "right",
+     "body_site": "lumbar spine",
+     "negative": false,
+     "quote": "L4-L5 disc extrusion with right L5 radiculopathy, clinically improved"
+    },
+    {
+     "page": 16,
+     "type": "diagnosis",
+     "name": "Mild residual right EHL weakness",
+     "value": null,
+     "date": "2026-09-22",
+     "side": "right",
+     "negative": false,
+     "quote": "mild residual right EHL weakness"
+    },
+    {
+     "page": 16,
+     "type": "plan",
+     "name": "Maximum medical improvement (MMI)",
+     "value": "reached as of this examination",
+     "date": "2026-09-22",
+     "negative": false,
+     "quote": "Maximum medical improvement (MMI) reached as of this examination"
+    },
+    {
+     "page": 16,
+     "type": "plan",
+     "name": "Surgery",
+     "value": "not indicated",
+     "date": "2026-09-22",
+     "negative": true,
+     "quote": "Surgery is not indicated"
+    },
+    {
+     "page": 16,
+     "type": "function",
+     "name": "Work restrictions",
+     "value": "sedentary to light work; change position every 30 to 45 minutes; lift up to 15 lb occasionally; no repetitive bending",
+     "date": "2026-09-22",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "sedentary to light work; change position every 30 to 45 minutes; lift up to 15 lb occasionally; no repetitive bending"
+    },
+    {
+     "page": 16,
+     "type": "function",
+     "name": "No repetitive bending",
+     "value": null,
+     "date": "2026-09-22",
+     "negative": true,
+     "topic": "other",
+     "quote": "no repetitive bending"
+    },
+    {
+     "page": 16,
+     "type": "function",
+     "name": "Lift restriction",
+     "value": "up to 15 lb occasionally",
+     "date": "2026-09-22",
+     "negative": false,
+     "topic": "lifting",
+     "quote": "lift up to 15 lb occasionally"
+    },
+    {
+     "page": 16,
+     "type": "function",
+     "name": "Change position every 30 to 45 minutes",
+     "value": null,
+     "date": "2026-09-22",
+     "negative": false,
+     "topic": "other",
+     "quote": "change position every 30 to 45 minutes"
+    },
+    {
+     "page": 16,
+     "type": "function",
+     "name": "Own occupation capacity",
+     "value": "Can perform her own sedentary occupation full time with a sit/stand workstation",
+     "date": "2026-09-22",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "She can perform her own sedentary occupation full time with a sit/stand workstation"
+    },
+    {
+     "page": 16,
+     "type": "plan",
+     "name": "Continue home exercise",
+     "value": null,
+     "date": "2026-09-22",
+     "negative": false,
+     "quote": "Continue home exercise and gabapentin"
+    },
+    {
+     "page": 16,
+     "type": "plan",
+     "name": "Continue gabapentin",
+     "value": null,
+     "date": "2026-09-22",
+     "negative": false,
+     "med_status": "active",
+     "quote": "Continue home exercise and gabapentin"
+    },
+    {
+     "page": 16,
+     "type": "plan",
+     "name": "No further injections",
+     "value": "unless leg pain recurs",
+     "date": "2026-09-22",
+     "negative": true,
+     "quote": "No further injections unless leg pain recurs"
+    }
+   ]
+  }
+ },
+ "summaries": {
+  "disability": {
+   "overview": [
+    {
+     "text": "Records cover March 4, 2024 through September 22, 2026, spanning a 2024 episode of mechanical low back pain and a 2026 acute L4-L5 disc herniation with right L5 radiculopathy.",
+     "facts": [
+      "F1",
+      "F103",
+      "F366"
+     ]
+    },
+    {
+     "text": "In March 2024, the patient presented with central and right-sided low back pain of 6/10 after moving furniture, with ODI 24% (mild disability); she was treated with chiropractic manipulation and took ibuprofen 400 mg as needed, and by April 2024 was switched to meloxicam 15 mg daily with a diagnosis of mechanical low back pain, no radiculopathy.",
+     "facts": [
+      "F2",
+      "F11",
+      "F26",
+      "F10",
+      "F62",
+      "F65"
+     ]
+    },
+    {
+     "text": "On February 9, 2026, she bent to lift a full laundry basket and felt sharp low back pain; right leg pain radiating to the foot began the next day, and she last worked on February 13, 2026.",
+     "facts": [
+      "F71",
+      "F81",
+      "F76"
+     ]
+    },
+    {
+     "text": "MRI on February 26, 2026 showed a right paracentral L4-L5 disc extrusion (9 mm AP, 5 mm caudal) compressing the traversing right L5 nerve root with moderate right lateral recess stenosis.",
+     "facts": [
+      "F116",
+      "F117"
+     ]
+    },
+    {
+     "text": "Treatment after the injury included naproxen, gabapentin, cyclobenzaprine, a right L4-L5 transforaminal epidural steroid injection on March 31, 2026, and 12 visits of physical therapy; ODI improved from 48% (severe disability) on March 16 to 30% (moderate disability) on April 29.",
+     "facts": [
+      "F105",
+      "F107",
+      "F108",
+      "F200",
+      "F163",
+      "F268"
+     ]
+    },
+    {
+     "text": "At the September 22, 2026 independent medical examination, she had constant low back ache at 4/10, right calf tingling after sitting about 40 minutes, mild residual right EHL weakness at 4+/5; MMI was reached as of this examination, surgery was not indicated, and she can perform her own sedentary occupation full time with a sit/stand workstation, lifting up to 15 lb occasionally with position changes every 30 to 45 minutes and no repetitive bending.",
+     "facts": [
+      "F347",
+      "F348",
+      "F362",
+      "F367",
+      "F368",
+      "F369",
+      "F374",
+      "F372",
+      "F373",
+      "F371"
+     ]
+    }
+   ],
+   "rows": [
+    {
+     "row": "E1",
+     "sentences": [
+      {
+       "text": "New patient chiropractic examination for central and right-sided low back pain, 6/10, of 2 weeks' duration, with gradual onset after a weekend of moving furniture; pain was worse with prolonged sitting at her desk job and bending, with no numbness, tingling, weakness, or bowel/bladder change.",
+       "facts": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8"
+       ]
+      },
+      {
+       "text": "ODI was 24% (mild disability); exam showed right lumbar paraspinal and quadratus lumborum hypertonicity, L4-L5 and right SI joint tenderness, lumbar flexion 60 deg with pain, extension 15 deg with pain, right Kemp test positive, and SLR negative bilaterally to 80 deg.",
+       "facts": [
+        "F11",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F18",
+        "F19"
+       ]
+      },
+      {
+       "text": "Diagnoses were segmental dysfunction of the lumbar region, sprain of lumbar spine ligaments, and low back pain; treatment included diversified spinal manipulation of L4, L5 and right SI joint, interferential electrical stimulation, moist heat, and a plan of 2 visits per week for 4 weeks.",
+       "facts": [
+        "F23",
+        "F24",
+        "F25",
+        "F26",
+        "F27",
+        "F28",
+        "F30"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E2",
+     "sentences": [
+      {
+       "text": "Office visit for low back pain now 5/10, central and right-sided, worse after a full workday at her desk, with no leg pain, numbness, weakness, fever, weight loss, or bowel/bladder change; ibuprofen helped a little but upset her stomach.",
+       "facts": [
+        "F33",
+        "F34",
+        "F35",
+        "F36",
+        "F37",
+        "F38",
+        "F39",
+        "F40",
+        "F41",
+        "F42",
+        "F43"
+       ]
+      },
+      {
+       "text": "PMH included hypothyroidism and GERD; medications were levothyroxine 75 mcg daily, omeprazole 20 mg daily, and ibuprofen 400 mg PRN; exam showed right paraspinal tenderness, no midline tenderness, flexion to mid-shin with mild pain, and SLR negative bilaterally.",
+       "facts": [
+        "F44",
+        "F45",
+        "F46",
+        "F47",
+        "F48",
+        "F54",
+        "F55",
+        "F56",
+        "F57"
+       ]
+      },
+      {
+       "text": "Diagnosis was mechanical low back pain, subacute, no red flags, no radiculopathy; ibuprofen was stopped and meloxicam 15 mg daily with food was started, with core/hip home exercises, ergonomic advice to stand every 30 to 45 minutes, and return if not improved in 6 weeks.",
+       "facts": [
+        "F62",
+        "F63",
+        "F64",
+        "F65",
+        "F66",
+        "F67",
+        "F70"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E3",
+     "sentences": [
+      {
+       "text": "Office visit 8 days after she bent to lift a full laundry basket at home on February 9, 2026 and felt sharp low back pain, with right leg pain radiating to the top of the foot starting the next day; pain was 8/10, worse with sitting, bending and coughing, with tingling in the right big toe, no saddle numbness, no bowel or bladder change, and no fever.",
+       "facts": [
+        "F71",
+        "F79",
+        "F80",
+        "F81",
+        "F84",
+        "F85",
+        "F86",
+        "F87",
+        "F88"
+       ]
+      },
+      {
+       "text": "She was taken off work until reevaluated by spine and could not sit at her desk for more than short periods; exam showed antalgic gait with trunk shifted left, lumbar flexion limited to 30 deg by pain, SLR positive on the right at 35 deg, right EHL 4/5, right ankle dorsiflexion 4+/5, and decreased light touch on the right dorsum of foot and first web space.",
+       "facts": [
+        "F82",
+        "F83",
+        "F95",
+        "F96",
+        "F97",
+        "F99",
+        "F100",
+        "F102"
+       ]
+      },
+      {
+       "text": "Diagnosis was acute low back pain with right L5 radiculopathy, suspected L4-L5 disc herniation; meloxicam was stopped, naproxen 500 mg BID with food, gabapentin 300 mg at bedtime (to increase to 300 mg TID), and cyclobenzaprine 5 mg at bedtime PRN were started, with MRI lumbar spine ordered and referral to Ridgecrest Spine & Orthopaedics.",
+       "facts": [
+        "F103",
+        "F104",
+        "F105",
+        "F106",
+        "F107",
+        "F108",
+        "F109"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E4",
+     "sentences": [
+      {
+       "text": "MRI lumbar spine without contrast showed a right paracentral L4-L5 disc extrusion, 9 mm AP, extending 5 mm caudally, compressing the traversing right L5 nerve root, with moderate right lateral recess stenosis, mild central canal stenosis, and patent foramina.",
+       "facts": [
+        "F114",
+        "F116",
+        "F117",
+        "F118",
+        "F119"
+       ]
+      },
+      {
+       "text": "L1-L2 through L3-L4 showed no disc herniation or stenosis; L5-S1 showed a mild disc bulge and mild facet arthropathy with no nerve root contact; conus was normal ending at L1, alignment was normal, and vertebral body heights were preserved.",
+       "facts": [
+        "F115",
+        "F120",
+        "F121",
+        "F122",
+        "F123"
+       ]
+      },
+      {
+       "text": "Findings were diagnosed as a right paracentral disc extrusion at L4-L5 compressing the traversing right L5 nerve root and mild degenerative change at L5-S1.",
+       "facts": [
+        "F124",
+        "F125"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E5",
+     "sentences": [
+      {
+       "text": "Spine surgery new patient consultation for low back and right leg pain since bending to lift a laundry basket on February 9, 2026; pain was 7/10, leg pain worse than back pain, she could not sit through a 1-hour TV show without standing, and had not worked since mid-February.",
+       "facts": [
+        "F72",
+        "F130",
+        "F131",
+        "F132",
+        "F133",
+        "F137"
+       ]
+      },
+      {
+       "text": "Exam showed antalgic gait, weak right heel walk, SLR positive on the right at 40 deg, right EHL 4/5, right tibialis anterior 4+/5, decreased sensation in the right L5 dermatome, no clonus, and negative Hoffmann.",
+       "facts": [
+        "F138",
+        "F139",
+        "F140",
+        "F141",
+        "F142",
+        "F144",
+        "F145",
+        "F146"
+       ]
+      },
+      {
+       "text": "Diagnosis was right L5 radiculopathy due to L4-L5 right paracentral disc extrusion; plan was physical therapy 2 times per week for 6 weeks, continue gabapentin and naproxen, off work for 6 weeks then reassess, and call sooner if weakness worsens or bowel or bladder change develops.",
+       "facts": [
+        "F147",
+        "F148",
+        "F149",
+        "F150",
+        "F151"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E6",
+     "sentences": [
+      {
+       "text": "Physical therapy initial evaluation for lumbar disc disorder with radiculopathy, L4-L5 (M51.16); pain was 7/10 with leg worse than back, tingling in the right big toe, and sleep interrupted 2 to 3 times nightly; sitting tolerance 20 minutes, standing 15 minutes, walking 10 minutes, she needed help lifting groceries, ODI was 48% (severe disability), and she was off work since mid-February from a desk job.",
+       "facts": [
+        "F153",
+        "F154",
+        "F155",
+        "F156",
+        "F157",
+        "F158",
+        "F159",
+        "F160",
+        "F161",
+        "F162",
+        "F163",
+        "F164"
+       ]
+      },
+      {
+       "text": "Exam showed right lateral trunk shift, antalgic gait, SLR right positive at 40 deg, right EHL 4/5, reduced sensation on the right dorsum of foot, tenderness with guarding at right L4-L5 paraspinals, and she stood up after 18 minutes; diagnoses were right L5 radiculopathy from an L4-L5 disc extrusion, and limits in sitting, standing, lifting and walking prevent return to her sedentary job.",
+       "facts": [
+        "F165",
+        "F166",
+        "F169",
+        "F171",
+        "F172",
+        "F173",
+        "F175",
+        "F177",
+        "F178",
+        "F180",
+        "F181",
+        "F182",
+        "F183"
+       ]
+      },
+      {
+       "text": "Treatment included PT evaluation 97161 low complexity, therapeutic exercise 15 min (prone press-ups, supine TA bracing, right sciatic nerve sliders), manual therapy 10 min (lateral shift correction), and a home exercise program written and video; short-term goals included sitting tolerance 40 minutes in 3 weeks, and long-term goals included ODI in the mild disability range, sitting tolerance 60 minutes for desk work, and lifting 15 lb floor to waist with good mechanics, all in 6 weeks.",
+       "facts": [
+        "F185",
+        "F186",
+        "F187",
+        "F195",
+        "F189",
+        "F191",
+        "F192",
+        "F193"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E7",
+     "sentences": [
+      {
+       "text": "Right L4-L5 transforaminal epidural steroid injection under fluoroscopic guidance for right L5 radiculopathy from an L4-L5 right paracentral disc extrusion; pre-procedure pain was 7/10, with fluoroscopy time 38 seconds and Omnipaque 180 showing epidural spread along the right L5 root with no vascular uptake.",
+       "facts": [
+        "F200",
+        "F201",
+        "F202",
+        "F203",
+        "F206",
+        "F207"
+       ]
+      },
+      {
+       "text": "Dexamethasone 10 mg preservative free with 1 mL preservative-free normal saline was injected after skin anesthesia with 1% lidocaine 3 mL; post-procedure pain was 2/10 at 20 minutes, no new weakness was noted, and she was discharged ambulatory with a driver.",
+       "facts": [
+        "F204",
+        "F205",
+        "F209",
+        "F210",
+        "F215"
+       ]
+      },
+      {
+       "text": "Instructions included no driving today, resume physical therapy in 2 days, keep a pain diary for 2 weeks, and call for fever, severe headache, new weakness, or bowel or bladder change.",
+       "facts": [
+        "F211",
+        "F212",
+        "F213",
+        "F214"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E8",
+     "sentences": [
+      {
+       "text": "Physical therapy visit 7 of 12; leg pain much better since the injection, tingling in the big toe only at night, pain 4/10 mostly low back with leg pain mild, and ODI 34% (moderate disability).",
+       "facts": [
+        "F219",
+        "F220",
+        "F221",
+        "F222",
+        "F223",
+        "F224"
+       ]
+      },
+      {
+       "text": "She sat 45 minutes before asking for a position change, drove 30 minutes to clinic without stopping, and walked the dog 20 minutes yesterday; exam showed no trunk shift, lumbar extension full, SLR right 60 deg negative for leg pain, right EHL 4+/5, and lateral shift resolved.",
+       "facts": [
+        "F225",
+        "F238",
+        "F239",
+        "F226",
+        "F228",
+        "F229",
+        "F230",
+        "F231"
+       ]
+      },
+      {
+       "text": "Therapeutic exercise included prone press-ups, bird dog, bridges, and sciatic nerve sliders; therapeutic activities included sit-to-stand mechanics, desk setup, and workstation simulation, with centralization maintained and plan to continue 2 times per week.",
+       "facts": [
+        "F232",
+        "F233",
+        "F234",
+        "F235"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E9",
+     "sentences": [
+      {
+       "text": "Attending physician statement dated April 8, 2026, with symptom onset February 9, 2026, diagnosis of lumbar disc herniation L4-L5 with right radiculopathy (M51.16), no secondary diagnosis, and findings of right EHL weakness and positive SLR.",
+       "facts": [
+        "F74",
+        "F240",
+        "F241",
+        "F243",
+        "F244"
+       ]
+      },
+      {
+       "text": "Treatment listed was naproxen, gabapentin, and cyclobenzaprine, with spine surgery referral, epidural injection, and physical therapy; work restrictions stated cannot sit more than 15 minutes at a time (total 1 hour per day), stand 15 minutes at a time (total 1 hour per day), walk 10 minutes at a time (total 1 hour per day), lift up to 10 lb occasionally never over 10 lb, and never bend or stoop.",
+       "facts": [
+        "F245",
+        "F246",
+        "F247",
+        "F248",
+        "F249",
+        "F250",
+        "F251",
+        "F252",
+        "F253",
+        "F254",
+        "F255"
+       ]
+      },
+      {
+       "text": "The form stated she must alternate sitting and standing at will, was unable to perform any work including sedentary work, expected return to work was undetermined, and maximum medical improvement had not been reached.",
+       "facts": [
+        "F256",
+        "F257",
+        "F258",
+        "F259"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E10",
+     "sentences": [
+      {
+       "text": "Physical therapy visit 12 of 12, discharge summary; pain was 3/10 low back only, with occasional right calf tingling after long car rides, ODI 30% (moderate disability) improved from 48% at evaluation, and she was doing home exercises daily.",
+       "facts": [
+        "F261",
+        "F262",
+        "F263",
+        "F264",
+        "F268",
+        "F266"
+       ]
+      },
+      {
+       "text": "Sitting tolerance was about 50 minutes at home and 50 minutes in clinic with a lumbar roll; lifting was 15 lb floor to waist x5 with good mechanics; exam showed lumbar extension full, SLR negative bilaterally, and right EHL 4+/5.",
+       "facts": [
+        "F265",
+        "F274",
+        "F273",
+        "F270",
+        "F271",
+        "F272"
+       ]
+      },
+      {
+       "text": "She was not back at work, with insurer and physician handling work status; she was discharged from physical therapy to an independent home exercise program with a recommendation for graded return to sedentary work with a position change every 45 to 50 minutes.",
+       "facts": [
+        "F267",
+        "F275",
+        "F276"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E11",
+     "sentences": [
+      {
+       "text": "Office visit for follow-up low back and right leg pain and disability paperwork; back pain had slowly returned to 5/10, with intermittent right calf tingling, sitting tolerance about 30 minutes before she had to stand, and home exercises done 3 to 4 days a week.",
+       "facts": [
+        "F289",
+        "F290",
+        "F291",
+        "F292",
+        "F293"
+       ]
+      },
+      {
+       "text": "Medications were levothyroxine 75 mcg daily, omeprazole 20 mg daily, gabapentin 300 mg TID, and naproxen 500 mg BID PRN; exam showed SLR negative bilaterally and slightly reduced sensation in the right first web space.",
+       "facts": [
+        "F294",
+        "F295",
+        "F296",
+        "F297",
+        "F302",
+        "F305"
+       ]
+      },
+      {
+       "text": "Diagnosis was lumbar disc herniation L4-L5 with right L5 radiculopathy, improved, with residual low back pain; plan was to continue gabapentin 300 mg TID, naproxen 500 mg BID PRN with food, resume home exercise program daily, and follow up in 3 months or sooner for leg weakness or bowel or bladder change.",
+       "facts": [
+        "F306",
+        "F307",
+        "F308",
+        "F309",
+        "F310"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E12",
+     "sentences": [
+      {
+       "text": "Functional capacity evaluation from 08:30 to 13:00; job title Senior Accounts Payable Specialist, DOT sedentary, requiring sitting up to 6 to 7 hours per day with self-paced breaks and lifting files up to 10 lb occasionally; evaluee reported constant low back pain, intermittent right calf tingling worse after sitting more than 30 to 40 minutes, pain 4/10 at start and 6/10 at end of testing, ODI 36%, and 49 of 52 validity criteria within expected limits (94%).",
+       "facts": [
+        "F312",
+        "F313",
+        "F315",
+        "F316",
+        "F317",
+        "F318",
+        "F321"
+       ]
+      },
+      {
+       "text": "Sitting tolerance was 35 minutes sustained then stood 2 to 3 minutes (total sitting 2 hours 40 minutes), standing 25 minutes sustained, walking 20 minutes continuous, stooping and kneeling/crouching occasional, reaching and keyboarding frequent with no limitation; lifting was 15 lb occasional floor to waist and waist to shoulder, two-hand carry 15 lb occasional, and push/pull 35 lb force occasional.",
+       "facts": [
+        "F328",
+        "F329",
+        "F330",
+        "F331",
+        "F332",
+        "F333",
+        "F334",
+        "F335",
+        "F336",
+        "F337",
+        "F338"
+       ]
+      },
+      {
+       "text": "She was assessed at sedentary to light physical demand level for an 8-hour day with a position change every 30 to 35 minutes, meets the demands of her own sedentary occupation with a sit/stand workstation, with recommendations for a sit/stand workstation, graded return to work (4 hours per day for 2 weeks, then 6 hours per day for 2 weeks, then full time), and continuing home exercise program.",
+       "facts": [
+        "F339",
+        "F340",
+        "F341",
+        "F342",
+        "F343",
+        "F344"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E13",
+     "sentences": [
+      {
+       "text": "Independent medical examination for low back and right leg pain since lifting a laundry basket on February 9, 2026; she reported constant low back ache 4/10, right calf tingling after sitting about 40 minutes, independence in self-care, driving, and walking 30 minutes daily, and sat for 40 minutes during the interview then stood briefly.",
+       "facts": [
+        "F73",
+        "F347",
+        "F348",
+        "F349",
+        "F350",
+        "F351",
+        "F354"
+       ]
+      },
+      {
+       "text": "Medications were gabapentin 300 mg TID and naproxen PRN; exam showed lumbar flexion 60 deg, extension 20 deg, SLR negative bilaterally seated and supine, right EHL 4+/5, mild decreased light touch in the right first web space, and Waddell signs 0 of 5.",
+       "facts": [
+        "F352",
+        "F353",
+        "F358",
+        "F359",
+        "F360",
+        "F362",
+        "F364",
+        "F365"
+       ]
+      },
+      {
+       "text": "Diagnoses were L4-L5 disc extrusion with right L5 radiculopathy, clinically improved, and mild residual right EHL weakness; MMI was reached as of this examination, surgery was not indicated, work restrictions were sedentary to light work with position changes every 30 to 45 minutes, lifting up to 15 lb occasionally, and no repetitive bending, and she can perform her own sedentary occupation full time with a sit/stand workstation.",
+       "facts": [
+        "F366",
+        "F367",
+        "F368",
+        "F369",
+        "F370",
+        "F372",
+        "F374"
+       ]
+      },
+      {
+       "text": "Plan was to continue home exercise and gabapentin, with no further injections unless leg pain recurs.",
+       "facts": [
+        "F375",
+        "F376",
+        "F377"
+       ]
+      }
+     ]
+    }
+   ],
+   "disagreements": [
+    {
+     "facts": [
+      "F9",
+      "F89"
+     ],
+     "about": "finding",
+     "text": "no prior chiropractic care vs prior chiropractic care in 2024"
+    },
+    {
+     "facts": [
+      "F83",
+      "F133"
+     ],
+     "about": "finding",
+     "text": "could not sit for more than short periods vs cannot sit through a 1-hour TV show"
+    },
+    {
+     "facts": [
+      "F139",
+      "F327"
+     ],
+     "about": "finding",
+     "text": "heel walk weak on the right vs heel and toe walk normal"
+    },
+    {
+     "facts": [
+      "F229",
+      "F244"
+     ],
+     "about": "finding",
+     "text": "SLR right negative vs SLR right positive"
+    }
+   ]
+  }
+ }
+}

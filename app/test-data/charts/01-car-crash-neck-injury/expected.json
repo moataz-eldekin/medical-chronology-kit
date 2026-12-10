@@ -1,0 +1,46 @@
+{
+  "events": [
+    { "date": "2024-03-04", "time": null, "pages": [2], "kind": "office visit", "facility": "Fairhaven", "must": ["neck pain|cervical strain", "meloxicam"], "pre": true },
+    { "date": "2024-03-04", "time": null, "pages": [3], "kind": "imaging", "facility": "Fairhaven", "must": ["x-?ray|XR|radiograph", "C5-C6|degenerative"], "pre": true },
+    { "date": "2026-02-09", "time": null, "pages": [4, 5], "kind": "ED visit", "facility": "Copperline", "must": ["cervical strain|whiplash", "rear-end|motor vehicle|MVC|car accident"], "pre": false },
+    { "date": "2026-02-13", "time": null, "pages": [6], "kind": "office visit", "facility": "Fairhaven", "must": ["radiculopathy|paresthesia|tingling", "MRI|physical therapy|PT"], "pre": false },
+    { "date": "2026-02-18", "time": null, "pages": [7], "kind": "therapy session", "facility": "Ridgecrest", "must": ["physical therapy|PT", "evaluation"], "pre": false },
+    { "date": "2026-02-25", "time": null, "pages": [8], "kind": "therapy session", "facility": "Ridgecrest", "must": ["physical therapy|PT|traction|manual therapy"], "pre": false },
+    { "date": "2026-03-06", "time": null, "pages": [9], "kind": "imaging", "facility": "Larkspur", "must": ["MRI", "C5-C6", "protrusion|foraminal"], "pre": false },
+    { "date": "2026-03-11", "time": null, "pages": [10], "kind": "therapy session", "facility": "Ridgecrest", "must": ["physical therapy|PT|traction|manual therapy"], "pre": false },
+    { "date": "2026-06-02", "time": null, "pages": [12], "kind": "consult", "facility": "Bellmont", "must": ["radiculopathy", "epidural|ESI|gabapentin"], "pre": false },
+    { "date": "2026-06-23", "time": null, "pages": [13], "kind": "procedure", "facility": "Bellmont", "must": ["epidural steroid injection|ESI", "C7-T1|interlaminar"], "pre": false },
+    { "date": "2026-07-21", "time": null, "pages": [14], "kind": "office visit", "facility": "Bellmont", "must": ["radiculopathy|ESI|injection", "improv|relief"], "pre": false }
+  ],
+  "not_events": ["2026-11-20", "2026-02-16", "2026-04-14", "2026-09-30", "2026-06-24"],
+  "undated_pages": [],
+  "duplicate_pages": [],
+  "other_patient_pages": [],
+  "injection_pages": [13],
+  "gaps": [{ "after": "2026-03-11", "before": "2026-06-02" }],
+  "missing": [
+    { "date": "2026-02-27", "match": "physical therapy|PT", "source": "billing" },
+    { "date": "2026-03-04", "match": "physical therapy|PT", "source": "billing" }
+  ],
+  "conflicts": [
+    { "kind": "prior_history", "pages": [2, 4] },
+    { "kind": "prior_history", "pages": [2, 12] }
+  ],
+  "scores": [
+    { "date": "2024-03-04", "match": "pain", "value": "5/10" },
+    { "date": "2026-02-09", "match": "pain", "value": "7/10" },
+    { "date": "2026-02-13", "match": "pain", "value": "6/10" },
+    { "date": "2026-02-18", "match": "pain", "value": "6/10" },
+    { "date": "2026-02-18", "match": "NDI|neck disability", "value": "46%" },
+    { "date": "2026-02-25", "match": "pain", "value": "5/10" },
+    { "date": "2026-02-25", "match": "NDI|neck disability", "value": "40%" },
+    { "date": "2026-03-11", "match": "pain", "value": "4/10" },
+    { "date": "2026-03-11", "match": "NDI|neck disability", "value": "32%" },
+    { "date": "2026-06-02", "match": "pain", "value": "7/10" },
+    { "date": "2026-06-02", "match": "NDI|neck disability", "value": "44%" },
+    { "date": "2026-06-23", "match": "pre-procedure pain|pain", "value": "7/10" },
+    { "date": "2026-06-23", "match": "post-procedure pain|pain", "value": "2/10" },
+    { "date": "2026-07-21", "match": "pain", "value": "3/10" },
+    { "date": "2026-07-21", "match": "NDI|neck disability", "value": "24%" }
+  ]
+}

@@ -1,0 +1,3198 @@
+{
+ "chunks": {
+  "9a5db36d54c6be68": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Walter Kosinski",
+     "dob": "1939-08-02",
+     "document_type": "Records Delivery Cover Sheet",
+     "date_of_service": "2026-09-28",
+     "time_of_service": null,
+     "event_kind": "not_medical",
+     "author": null,
+     "facility": "ClearPath Records Retrieval, LLC"
+    },
+    {
+     "page": 2,
+     "patient_name": "Walter Kosinski",
+     "dob": "1939-08-02",
+     "document_type": "Admission Nursing Assessment",
+     "date_of_service": "2026-02-20",
+     "time_of_service": "15:30",
+     "event_kind": "hospital_admission",
+     "author": "Grace Mbatha, RN",
+     "facility": "Maple Terrace Health & Rehabilitation Center"
+    },
+    {
+     "page": 3,
+     "patient_name": "Walter Kosinski",
+     "dob": null,
+     "document_type": "Weekly Skin Assessment and Braden Scale Record",
+     "date_of_service": "2026-02-27",
+     "time_of_service": null,
+     "event_kind": "inpatient_note",
+     "author": "A. Ruiz, LPN",
+     "facility": "Maple Terrace Health & Rehabilitation Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 1,
+     "type": "encounter",
+     "name": "Authorization for records release",
+     "value": "signed by Linda Kosinski-Hart, health care power of attorney",
+     "date": "2026-08-31",
+     "negative": false,
+     "quote": "Authorization: signed by Linda Kosinski-Hart, health care power of attorney, dated 08/31/2026"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Maple Terrace Health & Rehabilitation Center records",
+     "value": "admission nursing assessment, weekly skin assessment record, nursing progress notes, wound care nurse assessment, wound photography log, correspondence",
+     "date": null,
+     "negative": false,
+     "quote": "Maple Terrace Health & Rehabilitation Center: admission nursing assessment, weekly skin assessment record"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Lakemont Regional Medical Center records",
+     "value": "emergency department record, operative report, discharge summary",
+     "date": null,
+     "negative": false,
+     "quote": "Lakemont Regional Medical Center: emergency department record, operative report, discharge summary"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Briarfield Wound Healing Center records",
+     "value": "clinic notes",
+     "date": null,
+     "negative": false,
+     "quote": "Briarfield Wound Healing Center: clinic notes"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Alzheimer disease, moderate to severe",
+     "value": null,
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "Admitting diagnoses: Alzheimer disease, moderate to severe; recurrent falls"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Recurrent falls",
+     "value": null,
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "Admitting diagnoses: Alzheimer disease, moderate to severe; recurrent falls"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Type 2 diabetes mellitus",
+     "value": null,
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "type 2 diabetes mellitus; hypertension; mild protein-calorie malnutrition"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": null,
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "type 2 diabetes mellitus; hypertension; mild protein-calorie malnutrition"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Mild protein-calorie malnutrition",
+     "value": null,
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "type 2 diabetes mellitus; hypertension; mild protein-calorie malnutrition"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Falls at home",
+     "value": "3 falls at home over 2 months without injury",
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "increasing confusion and 3 falls at home over 2 months without injury"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Increasing confusion",
+     "value": null,
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "increasing confusion and 3 falls at home over 2 months without injury"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Needs help with transfers and all ADLs",
+     "value": null,
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "Needs help with transfers and all ADLs"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Urinary incontinence",
+     "value": "Sometimes incontinent of urine, wears briefs",
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "Sometimes incontinent of urine, wears briefs"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Poor appetite",
+     "value": null,
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "Poor appetite"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "97.8 F",
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "Vitals: T 97.8 F, BP 138/76, HR 78, RR 18, SpO2 96% RA"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "138/76",
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "Vitals: T 97.8 F, BP 138/76, HR 78, RR 18, SpO2 96% RA"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "78",
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "Vitals: T 97.8 F, BP 138/76, HR 78, RR 18, SpO2 96% RA"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Respiratory rate",
+     "value": "18",
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "Vitals: T 97.8 F, BP 138/76, HR 78, RR 18, SpO2 96% RA"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "96% RA",
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "Vitals: T 97.8 F, BP 138/76, HR 78, RR 18, SpO2 96% RA"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Weight",
+     "value": "132 lb",
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "Weight 132 lb. Height 5 ft 9 in."
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Height",
+     "value": "5 ft 9 in",
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "Weight 132 lb. Height 5 ft 9 in."
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Cognition",
+     "value": "oriented to self only. Follows 1-step commands inconsistently",
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "Cognition: oriented to self only. Follows 1-step commands inconsistently"
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Mobility",
+     "value": "extensive assist of 1 for bed mobility, 2 for transfers. Wheelchair",
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "extensive assist of 1 for bed mobility, 2 for transfers. Wheelchair"
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Continence",
+     "value": "occasionally incontinent of urine, continent of bowel",
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "occasionally incontinent of urine, continent of bowel"
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Nutrition",
+     "value": "eats about 50% of meals with set-up and cueing",
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "eats about 50% of meals with set-up and cueing"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Skin assessment",
+     "value": "Skin intact. No open areas, no redness. Sacrum, coccyx, buttocks, hips, heels, elbows and ears checked: intact and blanching normally. Skin thin and dry.",
+     "date": "2026-02-20",
+     "negative": true,
+     "quote": "Skin intact. No open areas, no redness."
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Braden Scale total",
+     "value": "16 (at risk)",
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "Braden Scale: Sensory 3, Moisture 3, Activity 2, Mobility 3, Nutrition 2, Friction/Shear 3. Total 16"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Pressure redistribution foam mattress",
+     "value": null,
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "pressure redistribution foam mattress; turn and reposition every 2 hours"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Turn and reposition every 2 hours while in bed",
+     "value": null,
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "turn and reposition every 2 hours while in bed"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Heel protectors in bed",
+     "value": null,
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "heel protectors in bed; barrier cream with incontinence care"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Barrier cream with incontinence care",
+     "value": null,
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "barrier cream with incontinence care; weekly weights"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Weekly weights",
+     "value": null,
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "weekly weights; weekly skin assessment with Braden score"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Weekly skin assessment with Braden score",
+     "value": null,
+     "date": "2026-02-20",
+     "negative": false,
+     "quote": "weekly skin assessment with Braden score"
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "Braden Scale total",
+     "value": "15",
+     "date": "2026-02-27",
+     "negative": false,
+     "quote": "27-Feb-2026   15       Skin intact. Sacrum and heels intact."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Skin assessment",
+     "value": "Skin intact. Sacrum and heels intact. Skin dry, lotion applied.",
+     "date": "2026-02-27",
+     "negative": true,
+     "quote": "Skin intact. Sacrum and heels intact. Skin dry, lotion applied."
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "Nutrition",
+     "value": "Eating 40 to 50% of meals",
+     "date": "2026-02-27",
+     "negative": false,
+     "quote": "Eating 40 to 50% of meals."
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "Braden Scale total",
+     "value": "14",
+     "date": "2026-03-06",
+     "negative": false,
+     "quote": "06-Mar-2026   14       Sacrum: 2 x 2 cm area of redness, blanchable"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Sacral skin assessment",
+     "value": "2 x 2 cm area of redness, blanchable. Barrier cream applied.",
+     "date": "2026-03-06",
+     "negative": false,
+     "quote": "Sacrum: 2 x 2 cm area of redness, blanchable. Barrier cream applied."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Heels skin assessment",
+     "value": "Heels intact.",
+     "date": "2026-03-06",
+     "negative": true,
+     "quote": "Heels intact. More time in bed this week"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "More time in bed",
+     "value": "More time in bed this week, more incontinence episodes",
+     "date": "2026-03-06",
+     "negative": false,
+     "quote": "More time in bed this week, more incontinence episodes"
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "Braden Scale total",
+     "value": "12",
+     "date": "2026-03-19",
+     "negative": false,
+     "quote": "19-Mar-2026   12       Sacrum: open wound, followed by wound care nurse"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Sacral wound",
+     "value": "open wound, followed by wound care nurse, dressing intact",
+     "date": "2026-03-19",
+     "negative": false,
+     "quote": "Sacrum: open wound, followed by wound care nurse, dressing intact."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Heels skin assessment",
+     "value": "Heels intact.",
+     "date": "2026-03-19",
+     "negative": true,
+     "quote": "Heels intact. Low air loss mattress in place."
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Low air loss mattress",
+     "value": null,
+     "date": "2026-03-19",
+     "negative": false,
+     "quote": "Low air loss mattress in place."
+    },
+    {
+     "page": 3,
+     "type": "record_ref",
+     "name": "Wound care nurse assessment",
+     "value": "Sacrum: open wound, followed by wound care nurse",
+     "date": "2026-03-19",
+     "negative": false,
+     "quote": "Sacrum: open wound, followed by wound care nurse"
+    },
+    {
+     "page": 3,
+     "type": "other",
+     "name": "Braden subscores 27-Feb-2026",
+     "value": "Sensory 3, Moisture 3, Activity 2, Mobility 3, Nutrition 2, Friction/Shear 2. Total 15.",
+     "date": "2026-02-27",
+     "negative": false,
+     "quote": "Sensory 3, Moisture 3, Activity 2, Mobility 3, Nutrition 2, Friction/Shear 2. Total 15"
+    },
+    {
+     "page": 3,
+     "type": "other",
+     "name": "Braden subscores 06-Mar-2026",
+     "value": "Sensory 3, Moisture 2, Activity 2, Mobility 3, Nutrition 2, Friction/Shear 2. Total 14.",
+     "date": "2026-03-06",
+     "negative": false,
+     "quote": "Sensory 3, Moisture 2, Activity 2, Mobility 3, Nutrition 2, Friction/Shear 2. Total 14"
+    },
+    {
+     "page": 3,
+     "type": "other",
+     "name": "Braden subscores 19-Mar-2026",
+     "value": "Sensory 3, Moisture 2, Activity 1, Mobility 2, Nutrition 2, Friction/Shear 2. Total 12.",
+     "date": "2026-03-19",
+     "negative": false,
+     "quote": "Sensory 3, Moisture 2, Activity 1, Mobility 2, Nutrition 2, Friction/Shear 2. Total 12"
+    }
+   ]
+  },
+  "927f4573644b5901": {
+   "pages": [
+    {
+     "page": 4,
+     "patient_name": "Walter Kosinski",
+     "dob": "1939-08-02",
+     "document_type": "Nursing Progress Note",
+     "date_of_service": "2026-03-12",
+     "time_of_service": "06:40",
+     "event_kind": "inpatient_note",
+     "author": "Angela Ruiz, LPN",
+     "facility": "Maple Terrace Health & Rehabilitation Center"
+    },
+    {
+     "page": 5,
+     "patient_name": "Walter Kosinski",
+     "dob": "1939-08-02",
+     "document_type": "Wound Care Nurse Assessment",
+     "date_of_service": "2026-03-12",
+     "time_of_service": "14:15",
+     "event_kind": "inpatient_note",
+     "author": "Theresa Nwosu, RN, CWCN",
+     "facility": "Maple Terrace Health & Rehabilitation Center"
+    },
+    {
+     "page": 6,
+     "patient_name": "W. Kosinski",
+     "dob": null,
+     "document_type": "Nursing Note",
+     "date_of_service": "2026-03-13",
+     "time_of_service": "02:00",
+     "event_kind": "inpatient_note",
+     "author": "K. Delacroix, RN",
+     "facility": "Maple Terrace Health & Rehabilitation Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "Sacral pressure injury",
+     "value": "Open area on the sacrum, left of midline, 3.0 cm x 2.5 cm, shallow, pink-red wound bed, no slough, small amount of serous drainage. Surrounding skin red and non-blanchable about 1 cm around the edges. Staged as STAGE 2 pressure injury.",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Open area on the sacrum, left of midline, 3.0 cm x 2.5 cm, shallow, pink-red wound bed"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "Pain 4/10 (resident pointed to 4 on the faces scale). Resident grimaced during care and said \"that hurts.\"",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Resident grimaced during care and said \"that hurts.\" Pain 4/10"
+    },
+    {
+     "page": 4,
+     "type": "function",
+     "name": "Pain score",
+     "value": "4/10",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Pain 4/10 (resident pointed to 4 on the faces scale)"
+    },
+    {
+     "page": 4,
+     "type": "procedure",
+     "name": "Wound care",
+     "value": "Area cleansed with normal saline, foam border dressing applied. Barrier cream to surrounding skin. Head of bed kept at 30 degrees or less. Pillow wedge placed for left side-lying.",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Area cleansed with normal saline, foam border dressing applied. Barrier cream to surrounding skin."
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "98.4 F",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "T 98.4 F, BP 124/70, HR 84, RR 18, SpO2 95% RA"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "124/70",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "BP 124/70, HR 84, RR 18, SpO2 95% RA"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "84",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "HR 84, RR 18, SpO2 95% RA"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Respiratory rate",
+     "value": "18",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "RR 18, SpO2 95% RA"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "95% RA",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "SpO2 95% RA"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Wound care nurse evaluation",
+     "value": "Wound care nurse evaluation today",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Orders received: wound care nurse evaluation today"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Foam dressing change",
+     "value": "Foam dressing change every 3 days and as needed",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "foam dressing change every 3 days and as needed"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Notify wound care nurse",
+     "value": "Wound care nurse Theresa Nwosu, RN notified by message",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Wound care nurse Theresa Nwosu, RN notified by message"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Notify daughter",
+     "value": "Day shift to call daughter Linda Kosinski-Hart after 08:00",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Day shift to call daughter Linda Kosinski-Hart after 08:00"
+    },
+    {
+     "page": 4,
+     "type": "other",
+     "name": "MD notification",
+     "value": "Howard Ling, MD notified by phone at 06:55",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Notified: Howard Ling, MD by phone at 06:55"
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "Turning and repositioning",
+     "value": "Resident turned and repositioned every 2 hours through the night per the turning log. Brief changed at 02:00 and 06:30, wet both times. Resident was on his back for most of the shift; he resists side-lying and rolls back.",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Resident turned and repositioned every 2 hours through the night"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Stage 3 pressure injury",
+     "value": "STAGE 3 pressure injury (full-thickness skin loss, adipose tissue visible in the base)",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "STAGE 3 pressure injury (full-thickness skin loss, adipose tissue visible in the base)"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Sacral wound measurements",
+     "value": "Length 3.2 cm x Width 2.8 cm x Depth 0.3 cm. No tunneling. Undermining 0.5 cm at 12 o'clock.",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Length 3.2 cm x Width 2.8 cm x Depth 0.3 cm. No tunneling. Undermining 0.5 cm at 12 o'clock"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Wound bed",
+     "value": "90% red, 10% yellow slough. No eschar. No bone or tendon visible.",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Wound bed: 90% red, 10% yellow slough. No eschar. No bone or tendon visible"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Drainage",
+     "value": "moderate, serous. Odor: none after cleansing.",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Drainage: moderate, serous. Odor: none after cleansing."
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Periwound",
+     "value": "non-blanchable erythema 1.5 cm, maceration at inferior edge.",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Periwound: non-blanchable erythema 1.5 cm, maceration at inferior edge"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "grimaces with cleansing",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Pain: grimaces with cleansing"
+    },
+    {
+     "page": 5,
+     "type": "function",
+     "name": "Braden Scale",
+     "value": "Sensory 3, Moisture 2, Activity 1, Mobility 2, Nutrition 2, Friction/Shear 2. Total 12 (high risk)",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Braden Scale today: Sensory 3, Moisture 2, Activity 1, Mobility 2, Nutrition 2, Friction/Shear 2. Total 12"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Wound care treatment",
+     "value": "Cleanse with normal saline, calcium alginate to wound bed, cover with silicone foam border dressing. Change daily and as needed when soiled.",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Cleanse with normal saline, calcium alginate to wound bed, cover with silicone foam border dressing"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Low air loss mattress",
+     "value": "Low air loss mattress, ordered today.",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Low air loss mattress, ordered today"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Turn and reposition",
+     "value": "Turn and reposition every 2 hours, 30-degree lateral tilt, avoid supine position.",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Turn and reposition every 2 hours, 30-degree lateral tilt, avoid supine position"
+    },
+    {
+     "page": 5,
+     "type": "function",
+     "name": "Sitting restriction",
+     "value": "Limit sitting in wheelchair to 1 hour at a time, with pressure redistribution cushion.",
+     "date": "2026-03-12",
+     "negative": false,
+     "topic": "sitting",
+     "quote": "Limit sitting in wheelchair to 1 hour at a time, with pressure redistribution cushion"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Moisture barrier ointment",
+     "value": "Moisture barrier ointment; check and change brief every 2 hours.",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Moisture barrier ointment; check and change brief every 2 hours"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Liquid protein supplement",
+     "value": null,
+     "date": "2026-03-12",
+     "negative": false,
+     "med_status": "started",
+     "dose": "30 mL BID",
+     "quote": "Liquid protein supplement 30 mL BID"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Weekly wound measurements and photos",
+     "value": "Weekly wound measurements and photos.",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Weekly wound measurements and photos"
+    },
+    {
+     "page": 5,
+     "type": "record_ref",
+     "name": "Wound photos",
+     "value": "Photos taken and filed in the wound photography log.",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Photos taken and filed in the wound photography log"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Update daughter",
+     "value": "Daughter to be updated in person at her evening visit.",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Daughter to be updated in person at her evening visit"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Restlessness",
+     "value": "Res. awake at times, restless, pulling at brief.",
+     "date": "2026-03-13",
+     "negative": false,
+     "quote": "Res. awake at times, restless, pulling at brief."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Low air loss mattress",
+     "value": "Low air loss mattress in place and working.",
+     "date": "2026-03-13",
+     "negative": false,
+     "quote": "Low air loss mattress in place and working"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Sacral dressing",
+     "value": "alginate + foam, intact, small amt serous drainage at edge. No odor. Skin around dsg pink.",
+     "date": "2026-03-13",
+     "negative": false,
+     "quote": "Sacral -dsg: alginate + foam, intact, small amt serous drainage at edge. No odor."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Heels",
+     "value": "Heels floated on pillow, heels intact.",
+     "date": "2026-03-13",
+     "negative": false,
+     "quote": "Heels floated on pillow, heels intact"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Pericare",
+     "value": "Pericare done, skin around buttocks red, intact.",
+     "date": "2026-03-13",
+     "negative": false,
+     "quote": "Pericare done, skin around buttocks red, intact"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "98.6 F",
+     "date": "2026-03-13",
+     "negative": false,
+     "quote": "T 98.6 F P 82 R 18 BP 118/66 Sp02 95% RA"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "82",
+     "date": "2026-03-13",
+     "negative": false,
+     "quote": "P 82 R 18 BP 118/66 Sp02 95% RA"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Respiratory rate",
+     "value": "18",
+     "date": "2026-03-13",
+     "negative": false,
+     "quote": "R 18 BP 118/66 Sp02 95% RA"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "118/66",
+     "date": "2026-03-13",
+     "negative": false,
+     "quote": "BP 118/66 Sp02 95% RA"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "95% RA",
+     "date": "2026-03-13",
+     "negative": false,
+     "quote": "Sp02 95% RA"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Fever",
+     "value": null,
+     "date": "2026-03-13",
+     "negative": true,
+     "quote": "No fever. No distress."
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Distress",
+     "value": null,
+     "date": "2026-03-13",
+     "negative": true,
+     "quote": "No fever. No distress."
+    },
+    {
+     "page": 6,
+     "type": "other",
+     "name": "Daughter called",
+     "value": "Daughter called at 2100, updated on wound and new mattress.",
+     "date": "2026-03-13",
+     "negative": false,
+     "quote": "Daughter called at 2100, updated on wound and new mattress."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Repositioning",
+     "value": "Repositioned to L side w/ wedge at 0000 and 0200. Res. rolls onto back on his own. Res. resisted L side-lying, pulled wedge out x2.",
+     "date": "2026-03-13",
+     "negative": false,
+     "quote": "Repositioned to L side w/ wedge at 0000 and 0200. Res. rolls onto back on his own."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Brief and fluid intake",
+     "value": "Brief wet at 0200, changed; barrier cream applied. Offered fluids 240 mL, took about half.",
+     "date": "2026-03-13",
+     "negative": false,
+     "quote": "Brief wet at 0200, changed; barrier cream applied. Offered fluids 240 mL, took about half."
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Continue monitoring",
+     "value": "Will cont to monitor. Report to day shift.",
+     "date": "2026-03-13",
+     "negative": false,
+     "quote": "Will cont to monitor. Report to day shift."
+    }
+   ]
+  },
+  "bb09b6adc55900ed": {
+   "pages": [
+    {
+     "page": 7,
+     "patient_name": "Walter Kosinski",
+     "dob": null,
+     "document_type": "Complaint letter",
+     "date_of_service": "2026-03-20",
+     "time_of_service": null,
+     "event_kind": "not_medical",
+     "author": "Linda Kosinski-Hart",
+     "facility": "Maple Terrace Health & Rehabilitation Center"
+    },
+    {
+     "page": 8,
+     "patient_name": "Walter Kosinski",
+     "dob": null,
+     "document_type": "Wound Photography Log",
+     "date_of_service": null,
+     "time_of_service": null,
+     "event_kind": "procedure",
+     "author": "T. Nwosu, RN, CWCN",
+     "facility": "Maple Terrace Health & Rehabilitation Center"
+    },
+    {
+     "page": 9,
+     "patient_name": "Walter Kosinski",
+     "dob": "1939-08-02",
+     "document_type": "Nursing Progress Note - Change in Condition (SBAR)",
+     "date_of_service": "2026-03-27",
+     "time_of_service": "10:20",
+     "event_kind": "inpatient_note",
+     "author": "Marisol Okonjo, RN",
+     "facility": "Maple Terrace Health & Rehabilitation Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 7,
+     "type": "incident",
+     "name": "incident",
+     "value": "Daughter was told father had a small \"stage 2\" sore on his bottom, later same day wound nurse told her it was \"stage 3\"",
+     "date": null,
+     "negative": false,
+     "quote": "I got a phone call that he had a small \"stage 2\" sore on his bottom"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Pressure injury",
+     "value": "stage 3",
+     "date": null,
+     "negative": false,
+     "quote": "the wound nurse told me it was \"stage 3\" and that he needs a special mattress"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Turning and repositioning",
+     "value": "Was told he would be turned every two hours; on Sunday afternoon he was lying flat on his back for three hours with no one coming in to turn him",
+     "date": null,
+     "negative": false,
+     "topic": "other",
+     "quote": "he was lying flat on his back for the whole three hours I was there"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Weight loss",
+     "value": "Has lost weight since he came to Maple Terrace",
+     "date": null,
+     "negative": false,
+     "quote": "He has lost weight since he came to you."
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Immobility",
+     "value": "Cannot move himself well and is incontinent",
+     "date": null,
+     "negative": false,
+     "quote": "he cannot move himself well and he is incontinent"
+    },
+    {
+     "page": 7,
+     "type": "record_ref",
+     "name": "Turning and repositioning records since admission",
+     "value": "Daughter requests a copy",
+     "date": null,
+     "negative": false,
+     "quote": "A copy of his turning and repositioning records since admission."
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Meeting with Administrator and Director of Nursing",
+     "value": "Daughter requests a meeting this week",
+     "date": null,
+     "negative": false,
+     "quote": "A meeting with you and the Director of Nursing this week."
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Written care plan for wound and preventing new sores",
+     "value": "Daughter requests a written care plan",
+     "date": null,
+     "negative": false,
+     "quote": "A written care plan for his wound and for preventing new sores."
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "Wound photography",
+     "value": "Photo 1 overview and Photo 2 close-up of sacral wound",
+     "date": null,
+     "negative": false,
+     "quote": "Photo 1 (overview, ruler in frame, resident in right side-lying position)"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Wound measurements",
+     "value": "L 3.2 cm, W 2.8 cm, D 0.3 cm; undermining 0.5 cm at top edge",
+     "date": null,
+     "negative": false,
+     "quote": "Measurements on image: L 3.2 cm, W 2.8 cm, D 0.3 cm."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Wound bed description",
+     "value": "About 90% red tissue, 10% yellow slough at the inferior edge",
+     "date": null,
+     "negative": false,
+     "quote": "Wound bed about 90% red tissue, 10% yellow slough at the inferior edge."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Periwound",
+     "value": "Non-blanchable erythema about 1.5 cm, maceration at the inferior edge",
+     "date": null,
+     "negative": false,
+     "quote": "Periwound: non-blanchable erythema about 1.5 cm, maceration at the inferior edge."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Wound edges",
+     "value": "Irregular and open; full-thickness skin loss with visible subcutaneous fat",
+     "date": null,
+     "negative": false,
+     "quote": "Wound edges irregular and open. Full-thickness skin loss with visible subcutaneous fat."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Drainage",
+     "value": "Moderate serous drainage on the old dressing",
+     "date": null,
+     "negative": false,
+     "quote": "Moderate serous drainage on the old dressing."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Eschar",
+     "value": null,
+     "date": null,
+     "negative": true,
+     "quote": "No eschar, no exposed bone."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Exposed bone",
+     "value": null,
+     "date": null,
+     "negative": true,
+     "quote": "No eschar, no exposed bone."
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Pressure injury",
+     "value": "Stage 3",
+     "date": null,
+     "negative": false,
+     "quote": "Classification on photo label: Pressure injury, Stage 3."
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Sacral/coccyx pressure injury",
+     "value": "Left of midline",
+     "date": null,
+     "negative": false,
+     "quote": "Location: Sacrum/coccyx, left of midline"
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "Alzheimer dementia",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "86 y/o M, Alzheimer dementia, type 2 diabetes, hypertension."
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "Type 2 diabetes",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "86 y/o M, Alzheimer dementia, type 2 diabetes, hypertension."
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "86 y/o M, Alzheimer dementia, type 2 diabetes, hypertension."
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "Sacral pressure injury",
+     "value": "First noted 12-Mar-2026",
+     "date": "2026-03-12",
+     "negative": false,
+     "quote": "Sacral pressure injury first noted 12-Mar-2026"
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Fever",
+     "value": "Febrile and more lethargic this morning",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Resident febrile and more lethargic this morning."
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Foul odor from sacral dressing",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Foul odor from sacral dressing."
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "101.6 F",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "T 101.6 F, HR 112, BP 98/58, RR 22, SpO2 93% RA."
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "112",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "T 101.6 F, HR 112, BP 98/58, RR 22, SpO2 93% RA."
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "98/58",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "T 101.6 F, HR 112, BP 98/58, RR 22, SpO2 93% RA."
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "Respiratory rate",
+     "value": "22",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "T 101.6 F, HR 112, BP 98/58, RR 22, SpO2 93% RA."
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "93% RA",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "T 101.6 F, HR 112, BP 98/58, RR 22, SpO2 93% RA."
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Mental status",
+     "value": "Lethargic, does not open eyes to voice consistently; baseline alert oriented to self",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Lethargic, does not open eyes to voice consistently"
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Sacral wound",
+     "value": "Now about 5.5 x 4.5 cm, black eschar in center about 3 x 2 cm, surrounding yellow slough, thick tan-green drainage with foul odor",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "now about 5.5 x 4.5 cm, black eschar in the center about 3 x 2 cm"
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Periwound",
+     "value": "Red, warm and indurated about 3 cm",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Periwound red, warm and indurated about 3 cm."
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Fingerstick glucose",
+     "value": "284 mg/dL",
+     "date": "2026-03-27",
+     "negative": false,
+     "flag": "high",
+     "quote": "Fingerstick glucose 284 mg/dL."
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Oral intake",
+     "value": "Took sips only at breakfast",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Took sips only at breakfast."
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "Calcium alginate dressing",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "daily",
+     "quote": "calcium alginate and foam dressing daily"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "Foam dressing",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "daily",
+     "quote": "calcium alginate and foam dressing daily"
+    },
+    {
+     "page": 9,
+     "type": "other",
+     "name": "Low air loss mattress",
+     "value": "In use",
+     "date": null,
+     "negative": false,
+     "quote": "low air loss mattress."
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "MD notification",
+     "value": "Howard Ling, MD notified at 10:05",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Howard Ling, MD notified at 10:05."
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "Transfer to ED",
+     "value": "Transfer to Lakemont Regional Medical Center ED for evaluation of possible sepsis and infected wound",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "transfer to Lakemont Regional Medical Center ED for evaluation of possible sepsis"
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "Ambulance transport",
+     "value": "Crestline Ambulance called at 10:25, departed at 11:05",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Crestline Ambulance called at 10:25, departed at 11:05"
+    },
+    {
+     "page": 9,
+     "type": "other",
+     "name": "Code status",
+     "value": "Full code",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "code status: full code"
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "Daughter notified",
+     "value": "Daughter Linda Kosinski-Hart notified by phone at 10:30, will meet resident at the ED",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Daughter Linda Kosinski-Hart notified by phone at 10:30"
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "Possible sepsis",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "evaluation of possible sepsis and infected wound"
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "Infected wound",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "evaluation of possible sepsis and infected wound"
+    }
+   ]
+  },
+  "f20114fa2d6f8e99": {
+   "pages": [
+    {
+     "page": 10,
+     "patient_name": "Walter Kosinski",
+     "dob": "1939-08-02",
+     "document_type": "Emergency Department Physician Record",
+     "date_of_service": "2026-03-27",
+     "time_of_service": "11:48",
+     "event_kind": "emergency",
+     "author": "Samira Haddad, MD",
+     "facility": "Lakemont Regional Medical Center"
+    },
+    {
+     "page": 11,
+     "patient_name": "Walter Kosinski",
+     "dob": "1939-08-02",
+     "document_type": "Operative Report",
+     "date_of_service": "2026-03-28",
+     "time_of_service": null,
+     "event_kind": "surgery",
+     "author": "Owen Prescott, MD, FACS",
+     "facility": "Lakemont Regional Medical Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 10,
+     "type": "encounter",
+     "name": "Emergency department visit",
+     "value": "Arrived by ambulance from Maple Terrace Health & Rehabilitation Center",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Arrival: 03/27/2026 11:48, by ambulance from Maple Terrace Health & Rehabilitation Center"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Fever",
+     "value": "101.6 F reported; 102.1 F on exam",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "sent for fever of 101.6 F and altered mental status"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Altered mental status",
+     "value": "Lethargic, opens eyes to voice, moans with movement",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "altered mental status"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Lethargy",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "CC: Fever, lethargy, infected sacral wound"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Advanced Alzheimer dementia",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "advanced Alzheimer dementia"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Type 2 diabetes",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "type 2 diabetes and hypertension"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "type 2 diabetes and hypertension"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Unstageable pressure injury of the sacrum",
+     "value": "6 x 5 cm wound with central black eschar, surrounding slough, purulent foul drainage",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Unstageable pressure injury of the sacrum with surrounding cellulitis"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Cellulitis",
+     "value": "Erythema and induration extending 4 cm around sacral wound",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Unstageable pressure injury of the sacrum with surrounding cellulitis"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Sepsis",
+     "value": "Due to infected unstageable sacral pressure injury with cellulitis",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Sepsis due to infected unstageable sacral pressure injury with cellulitis"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Hypernatremia",
+     "value": "Na 149 mmol/L",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Hypernatremia and acute kidney injury from dehydration"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Acute kidney injury",
+     "value": "From dehydration; Cr 1.7 mg/dL",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "acute kidney injury from dehydration"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Type 2 diabetes with hyperglycemia",
+     "value": "glucose 296 mg/dL",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Type 2 diabetes with hyperglycemia"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "102.1 F",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "T 102.1 F"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "118",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "HR 118"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "92/54",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "BP 92/54"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Respiratory rate",
+     "value": "24",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "RR 24"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "92% RA, 96% on 2 L nasal cannula",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "SpO2 92% RA, 96% on 2 L nasal cannula"
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "PAINAD score",
+     "value": "6 (of 10)",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "PAINAD 6 (of 10)"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Dry mucous membranes",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Dry mucous membranes"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Lungs clear",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Lungs clear"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Abdomen soft",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Abdomen soft"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Sacral wound",
+     "value": "6 x 5 cm wound with central black eschar, surrounding slough, purulent foul drainage, no crepitus; erythema and induration extending 4 cm",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "6 x 5 cm wound with central black eschar, surrounding slough, purulent foul drainage"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Heels intact",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Heels intact"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "WBC",
+     "value": "19.4 K/uL with 14% bands",
+     "date": "2026-03-27",
+     "negative": false,
+     "flag": "high",
+     "quote": "WBC 19.4 K/uL with 14% bands"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Hgb",
+     "value": "10.8 g/dL",
+     "date": "2026-03-27",
+     "negative": false,
+     "flag": "low",
+     "quote": "Hgb 10.8 g/dL"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Plt",
+     "value": "312 K/uL",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Plt 312 K/uL"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Na",
+     "value": "149 mmol/L",
+     "date": "2026-03-27",
+     "negative": false,
+     "flag": "high",
+     "quote": "Na 149 mmol/L"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "K",
+     "value": "4.2 mmol/L",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "K 4.2 mmol/L"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Cr",
+     "value": "1.7 mg/dL",
+     "date": "2026-03-27",
+     "negative": false,
+     "flag": "high",
+     "quote": "Cr 1.7 mg/dL"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "BUN",
+     "value": "48 mg/dL",
+     "date": "2026-03-27",
+     "negative": false,
+     "flag": "high",
+     "quote": "BUN 48 mg/dL"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Glucose",
+     "value": "296 mg/dL",
+     "date": "2026-03-27",
+     "negative": false,
+     "flag": "high",
+     "quote": "glucose 296 mg/dL"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Lactate",
+     "value": "3.4 mmol/L",
+     "date": "2026-03-27",
+     "negative": false,
+     "flag": "high",
+     "quote": "lactate 3.4 mmol/L"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Albumin",
+     "value": "2.3 g/dL",
+     "date": "2026-03-27",
+     "negative": false,
+     "flag": "low",
+     "quote": "albumin 2.3 g/dL"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "CRP",
+     "value": "21.6 mg/dL",
+     "date": "2026-03-27",
+     "negative": false,
+     "flag": "high",
+     "quote": "CRP 21.6 mg/dL"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Urinalysis",
+     "value": "nitrite negative, 2 WBC/hpf",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Urinalysis: nitrite negative, 2 WBC/hpf"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Lactated Ringer's",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "dose": "1800 mL IV bolus (30 mL/kg)",
+     "quote": "Lactated Ringer's 1,800 mL IV bolus (30 mL/kg)"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Vancomycin",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "dose": "1500 mg IV",
+     "quote": "Vancomycin 1,500 mg IV"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Piperacillin-tazobactam",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "dose": "3.375 g IV",
+     "quote": "piperacillin-tazobactam 3.375 g IV given at 12:20"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Acetaminophen",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "dose": "650 mg PR",
+     "quote": "Acetaminophen 650 mg PR"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Repeat lactate",
+     "value": "1.9 mmol/L at 15:10",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Repeat lactate 1.9 mmol/L at 15:10"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "108/62 after fluids",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "BP improved to 108/62"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Admission",
+     "value": "Admitted to hospitalist service (Rebecca Tan, MD), telemetry bed",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Admitted to the hospitalist service (Rebecca Tan, MD), telemetry bed"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "General surgery consult",
+     "value": "Owen Prescott, MD consulted for debridement",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "General surgery (Owen Prescott, MD) consulted for debridement"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Sacral pressure injury onset",
+     "value": "First noted 2 weeks ago, now foul smelling with black eschar",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "sacral pressure injury was first noted 2 weeks ago"
+    },
+    {
+     "page": 11,
+     "type": "encounter",
+     "name": "Surgery: Excisional debridement of sacral pressure injury with NPWT",
+     "value": "Monitored anesthesia care with propofol infusion; local 0.25% bupivacaine 20 mL",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "Excisional debridement of sacral pressure injury including skin, subcutaneous tissue, fascia and muscle, 37 sq cm"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Infected unstageable sacral pressure injury with cellulitis; sepsis",
+     "value": "Preoperative diagnosis",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "Infected unstageable sacral pressure injury with cellulitis; sepsis"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Stage 4 sacral pressure injury",
+     "value": "Necrotic fascia and gluteal muscle. No exposed bone",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "Stage 4 sacral pressure injury with necrotic fascia and gluteal muscle"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Sacral periosteum intact",
+     "value": "Probe did not reach bone",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "Sacral periosteum intact; probe did not reach bone"
+    },
+    {
+     "page": 11,
+     "type": "procedure",
+     "name": "Excisional debridement of sacral pressure injury",
+     "value": "Including skin, subcutaneous tissue, fascia and muscle, 37 sq cm",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "Excisional debridement of sacral pressure injury including skin, subcutaneous tissue, fascia and muscle, 37 sq cm"
+    },
+    {
+     "page": 11,
+     "type": "procedure",
+     "name": "Negative pressure wound therapy application",
+     "value": "NPWT black foam placed at continuous -125 mmHg with a good seal",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "NPWT black foam placed at continuous -125 mmHg with a good seal"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Central eschar",
+     "value": "3 x 2.5 cm over liquefied necrotic subcutaneous fat and fascia",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "Central eschar 3 x 2.5 cm over liquefied necrotic subcutaneous fat and fascia"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Purulent fluid tracking",
+     "value": "About 10 mL of foul purulent fluid tracking to the left",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "About 10 mL of foul purulent fluid tracking to the left"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Necrotic left gluteus maximus muscle fibers",
+     "value": "At the base of wound",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "Necrotic left gluteus maximus muscle fibers at the base"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Final wound dimensions",
+     "value": "6.8 x 5.4 x 2.6 cm with 2 cm undermining from 1 to 4 o'clock",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "Final wound 6.8 x 5.4 x 2.6 cm with 2 cm undermining from 1 to 4 o'clock"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "EBL",
+     "value": "40 mL",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "EBL: 40 mL"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "IV antibiotics",
+     "value": "Continue IV antibiotics",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "Continue IV antibiotics"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "NPWT dressing changes",
+     "value": "Monday, Wednesday and Friday",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "NPWT change Monday, Wednesday and Friday"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Offload every 2 hours, no supine positioning",
+     "value": "Offload every 2 hours, no supine positioning",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "Offload every 2 hours, no supine positioning"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Dietitian consultation",
+     "value": "Dietitian following",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "Dietitian following"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "Propofol",
+     "value": null,
+     "date": "2026-03-28",
+     "negative": false,
+     "dose": "Infusion (monitored anesthesia care)",
+     "quote": "Monitored anesthesia care with propofol infusion"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "Bupivacaine 0.25%",
+     "value": null,
+     "date": "2026-03-28",
+     "negative": false,
+     "dose": "20 mL local",
+     "quote": "local 0.25% bupivacaine 20 mL"
+    }
+   ]
+  },
+  "4ef3a687474d8cd2": {
+   "pages": [
+    {
+     "page": 12,
+     "patient_name": "Walter Kosinski",
+     "dob": "1939-08-02",
+     "document_type": "Discharge Summary",
+     "date_of_service": "2026-04-02",
+     "time_of_service": "16:10",
+     "event_kind": "discharge",
+     "author": "Rebecca Tan, MD",
+     "facility": "Lakemont Regional Medical Center"
+    },
+    {
+     "page": 13,
+     "patient_name": "Walter Kosinski",
+     "dob": "1939-08-02",
+     "document_type": "Wound Clinic Visit - New Patient",
+     "date_of_service": "2026-04-09",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Elena Voss, DO",
+     "facility": "Briarfield Wound Healing Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 12,
+     "type": "encounter",
+     "name": "Hospital admission",
+     "value": "Admitted from the ED with sepsis from an infected sacral wound",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Admitted from the ED with sepsis from an infected sacral wound"
+    },
+    {
+     "page": 12,
+     "type": "encounter",
+     "name": "Hospital discharge",
+     "value": "Discharged to Maple Terrace Health & Rehabilitation Center",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Discharged to: Maple Terrace Health & Rehabilitation Center"
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Sepsis due to infected sacral pressure injury",
+     "value": "resolved",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Sepsis due to infected sacral pressure injury, resolved."
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Stage 4 sacral pressure injury",
+     "value": "status post excisional debridement 03/28/2026, on NPWT",
+     "date": "2026-04-02",
+     "body_site": "sacrum",
+     "negative": false,
+     "quote": "Stage 4 sacral pressure injury, status post excisional debridement 03/28/2026, on NPWT"
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Acute kidney injury",
+     "value": "resolved (Cr 1.7 to 1.0 mg/dL)",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Acute kidney injury, resolved (Cr 1.7 to 1.0 mg/dL)."
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Hypernatremia",
+     "value": "resolved",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Hypernatremia, resolved."
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Type 2 diabetes with hyperglycemia",
+     "value": null,
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Type 2 diabetes with hyperglycemia."
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Severe protein-calorie malnutrition",
+     "value": "albumin 2.3 g/dL",
+     "date": "2026-04-02",
+     "negative": false,
+     "flag": "abnormal",
+     "quote": "Severe protein-calorie malnutrition (albumin 2.3 g/dL)."
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Alzheimer dementia",
+     "value": null,
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Alzheimer dementia."
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "vancomycin",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "dose": "IV",
+     "quote": "Treated with IV vancomycin and piperacillin-tazobactam."
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "piperacillin-tazobactam",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": false,
+     "dose": "IV",
+     "quote": "Treated with IV vancomycin and piperacillin-tazobactam."
+    },
+    {
+     "page": 12,
+     "type": "procedure",
+     "name": "Excisional debridement",
+     "value": "stage 4 wound without bone involvement; NPWT placed",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "Surgical excisional debridement by Dr. Prescott on 03/28/2026 found a stage 4 wound without bone involvement"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Bone involvement",
+     "value": "no bone involvement",
+     "date": "2026-03-28",
+     "body_site": "sacrum",
+     "negative": true,
+     "quote": "stage 4 wound without bone involvement"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "WBC",
+     "value": "19.4 to 9.1 K/uL",
+     "date": null,
+     "negative": false,
+     "quote": "WBC 19.4 to 9.1 K/uL"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "amoxicillin-clavulanate",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "started",
+     "dose": "875/125 mg PO BID for 8 more days",
+     "quote": "Changed to oral amoxicillin-clavulanate to complete 14 days of antibiotics"
+    },
+    {
+     "page": 12,
+     "type": "procedure",
+     "name": "NPWT change",
+     "value": "at the bedside three times a week",
+     "date": null,
+     "negative": false,
+     "quote": "NPWT changed at the bedside three times a week"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Wound measurement",
+     "value": "6.6 x 5.2 x 2.4 cm with 60% red granulation",
+     "date": null,
+     "body_site": "sacrum",
+     "negative": false,
+     "quote": "Wound at last change 6.6 x 5.2 x 2.4 cm with 60% red granulation"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "insulin glargine",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "started",
+     "dose": "8 units SC at bedtime",
+     "quote": "insulin glargine 8 units SC at bedtime"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Code status",
+     "value": "DNR/DNI",
+     "date": null,
+     "negative": false,
+     "quote": "Code status changed to DNR/DNI after a goals-of-care talk"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "amoxicillin-clavulanate",
+     "value": null,
+     "date": "2026-04-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "875/125 mg PO BID for 8 more days",
+     "quote": "amoxicillin-clavulanate 875/125 mg PO BID for 8 more days"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "insulin glargine",
+     "value": null,
+     "date": "2026-04-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "8 units SC at bedtime",
+     "quote": "insulin glargine 8 units SC at bedtime"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "amlodipine",
+     "value": null,
+     "date": "2026-04-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "5 mg daily",
+     "quote": "amlodipine 5 mg daily"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "donepezil",
+     "value": null,
+     "date": "2026-04-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "10 mg at bedtime",
+     "quote": "donepezil 10 mg at bedtime"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "acetaminophen",
+     "value": null,
+     "date": "2026-04-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "650 mg q6h PRN",
+     "quote": "acetaminophen 650 mg q6h PRN"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "arginine-glutamine supplement",
+     "value": null,
+     "date": "2026-04-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "BID",
+     "quote": "arginine-glutamine supplement BID"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "multivitamin",
+     "value": null,
+     "date": "2026-04-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "daily",
+     "quote": "multivitamin daily"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "NPWT",
+     "value": "continuous -125 mmHg, change Monday, Wednesday and Friday",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "NPWT continuous -125 mmHg, change Monday, Wednesday and Friday"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Low air loss mattress",
+     "value": null,
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Low air loss mattress."
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Repositioning",
+     "value": "Turn every 2 hours, no supine positioning",
+     "date": "2026-04-02",
+     "negative": false,
+     "topic": "other",
+     "quote": "Turn every 2 hours, no supine positioning."
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Sitting restriction",
+     "value": "Limit sitting to 1 hour, 3 times a day",
+     "date": "2026-04-02",
+     "negative": false,
+     "topic": "sitting",
+     "quote": "Limit sitting to 1 hour, 3 times a day."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "Briarfield Wound Healing Center, Elena Voss, DO, 04/09/2026 at 10:00",
+     "date": "2026-04-09",
+     "negative": false,
+     "quote": "Briarfield Wound Healing Center, Elena Voss, DO, 04/09/2026 at 10:00"
+    },
+    {
+     "page": 12,
+     "type": "other",
+     "name": "Code status",
+     "value": "DNR/DNI",
+     "date": null,
+     "negative": false,
+     "quote": "Code status changed to DNR/DNI after a goals-of-care talk"
+    },
+    {
+     "page": 13,
+     "type": "encounter",
+     "name": "Wound clinic visit - new patient",
+     "value": "Referred by Owen Prescott, MD",
+     "date": "2026-04-09",
+     "negative": false,
+     "quote": "WOUND CLINIC VISIT - NEW PATIENT"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "2/10 at rest",
+     "date": "2026-04-09",
+     "negative": false,
+     "quote": "Pain 2/10 at rest (resident pointed to 2 on the faces scale)"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Pain with dressing removal",
+     "value": "grimaces with dressing removal",
+     "date": "2026-04-09",
+     "negative": false,
+     "quote": "grimaces with dressing removal"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Sacral pressure injury",
+     "value": "Stage 4",
+     "date": "2026-04-09",
+     "body_site": "sacrum",
+     "negative": false,
+     "quote": "Wound #1, sacrum, Stage 4 pressure injury"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Wound measurement",
+     "value": "6.5 x 5.0 x 2.3 cm; undermining 1.5 cm from 1 to 4 o'clock. Area 32.5 sq cm",
+     "date": "2026-04-09",
+     "body_site": "sacrum",
+     "negative": false,
+     "quote": "Size: 6.5 x 5.0 x 2.3 cm; undermining 1.5 cm from 1 to 4 o'clock. Area 32.5 sq cm"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Wound bed",
+     "value": "75% beefy red granulation, 25% adherent yellow slough. Muscle visible at the base",
+     "date": "2026-04-09",
+     "body_site": "sacrum",
+     "negative": false,
+     "quote": "75% beefy red granulation, 25% adherent yellow slough. Muscle visible at the base"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Exposed bone",
+     "value": "No exposed bone",
+     "date": "2026-04-09",
+     "body_site": "sacrum",
+     "negative": true,
+     "quote": "No exposed bone."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Drainage",
+     "value": "moderate serosanguineous",
+     "date": "2026-04-09",
+     "body_site": "sacrum",
+     "negative": false,
+     "quote": "Drainage: moderate serosanguineous"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Odor",
+     "value": "none",
+     "date": "2026-04-09",
+     "body_site": "sacrum",
+     "negative": true,
+     "quote": "Odor: none."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Periwound",
+     "value": "intact, mild erythema 0.5 cm, no induration",
+     "date": "2026-04-09",
+     "body_site": "sacrum",
+     "negative": false,
+     "quote": "Periwound: intact, mild erythema 0.5 cm, no induration"
+    },
+    {
+     "page": 13,
+     "type": "procedure",
+     "name": "Selective sharp debridement",
+     "value": "32.5 sq cm, to bleeding granulation tissue",
+     "date": "2026-04-09",
+     "body_site": "sacrum",
+     "negative": false,
+     "quote": "Selective sharp debridement of slough with curette, 32.5 sq cm, to bleeding granulation tissue"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "lidocaine",
+     "value": "Topical",
+     "date": "2026-04-09",
+     "negative": false,
+     "dose": "4% topical",
+     "quote": "Topical lidocaine 4%"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Stage 4 sacral pressure injury",
+     "value": "improving after surgical debridement",
+     "date": "2026-04-09",
+     "body_site": "sacrum",
+     "negative": false,
+     "quote": "Stage 4 sacral pressure injury, improving after surgical debridement"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Infection",
+     "value": "No signs of infection",
+     "date": "2026-04-09",
+     "negative": true,
+     "quote": "No signs of infection"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Malnutrition",
+     "value": "intake improving",
+     "date": "2026-04-09",
+     "negative": false,
+     "quote": "Malnutrition, intake improving"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "NPWT",
+     "value": "Continue at -125 mmHg, changed 3 times a week at the facility",
+     "date": "2026-04-09",
+     "negative": false,
+     "quote": "Continue NPWT at -125 mmHg, changed 3 times a week at the facility"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Antibiotic course",
+     "value": "Complete antibiotic course",
+     "date": "2026-04-09",
+     "negative": false,
+     "quote": "Complete antibiotic course"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Low air loss mattress",
+     "value": "turn every 2 hours, avoid supine position",
+     "date": "2026-04-09",
+     "negative": false,
+     "quote": "Low air loss mattress, turn every 2 hours, avoid supine position"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Nutrition",
+     "value": "Protein 1.5 g/kg/day; continue arginine-glutamine supplement",
+     "date": "2026-04-09",
+     "negative": false,
+     "quote": "Protein 1.5 g/kg/day; continue arginine-glutamine supplement"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "Return in 4 weeks, sooner for odor, fever or more drainage",
+     "date": "2026-05-07",
+     "negative": false,
+     "quote": "Return in 4 weeks, sooner for odor, fever or more drainage"
+    },
+    {
+     "page": 13,
+     "type": "record_ref",
+     "name": "Excisional debridement at Lakemont Regional",
+     "value": "debrided at Lakemont Regional on 03/28/2026 for an infected necrotic wound with sepsis",
+     "date": "2026-03-28",
+     "negative": false,
+     "quote": "debrided at Lakemont Regional on 03/28/2026 for an infected necrotic wound with sepsis"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "amoxicillin-clavulanate",
+     "value": "finishing this week",
+     "date": "2026-04-09",
+     "negative": false,
+     "med_status": "active",
+     "quote": "finishing amoxicillin-clavulanate this week"
+    }
+   ]
+  },
+  "ad1eb51b681d3b37": {
+   "pages": [
+    {
+     "page": 14,
+     "patient_name": "Walter Kosinski",
+     "dob": "1939-08-02",
+     "document_type": "Wound Clinic Visit - Follow-up",
+     "date_of_service": "2026-05-07",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Elena Voss, DO",
+     "facility": "Briarfield Wound Healing Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "Antibiotic course",
+     "value": "completed",
+     "date": "2026-05-07",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": null,
+     "quote": "Antibiotic course completed."
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "NPWT",
+     "value": "continued at the facility 3 times a week",
+     "date": "2026-05-07",
+     "negative": false,
+     "med_status": "active",
+     "dose": "3 times a week",
+     "quote": "NPWT continued at the facility 3 times a week."
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "Weight",
+     "value": "up 3 lb",
+     "date": "2026-05-07",
+     "negative": false,
+     "quote": "Weight up 3 lb."
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "1/10 at rest",
+     "date": "2026-05-07",
+     "negative": false,
+     "quote": "Pain 1/10 at rest."
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Oral intake",
+     "value": "eating 60 to 75% of meals",
+     "date": "2026-05-07",
+     "negative": false,
+     "quote": "Facility reports he is eating 60 to 75% of meals."
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "Stage 4 sacral pressure injury",
+     "value": "healing well with NPWT and offloading",
+     "date": "2026-05-07",
+     "negative": false,
+     "quote": "Stage 4 sacral pressure injury, healing well with NPWT and offloading."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Wound #1 sacrum",
+     "value": "Size 4.2 x 3.1 x 1.0 cm, 100% red granulation, edges epithelializing, small serosanguineous drainage, no odor, periwound intact no erythema",
+     "date": "2026-05-07",
+     "negative": false,
+     "quote": "Wound bed: 100% red granulation. Edges epithelializing."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Wound #1 sacrum undermining",
+     "value": "resolved",
+     "date": "2026-05-07",
+     "negative": true,
+     "quote": "Undermining resolved."
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Wound area reduction",
+     "value": "13.0 sq cm, a 60% reduction since the first clinic visit",
+     "date": "2026-05-07",
+     "negative": false,
+     "quote": "Area 13.0 sq cm, a 60% reduction since the first clinic visit."
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "NPWT",
+     "value": "Continue for 2 more weeks, then change to calcium alginate with silicone foam border dressing daily once depth is under 0.5 cm",
+     "date": "2026-05-07",
+     "negative": false,
+     "quote": "Continue NPWT for 2 more weeks, then change to calcium alginate with silicone foam border dressing daily once depth is under 0.5 cm."
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Low air loss mattress",
+     "value": "Continue low air loss mattress, turning every 2 hours",
+     "date": "2026-05-07",
+     "negative": false,
+     "quote": "Continue low air loss mattress, turning every 2 hours, and nutrition support."
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Nutrition support",
+     "value": "Continue nutrition support",
+     "date": "2026-05-07",
+     "negative": false,
+     "quote": "Continue low air loss mattress, turning every 2 hours, and nutrition support."
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Follow-up appointment",
+     "value": "Return in 4 weeks",
+     "date": "2026-05-07",
+     "negative": false,
+     "quote": "Return in 4 weeks."
+    },
+    {
+     "page": 14,
+     "type": "procedure",
+     "name": "Procedure",
+     "value": "none today",
+     "date": "2026-05-07",
+     "negative": true,
+     "quote": "Procedure: none today."
+    }
+   ]
+  }
+ },
+ "summaries": {
+  "elder_care": {
+   "overview": [
+    {
+     "text": "Records cover February 20 through May 7, 2026, for an 86-year-old male admitted to Maple Terrace Health & Rehabilitation Center with moderate-to-severe Alzheimer disease, recurrent falls, type 2 diabetes, hypertension, and mild protein-calorie malnutrition.",
+     "facts": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+     ]
+    },
+    {
+     "text": "On admission the Braden Scale was 16 (at risk); skin was intact and a pressure redistribution foam mattress, heel protectors, turning every 2 hours, barrier cream, and weekly skin assessments with Braden scores were ordered.",
+     "facts": [
+      "F22",
+      "F23",
+      "F24",
+      "F25",
+      "F26",
+      "F27",
+      "F29"
+     ]
+    },
+    {
+     "text": "Weekly Braden scores declined to 15 on February 27 and 14 on March 6, when a 2 x 2 cm blanchable area of sacral redness was first documented; on March 12 an open sacral pressure injury was found and the wound care nurse staged it as Stage 3, with a Braden score of 12.",
+     "facts": [
+      "F30",
+      "F34",
+      "F35",
+      "F39",
+      "F54",
+      "F60",
+      "F70"
+     ]
+    },
+    {
+     "text": "On March 27 the resident became febrile and lethargic with a foul-smelling wound; he was transferred to the ED and diagnosed with sepsis from an infected unstageable sacral pressure injury with cellulitis, hypernatremia, and acute kidney injury.",
+     "facts": [
+      "F102",
+      "F103",
+      "F110",
+      "F122",
+      "F123",
+      "F131",
+      "F132",
+      "F133",
+      "F134",
+      "F135"
+     ]
+    },
+    {
+     "text": "Surgical debridement on March 28 revealed a Stage 4 sacral pressure injury with necrotic fascia and gluteal muscle; NPWT was applied.",
+     "facts": [
+      "F170",
+      "F172",
+      "F173"
+     ]
+    },
+    {
+     "text": "After hospital discharge back to Maple Terrace on April 2, wound clinic visits on April 9 and May 7 showed the Stage 4 pressure injury healing with NPWT, with wound area reduced 60% to 13.0 sq cm and pain down to 1/10 at the last record.",
+     "facts": [
+      "F189",
+      "F190",
+      "F221",
+      "F244",
+      "F247",
+      "F242"
+     ]
+    }
+   ],
+   "rows": [
+    {
+     "row": "E1",
+     "sentences": [
+      {
+       "text": "Admitting diagnoses were Alzheimer disease moderate to severe, recurrent falls, type 2 diabetes mellitus, hypertension, and mild protein-calorie malnutrition; the resident had 3 falls at home over 2 months without injury and increasing confusion.",
+       "facts": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7"
+       ]
+      },
+      {
+       "text": "He needed help with transfers and all ADLs, was occasionally incontinent of urine, had poor appetite, and was oriented to self only, following 1-step commands inconsistently.",
+       "facts": [
+        "F8",
+        "F9",
+        "F10",
+        "F18"
+       ]
+      },
+      {
+       "text": "Skin was intact with no open areas or redness; Braden Scale total was 16 (at risk); plans included a pressure redistribution foam mattress, turning every 2 hours, heel protectors, barrier cream, weekly weights, and weekly skin assessment with Braden score.",
+       "facts": [
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26",
+        "F27",
+        "F28",
+        "F29"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E2",
+     "sentences": [
+      {
+       "text": "Braden Scale total was 15 with skin intact at the sacrum and heels; nutrition was 40 to 50% of meals.",
+       "facts": [
+        "F30",
+        "F31",
+        "F32"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E3",
+     "sentences": [
+      {
+       "text": "Braden Scale total was 14; a 2 x 2 cm area of blanchable redness was noted on the sacrum with barrier cream applied, and heels remained intact.",
+       "facts": [
+        "F34",
+        "F35",
+        "F36"
+       ]
+      },
+      {
+       "text": "The record noted more time in bed this week and more incontinence episodes.",
+       "facts": [
+        "F37"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E4",
+     "sentences": [
+      {
+       "text": "An open area on the sacrum, left of midline, measuring 3.0 cm x 2.5 cm with a shallow pink-red wound bed, no slough, and small serous drainage was found; surrounding skin was red and non-blanchable about 1 cm around the edges. See conflict C4.",
+       "facts": [
+        "F39"
+       ]
+      },
+      {
+       "text": "Pain was 4/10; the resident grimaced during care and said \"that hurts.\"",
+       "facts": [
+        "F40",
+        "F41"
+       ]
+      },
+      {
+       "text": "The area was cleansed with normal saline and a foam border dressing applied; wound care nurse evaluation was ordered, Howard Ling MD was notified at 06:55, and the resident had been turned and repositioned every 2 hours through the night.",
+       "facts": [
+        "F42",
+        "F48",
+        "F52",
+        "F53"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E5",
+     "sentences": [
+      {
+       "text": "The wound care nurse diagnosed a Stage 3 pressure injury with full-thickness skin loss and adipose tissue visible, measuring 3.2 cm x 2.8 cm x 0.3 cm with 0.5 cm undermining at 12 o'clock; the wound bed was 90% red and 10% yellow slough with moderate serous drainage and no odor after cleansing. See conflict C4.",
+       "facts": [
+        "F54",
+        "F55",
+        "F56",
+        "F57"
+       ]
+      },
+      {
+       "text": "Periwound had non-blanchable erythema 1.5 cm with maceration at the inferior edge; Braden Scale total was 12 (high risk); the resident grimaced with cleansing.",
+       "facts": [
+        "F58",
+        "F59",
+        "F60"
+       ]
+      },
+      {
+       "text": "Treatment included normal saline cleansing with calcium alginate and silicone foam border dressing changed daily, a low air loss mattress, turning every 2 hours with 30-degree lateral tilt avoiding supine, sitting limited to 1 hour at a time with a pressure redistribution cushion, moisture barrier ointment, and liquid protein supplement 30 mL BID started.",
+       "facts": [
+        "F61",
+        "F62",
+        "F63",
+        "F64",
+        "F65",
+        "F66"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E6",
+     "sentences": [
+      {
+       "text": "The low air loss mattress was in place and working; the resident was restless, pulling at his brief, with no fever and no distress.",
+       "facts": [
+        "F71",
+        "F72",
+        "F81",
+        "F82"
+       ]
+      },
+      {
+       "text": "He was repositioned to left side with a wedge at 0000 and 0200 but rolled onto his back on his own and resisted left side-lying, pulling the wedge out twice; the brief was wet and changed at 0200 with barrier cream applied.",
+       "facts": [
+        "F84",
+        "F85"
+       ]
+      },
+      {
+       "text": "The daughter was called at 2100 and updated on the wound and new mattress.",
+       "facts": [
+        "F83"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E7",
+     "sentences": [
+      {
+       "text": "Braden Scale total was 12; the sacrum had an open wound followed by the wound care nurse, heels were intact, and the low air loss mattress was in place.",
+       "facts": [
+        "F87",
+        "F89",
+        "F90"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E8",
+     "sentences": [
+      {
+       "text": "The resident was febrile and more lethargic with a foul odor from the sacral dressing; the sacral wound was now about 5.5 x 4.5 cm with black eschar in the center about 3 x 2 cm, surrounding yellow slough, and thick tan-green drainage with foul odor.",
+       "facts": [
+        "F101",
+        "F102",
+        "F103",
+        "F110"
+       ]
+      },
+      {
+       "text": "Periwound was red, warm, and indurated about 3 cm; fingerstick glucose was 284 mg/dL; he took sips only at breakfast; Howard Ling MD was notified at 10:05 and transfer to Lakemont Regional Medical Center ED for evaluation of possible sepsis and infected wound was ordered.",
+       "facts": [
+        "F111",
+        "F112",
+        "F113",
+        "F117",
+        "F118",
+        "F122",
+        "F123"
+       ]
+      },
+      {
+       "text": "Crestline Ambulance was called at 10:25 and departed at 11:05; code status was full code; the daughter was notified by phone at 10:30.",
+       "facts": [
+        "F119",
+        "F120",
+        "F121"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E9",
+     "sentences": [
+      {
+       "text": "The resident arrived by ambulance with fever of 102.1 F on exam, lethargy, and altered mental status; the sacral wound was 6 x 5 cm with central black eschar, surrounding slough, purulent foul drainage, and erythema and induration extending 4 cm.",
+       "facts": [
+        "F126",
+        "F127",
+        "F128",
+        "F129",
+        "F146"
+       ]
+      },
+      {
+       "text": "Diagnoses included unstageable pressure injury of the sacrum with surrounding cellulitis, sepsis due to the infected sacral pressure injury, hypernatremia (Na 149 mmol/L), acute kidney injury from dehydration (Cr 1.7 mg/dL), and type 2 diabetes with hyperglycemia (glucose 296 mg/dL).",
+       "facts": [
+        "F124",
+        "F130",
+        "F131",
+        "F132",
+        "F133",
+        "F134",
+        "F135",
+        "F136",
+        "F152",
+        "F154"
+       ]
+      },
+      {
+       "text": "Labs showed WBC 19.4 K/uL with 14% bands, Hgb 10.8 g/dL, BUN 48 mg/dL, lactate 3.4 mmol/L, albumin 2.3 g/dL, and CRP 21.6 mg/dL; he received Lactated Ringer's 1800 mL IV bolus (30 mL/kg), vancomycin 1500 mg IV, piperacillin-tazobactam 3.375 g IV, and acetaminophen 650 mg PR, with repeat lactate 1.9 mmol/L at 15:10.",
+       "facts": [
+        "F148",
+        "F149",
+        "F153",
+        "F155",
+        "F156",
+        "F157",
+        "F159",
+        "F160",
+        "F161",
+        "F162",
+        "F163"
+       ]
+      },
+      {
+       "text": "He was admitted to the hospitalist service with general surgery consulted for debridement; the record states the sacral pressure injury was first noted 2 weeks ago.",
+       "facts": [
+        "F165",
+        "F166",
+        "F167"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E10",
+     "sentences": [
+      {
+       "text": "Excisional debridement of the sacral pressure injury including skin, subcutaneous tissue, fascia, and muscle (37 sq cm) was performed under monitored anesthesia care with propofol infusion and local 0.25% bupivacaine 20 mL.",
+       "facts": [
+        "F168",
+        "F169",
+        "F172",
+        "F183",
+        "F184"
+       ]
+      },
+      {
+       "text": "Findings included a Stage 4 sacral pressure injury with necrotic fascia and gluteal muscle, no exposed bone, central eschar 3 x 2.5 cm over liquefied necrotic subcutaneous fat and fascia, about 10 mL of foul purulent fluid tracking to the left, and necrotic left gluteus maximus muscle fibers at the base.",
+       "facts": [
+        "F170",
+        "F174",
+        "F175",
+        "F176"
+       ]
+      },
+      {
+       "text": "Final wound dimensions were 6.8 x 5.4 x 2.6 cm with 2 cm undermining from 1 to 4 o'clock; NPWT black foam was placed at continuous -125 mmHg with plans to continue IV antibiotics, change NPWT Monday/Wednesday/Friday, offload every 2 hours with no supine positioning, and dietitian follow-up.",
+       "facts": [
+        "F177",
+        "F173",
+        "F179",
+        "F180",
+        "F181",
+        "F182"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E11",
+     "sentences": [
+      {
+       "text": "The resident was discharged to Maple Terrace with sepsis resolved, acute kidney injury resolved (Cr 1.7 to 1.0 mg/dL), hypernatremia resolved, and a Stage 4 sacral pressure injury status post excisional debridement on March 28 on NPWT; severe protein-calorie malnutrition with albumin 2.3 g/dL was noted.",
+       "facts": [
+        "F188",
+        "F189",
+        "F190",
+        "F191",
+        "F192",
+        "F193",
+        "F195"
+       ]
+      },
+      {
+       "text": "WBC decreased from 19.4 to 9.1 K/uL; amoxicillin-clavulanate 875/125 mg PO BID for 8 more days was started and insulin glargine 8 units SC at bedtime was started; the wound measured 6.6 x 5.2 x 2.4 cm with 60% red granulation at the last NPWT change at the bedside three times a week.",
+       "facts": [
+        "F199",
+        "F200",
+        "F201",
+        "F202",
+        "F203"
+       ]
+      },
+      {
+       "text": "Code status was changed to DNR/DNI; sitting was limited to 1 hour 3 times a day; NPWT at continuous -125 mmHg was to be changed Monday/Wednesday/Friday with low air loss mattress and turning every 2 hours with no supine positioning.",
+       "facts": [
+        "F204",
+        "F215",
+        "F212",
+        "F213",
+        "F214"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E12",
+     "sentences": [
+      {
+       "text": "The wound clinic measured the Stage 4 sacral pressure injury at 6.5 x 5.0 x 2.3 cm with 1.5 cm undermining from 1 to 4 o'clock (area 32.5 sq cm); the wound bed was 75% beefy red granulation and 25% adherent yellow slough with muscle visible at the base, no exposed bone, moderate serosanguineous drainage, and no odor.",
+       "facts": [
+        "F218",
+        "F221",
+        "F222",
+        "F223",
+        "F224",
+        "F225",
+        "F226"
+       ]
+      },
+      {
+       "text": "Pain was 2/10 at rest with grimacing during dressing removal; selective sharp debridement of 32.5 sq cm to bleeding granulation tissue was performed with topical lidocaine 4%.",
+       "facts": [
+        "F219",
+        "F220",
+        "F228",
+        "F229"
+       ]
+      },
+      {
+       "text": "The Stage 4 pressure injury was improving after surgical debridement with no signs of infection; malnutrition with intake improving was noted; plans included continuing NPWT at -125 mmHg changed 3 times a week, completing the antibiotic course, low air loss mattress with turning every 2 hours avoiding supine, protein 1.5 g/kg/day with arginine-glutamine supplement, and return in 4 weeks.",
+       "facts": [
+        "F230",
+        "F231",
+        "F232",
+        "F233",
+        "F234",
+        "F235",
+        "F236",
+        "F237"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E13",
+     "sentences": [
+      {
+       "text": "The Stage 4 sacral pressure injury was healing well with NPWT and offloading; pain was 1/10 at rest, oral intake was 60 to 75% of meals, undermining was resolved, and wound area was 13.0 sq cm, a 60% reduction since the first clinic visit.",
+       "facts": [
+        "F242",
+        "F243",
+        "F244",
+        "F246",
+        "F247"
+       ]
+      },
+      {
+       "text": "The antibiotic course was completed; NPWT was continued 3 times a week at the facility with plans to continue for 2 more weeks then switch to calcium alginate with silicone foam border dressing daily once depth is under 0.5 cm; no procedure was performed today.",
+       "facts": [
+        "F239",
+        "F240",
+        "F248",
+        "F252"
+       ]
+      },
+      {
+       "text": "Low air loss mattress with turning every 2 hours and nutrition support were to continue; follow-up was scheduled in 4 weeks.",
+       "facts": [
+        "F249",
+        "F250",
+        "F251"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E14",
+     "sentences": [
+      {
+       "text": "Wound photography included an overview and close-up of the sacral wound; measurements on the image were L 3.2 cm, W 2.8 cm, D 0.3 cm with 0.5 cm undermining at the top edge, and the wound bed was about 90% red tissue and 10% yellow slough at the inferior edge.",
+       "facts": [
+        "F257",
+        "F258",
+        "F259"
+       ]
+      },
+      {
+       "text": "Periwound showed non-blanchable erythema about 1.5 cm with maceration at the inferior edge; wound edges were irregular and open with full-thickness skin loss and visible subcutaneous fat; there was moderate serous drainage on the old dressing, no eschar, and no exposed bone.",
+       "facts": [
+        "F260",
+        "F261",
+        "F262",
+        "F263",
+        "F264"
+       ]
+      },
+      {
+       "text": "The photo label classified the injury as a Stage 3 pressure injury located at the sacrum/coccyx, left of midline.",
+       "facts": [
+        "F265",
+        "F266"
+       ]
+      }
+     ]
+    }
+   ],
+   "disagreements": [
+    {
+     "facts": [
+      "F39",
+      "F54"
+     ],
+     "about": "finding",
+     "text": "sacral wound described as shallow pink-red wound bed vs Stage 3 full-thickness skin loss with adipose tissue visible, same day 2026-03-12"
+    }
+   ]
+  }
+ }
+}

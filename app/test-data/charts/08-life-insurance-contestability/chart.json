@@ -1,0 +1,8 @@
+{
+  "title": "Life insurance death claim in the contestable period",
+  "description": "Raymond Tolliver's 14-page contestable claim file assembled by his life insurer after he died of COPD 15 months after applying; tests an application that denies tobacco and lung disease against earlier COPD records, four pre-application pharmacy fills on a scanned printout, a misfiled pharmacy page for a different patient, current vs former smoker in the same admission, CAT scores, a death certificate as an event, and a gap between the ED visit and the final admission.",
+  "purpose": "life_insurance",
+  "key_date": "2025-06-12",
+  "patient": { "name": "Raymond E. Tolliver", "dob": "1962-02-09", "sex": "male" },
+  "scanned": [8]
+}

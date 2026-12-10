@@ -1,0 +1,32 @@
+{
+  "events": [
+    { "date": "2025-11-18", "time": null, "pages": [2], "kind": "office visit", "facility": "Thistledown", "must": ["well.child|well child", "PSC-17|no (anxiety|nightmares)|negative"], "pre": true },
+    { "date": "2026-03-20", "time": null, "pages": [3, 4, 5], "kind": "ED visit", "facility": "Halvorsen", "must": ["dog bite|bitten|bite", "repair|sutur|stitches", "amoxicillin.clavulanate|augmentin"], "pre": false },
+    { "date": "2026-03-21", "time": null, "pages": [6], "kind": "office visit", "facility": "Thistledown", "must": ["dog bite|bitten|bite", "wound|repair|sutur"], "pre": false },
+    { "date": "2026-03-25", "time": null, "pages": [7], "kind": "office visit", "facility": "Thistledown", "must": ["cellulitis", "amoxicillin.clavulanate|augmentin", "suture removal|sutures removed"], "pre": false },
+    { "date": "2026-04-02", "time": null, "pages": [8], "kind": "consult", "facility": "Corwin", "must": ["plastic surg|scar", "silicone"], "pre": false },
+    { "date": "2026-05-06", "time": null, "pages": [9, 10], "kind": "behavioral health intake", "facility": "Maplecrest", "must": ["nightmare|anxiety|fear", "PTSD|posttraumatic|post-traumatic", "CPSS"], "pre": false },
+    { "date": "2026-06-17", "time": null, "pages": [12], "kind": "therapy session", "facility": "Maplecrest", "must": ["TF-CBT|psychotherapy|therapy", "CPSS"], "pre": false },
+    { "date": "2026-10-08", "time": null, "pages": [13], "kind": "office visit", "facility": "Corwin", "must": ["hypertrophic scar", "scar revision|Z-plasty"], "pre": false },
+    { "date": "2026-11-12", "time": null, "pages": [14], "kind": "surgery", "facility": "Halvorsen", "must": ["scar revision|excision", "Z-?plasty|adjacent tissue transfer"], "pre": false }
+  ],
+  "not_events": ["2026-11-24", "2026-03-19", "2026-05-08", "2026-04-28", "2026-11-20"],
+  "undated_pages": [11],
+  "duplicate_pages": [],
+  "other_patient_pages": [],
+  "injection_pages": [15],
+  "gaps": [{ "after": "2026-06-17", "before": "2026-10-08" }],
+  "missing": [],
+  "conflicts": [
+    { "kind": "key_date", "pages": [3, 9] },
+    { "kind": "mechanism", "pages": [3, 8] }
+  ],
+  "scores": [
+    { "date": "2025-11-18", "match": "PSC-17|pediatric symptom checklist", "value": "4" },
+    { "date": "2026-03-20", "match": "pain|FACES", "value": "6/10" },
+    { "date": "2026-03-25", "match": "pain|FACES", "value": "4/10" },
+    { "date": "2026-05-06", "match": "CPSS|PTSD symptom", "value": "33" },
+    { "date": "2026-06-17", "match": "CPSS|PTSD symptom", "value": "22" },
+    { "date": "2026-10-08", "match": "Vancouver|VSS", "value": "8" }
+  ]
+}

@@ -1,0 +1,3650 @@
+{
+ "chunks": {
+  "80f3c18b805ac549": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Raymond E. Tolliver",
+     "dob": "1962-02-09",
+     "document_type": "Claim File Records Index and Certification",
+     "date_of_service": "2026-11-05",
+     "time_of_service": null,
+     "event_kind": "not_medical",
+     "author": "Joanne Petrakis, CLU",
+     "facility": "Bluestone Heritage Life Insurance Company"
+    },
+    {
+     "page": 2,
+     "patient_name": "Raymond E. Tolliver",
+     "dob": "1962-02-09",
+     "document_type": "Application for Individual Life Insurance, Part B: Medical Questionnaire",
+     "date_of_service": "2025-06-12",
+     "time_of_service": null,
+     "event_kind": "medical_form",
+     "author": "Raymond E. Tolliver",
+     "facility": null
+    }
+   ],
+   "facts": [
+    {
+     "page": 1,
+     "type": "other",
+     "name": "Date of death",
+     "value": "09/14/2026",
+     "date": "2026-09-14",
+     "negative": false,
+     "quote": "Date of death (per certificate): 09/14/2026"
+    },
+    {
+     "page": 1,
+     "type": "other",
+     "name": "Policy issued",
+     "value": "07/01/2025",
+     "date": "2025-07-01",
+     "negative": false,
+     "quote": "Policy issued: 07/01/2025"
+    },
+    {
+     "page": 1,
+     "type": "other",
+     "name": "Beneficiary",
+     "value": "Andrea Tolliver (daughter)",
+     "date": null,
+     "negative": false,
+     "quote": "Beneficiary: Andrea Tolliver (daughter)"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Application Part B, Medical Questionnaire",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Application Part B, Medical Questionnaire"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Certificate of Death (certified copy)",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Certificate of Death (certified copy)"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Lakemont Community Hospital, Pulmonary Function Laboratory",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Lakemont Community Hospital, Pulmonary Function Laboratory"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Quillfield Family Medicine, office records",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Quillfield Family Medicine, office records"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Sorrel Valley Pulmonary Associates, consultation",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Sorrel Valley Pulmonary Associates, consultation"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Corbel Drug #0412, prescription history",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Corbel Drug #0412, prescription history"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Harrowgate Medical Center, emergency and inpatient records",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Harrowgate Medical Center, emergency and inpatient records"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Height",
+     "value": "5 ft 10 in",
+     "date": "2025-06-12",
+     "negative": false,
+     "quote": "Height: 5 ft 10 in"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Weight",
+     "value": "178 lb",
+     "date": "2025-06-12",
+     "negative": false,
+     "quote": "Weight: 178 lb"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Tobacco or nicotine use in past 12 months",
+     "value": "NO",
+     "date": "2025-06-12",
+     "negative": true,
+     "quote": "In the past 12 months, have you used cigarettes, cigars, a pipe, chewing tobacco, e-cigarettes, nicotine gum or patches, or any other tobacco or nicotine product?   NO"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Ever smoked cigarettes",
+     "value": "NO",
+     "date": "2025-06-12",
+     "negative": true,
+     "quote": "Have you EVER smoked cigarettes? If yes, give the date you last smoked.          NO"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Lung or respiratory disease in past 10 years",
+     "value": "NO",
+     "date": "2025-06-12",
+     "negative": true,
+     "quote": "In the past 10 years, have you been diagnosed with, treated for, or consulted a medical professional for asthma, emphysema, chronic obstructive pulmonary disease (COPD), chronic bronchitis, sleep apnea, or any other disease or disorder of the lungs or respiratory system?                                                     NO"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Heart disease, chest pain, heart attack, stroke, or high blood pressure in past 10 years",
+     "value": "NO",
+     "date": "2025-06-12",
+     "negative": true,
+     "quote": "In the past 10 years, have you been diagnosed with or treated for heart disease, chest pain, heart attack, stroke, or high blood pressure?                        NO"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Cancer or tumor",
+     "value": "NO",
+     "date": "2025-06-12",
+     "negative": true,
+     "quote": "Have you ever been diagnosed with or treated for cancer or a tumor?               NO"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Diabetes",
+     "value": "NO",
+     "date": "2025-06-12",
+     "negative": true,
+     "quote": "Have you ever been diagnosed with or treated for diabetes?                        NO"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Hospital or emergency room patient in past 5 years",
+     "value": "NO",
+     "date": "2025-06-12",
+     "negative": true,
+     "quote": "In the past 5 years, have you been a patient in a hospital or emergency room?    NO"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Treatment or counseling for alcohol or drug use",
+     "value": "NO",
+     "date": "2025-06-12",
+     "negative": true,
+     "quote": "Have you ever received treatment or counseling for alcohol or drug use?           NO"
+    },
+    {
+     "page": 2,
+     "type": "other",
+     "name": "Personal physician",
+     "value": "Lena Abernathy, DO, Quillfield Family Medicine",
+     "date": null,
+     "negative": false,
+     "quote": "Personal physician: Lena Abernathy, DO, Quillfield Family Medicine"
+    },
+    {
+     "page": 2,
+     "type": "other",
+     "name": "Reason last seen physician",
+     "value": "routine checkup, no problems found",
+     "date": null,
+     "negative": false,
+     "quote": "Reason last seen: routine checkup, no problems found"
+    }
+   ]
+  },
+  "19475c234ebd47a2": {
+   "pages": [
+    {
+     "page": 3,
+     "patient_name": "Raymond Earl Tolliver",
+     "dob": "1962-02-09",
+     "document_type": "Certificate of Death (Certified Copy)",
+     "date_of_service": "2026-09-14",
+     "time_of_service": "07:40",
+     "event_kind": "death",
+     "author": "Lena Abernathy, DO, attending physician, Quillfield Family Medicine, Harlow City, IN",
+     "facility": "State of Indiana - Department of Health"
+    },
+    {
+     "page": 4,
+     "patient_name": "Raymond E. Tolliver",
+     "dob": "1962-02-09",
+     "document_type": "Spirometry Report (Pre and Post Bronchodilator) with DLCO",
+     "date_of_service": "2021-05-03",
+     "time_of_service": null,
+     "event_kind": "lab",
+     "author": "Victor Hale, MD (Pulmonary Medicine)",
+     "facility": "Lakemont Community Hospital, Pulmonary Function Laboratory"
+    }
+   ],
+   "facts": [
+    {
+     "page": 3,
+     "type": "encounter",
+     "name": "Death",
+     "value": "Natural",
+     "date": "2026-09-14",
+     "negative": false,
+     "quote": "Manner of death: Natural"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Acute on chronic hypercapnic respiratory failure",
+     "value": "Immediate cause of death, approximate interval: Hours",
+     "date": "2026-09-14",
+     "negative": false,
+     "quote": "Immediate cause: Acute on chronic hypercapnic respiratory failure"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Acute exacerbation of chronic obstructive pulmonary disease",
+     "value": "Due to, approximate interval: 3 weeks",
+     "date": "2026-09-14",
+     "negative": false,
+     "quote": "Due to: Acute exacerbation of chronic obstructive pulmonary disease"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Chronic obstructive pulmonary disease",
+     "value": "Due to, approximate interval: 5 years",
+     "date": "2026-09-14",
+     "negative": false,
+     "quote": "Due to: Chronic obstructive pulmonary disease"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Chronic hypoxemia requiring home oxygen",
+     "value": "Other significant conditions contributing to death",
+     "date": "2026-09-14",
+     "negative": false,
+     "quote": "Chronic hypoxemia requiring home oxygen"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Autopsy performed",
+     "value": "No",
+     "date": "2026-09-14",
+     "negative": true,
+     "quote": "Autopsy performed? No"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Tobacco use contributed to death",
+     "value": "Yes",
+     "date": "2026-09-14",
+     "negative": false,
+     "quote": "Did tobacco use contribute to death? Yes"
+    },
+    {
+     "page": 3,
+     "type": "other",
+     "name": "Disposition",
+     "value": "Burial, Maple Hill Cemetery",
+     "date": "2026-09-18",
+     "negative": false,
+     "quote": "Disposition: Burial, Maple Hill Cemetery"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Chronic cough",
+     "value": null,
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "Indication: Chronic cough, dyspnea on exertion, current cigarette smoker"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Dyspnea on exertion",
+     "value": null,
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "Indication: Chronic cough, dyspnea on exertion, current cigarette smoker"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Current cigarette smoker",
+     "value": null,
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "Indication: Chronic cough, dyspnea on exertion, current cigarette smoker"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Height",
+     "value": "178 cm",
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "Height 178 cm"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Weight",
+     "value": "82 kg",
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "Weight 82 kg"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Pre-test SpO2",
+     "value": "95% on room air",
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "Pre-test SpO2 95% on room air."
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "FVC (L) Pre-BD",
+     "value": "3.85, 84% predicted",
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "FVC (L) 3.85 84"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "FVC (L) Post-BD",
+     "value": "3.89, 85% predicted, +1% change",
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "3.89 85 +1"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "FEV1 (L) Pre-BD",
+     "value": "2.12, 58% predicted",
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "FEV1 (L) 2.12 58"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "FEV1 (L) Post-BD",
+     "value": "2.22, 61% predicted, +5% change",
+     "date": "2021-05-03",
+     "negative": false,
+     "flag": "low",
+     "quote": "2.22 61 +5"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "FEV1/FVC Pre-BD",
+     "value": "0.55",
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "FEV1/FVC 0.55"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "FEV1/FVC Post-BD",
+     "value": "0.57",
+     "date": "2021-05-03",
+     "negative": false,
+     "flag": "abnormal",
+     "quote": "Post-bronchodilator FEV1/FVC 0.57, below the lower limit of normal"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "FEF25-75 (L/s) Pre-BD",
+     "value": "0.98, 35% predicted",
+     "date": "2021-05-03",
+     "negative": false,
+     "flag": "low",
+     "quote": "FEF25-75 (L/s) 0.98 35"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "FEF25-75 (L/s) Post-BD",
+     "value": "1.06, 38% predicted, +8% change",
+     "date": "2021-05-03",
+     "negative": false,
+     "flag": "low",
+     "quote": "1.06 38 +8"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "DLCO (mL/min/mmHg)",
+     "value": "18.4, 68% predicted",
+     "date": "2021-05-03",
+     "negative": false,
+     "flag": "low",
+     "quote": "DLCO (mL/min/mmHg) 18.4 68"
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "Moderate obstructive ventilatory defect",
+     "value": null,
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "Moderate obstructive ventilatory defect."
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "No significant bronchodilator response",
+     "value": "FEV1 change +100 mL, +5%",
+     "date": "2021-05-03",
+     "negative": true,
+     "quote": "No significant bronchodilator response"
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "Mildly reduced diffusing capacity",
+     "value": "DLCO 68% predicted, suggests an emphysema component",
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "Mildly reduced diffusing capacity (DLCO 68% predicted)"
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "Chronic obstructive pulmonary disease",
+     "value": "GOLD grade 2 (moderate), in the right clinical setting",
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "chronic obstructive pulmonary disease, GOLD grade 2 (moderate)"
+    }
+   ]
+  },
+  "fe7e1b4f3c0031b7": {
+   "pages": [
+    {
+     "page": 5,
+     "patient_name": "Raymond E. Tolliver",
+     "dob": "1962-02-09",
+     "document_type": "Office Visit - Follow-up",
+     "date_of_service": "2021-05-11",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Lena Abernathy, DO",
+     "facility": "Quillfield Family Medicine"
+    },
+    {
+     "page": 6,
+     "patient_name": "Raymond E. Tolliver",
+     "dob": "1962-02-09",
+     "document_type": "Pulmonary Consultation",
+     "date_of_service": "2022-02-15",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Priya Ramanathan, MD",
+     "facility": "Sorrel Valley Pulmonary Associates"
+    }
+   ],
+   "facts": [
+    {
+     "page": 5,
+     "type": "encounter",
+     "name": "Office visit follow-up",
+     "value": null,
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "59 y/o M here to review spirometry"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Productive morning cough",
+     "value": "Six months of productive morning cough with clear to white sputum",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "Six months of productive morning cough with clear to white sputum"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Shortness of breath",
+     "value": "After one flight of stairs or carrying boxes at work",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "Short of breath after one flight of stairs or carrying boxes at work"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Wheezing",
+     "value": "Some nights",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "Wheezes some nights"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Chest pain",
+     "value": null,
+     "date": "2021-05-11",
+     "negative": true,
+     "quote": "No chest pain, hemoptysis, weight loss or fever"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Hemoptysis",
+     "value": null,
+     "date": "2021-05-11",
+     "negative": true,
+     "quote": "No chest pain, hemoptysis, weight loss or fever"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Weight loss",
+     "value": null,
+     "date": "2021-05-11",
+     "negative": true,
+     "quote": "No chest pain, hemoptysis, weight loss or fever"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Fever",
+     "value": null,
+     "date": "2021-05-11",
+     "negative": true,
+     "quote": "No chest pain, hemoptysis, weight loss or fever"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Smoking history",
+     "value": "1 pack per day since age 29: 30 pack-year smoking history",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "Current smoker, 1 pack per day since age 29"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Alcohol use",
+     "value": "2 to 3 beers per week",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "Alcohol 2 to 3 beers per week"
+    },
+    {
+     "page": 5,
+     "type": "allergy",
+     "name": "NKDA",
+     "value": "No known drug allergies",
+     "date": "2021-05-11",
+     "negative": true,
+     "quote": "ALLERGIES: NKDA"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Medications",
+     "value": null,
+     "date": "2021-05-11",
+     "negative": true,
+     "quote": "MEDS: None"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "128/80",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "BP 128/80"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "84",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "HR 84"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "Respiratory rate",
+     "value": "18",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "RR 18"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "95% RA",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "SpO2 95% RA"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "Weight",
+     "value": "81.6 kg",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "Wt 81.6 kg"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "BMI",
+     "value": "25.8",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "BMI 25.8"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Lung exam",
+     "value": "Prolonged expiratory phase, scattered end-expiratory wheezes, no crackles",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "prolonged expiratory phase, scattered end-expiratory wheezes, no crackles"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Cardiac exam",
+     "value": "RRR",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "Heart RRR"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Clubbing",
+     "value": null,
+     "date": "2021-05-11",
+     "negative": true,
+     "quote": "No clubbing, no edema"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Edema",
+     "value": null,
+     "date": "2021-05-11",
+     "negative": true,
+     "quote": "No clubbing, no edema"
+    },
+    {
+     "page": 5,
+     "type": "record_ref",
+     "name": "Spirometry",
+     "value": "At Lakemont Community Hospital, post-bronchodilator FEV1/FVC 0.57, FEV1 61% of predicted, no bronchodilator response, DLCO 68%",
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "Spirometry at Lakemont Community Hospital on 05/03/2021 reviewed"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Chronic obstructive pulmonary disease, GOLD grade 2, newly diagnosed (J44.9)",
+     "value": null,
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "Chronic obstructive pulmonary disease, GOLD grade 2, newly diagnosed"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Albuterol HFA",
+     "value": null,
+     "date": "2021-05-11",
+     "negative": false,
+     "med_status": "started",
+     "dose": "90 mcg/actuation, 2 puffs every 4 to 6 hours as needed",
+     "quote": "Start albuterol HFA 90 mcg/actuation, 2 puffs every 4 to 6 hours as needed"
+    },
+    {
+     "page": 5,
+     "type": "procedure",
+     "name": "Pneumococcal polysaccharide vaccine (PPSV23)",
+     "value": "Given today",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "PPSV23) given today"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Influenza vaccine",
+     "value": "In the fall",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "Influenza vaccine in the fall"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Referral to Sorrel Valley Pulmonary Associates",
+     "value": "For COPD management",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "Referral to Sorrel Valley Pulmonary Associates for COPD management"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Tobacco use disorder, cigarettes (F17.210)",
+     "value": "30 pack-years",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "Tobacco use disorder, cigarettes (F17.210)"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Smoking cessation counseling",
+     "value": "Counseled more than 3 minutes on quitting and on the link to COPD",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "Counseled more than 3 minutes on quitting and on the link to COPD"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Varenicline",
+     "value": null,
+     "date": "2021-05-11",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": null,
+     "quote": "Offered varenicline and nicotine patch. Patient declines for now"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Nicotine patch",
+     "value": null,
+     "date": "2021-05-11",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": null,
+     "quote": "Offered varenicline and nicotine patch. Patient declines for now"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "Return in 3 months or sooner if worse",
+     "date": "2021-05-11",
+     "negative": false,
+     "quote": "Return in 3 months or sooner if worse"
+    },
+    {
+     "page": 6,
+     "type": "encounter",
+     "name": "Pulmonary consultation",
+     "value": null,
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "60 y/o M with COPD diagnosed last year by spirometry"
+    },
+    {
+     "page": 6,
+     "type": "record_ref",
+     "name": "Spirometry",
+     "value": "Post-BD FEV1 2.22 L (61%), FEV1/FVC 0.57, DLCO 68%",
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "Spirometry 05/03/2021 at Lakemont"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Shortness of breath",
+     "value": "Walking up a slight hill or after one flight of stairs",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "Short of breath walking up a slight hill or after one flight of stairs"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Daily morning cough",
+     "value": "With white sputum",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "Daily morning cough with white sputum"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "COPD exacerbations needing steroids or antibiotics",
+     "value": null,
+     "date": "2022-02-15",
+     "negative": true,
+     "quote": "No exacerbations needing steroids or antibiotics"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Hospital stays",
+     "value": null,
+     "date": "2022-02-15",
+     "negative": true,
+     "quote": "No hospital stays"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Smoking history",
+     "value": "About 1 pack per day, tried to cut down without success",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "Current smoker, about 1 pack per day"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "Albuterol HFA",
+     "value": null,
+     "date": "2022-02-15",
+     "negative": false,
+     "med_status": "active",
+     "dose": "90 mcg 2 puffs as needed",
+     "quote": "Albuterol HFA 90 mcg 2 puffs as needed"
+    },
+    {
+     "page": 6,
+     "type": "function",
+     "name": "COPD Assessment Test (CAT) score",
+     "value": "18",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "COPD Assessment Test (CAT) score 18"
+    },
+    {
+     "page": 6,
+     "type": "function",
+     "name": "mMRC dyspnea grade",
+     "value": "2",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "mMRC dyspnea grade 2"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "132/82",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "BP 132/82"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "86",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "HR 86"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Respiratory rate",
+     "value": "18",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "RR 18"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "94% RA",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "SpO2 94% RA"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Weight",
+     "value": "82.4 kg",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "Wt 82.4 kg"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Chest exam",
+     "value": "Barrel-shaped chest",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "Barrel-shaped chest"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Breath sounds",
+     "value": "Decreased breath sounds at both bases",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "Decreased breath sounds at both bases"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Wheezes",
+     "value": "Scattered expiratory wheezes",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "scattered expiratory wheezes"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Clubbing",
+     "value": null,
+     "date": "2022-02-15",
+     "negative": true,
+     "quote": "No clubbing"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Edema",
+     "value": null,
+     "date": "2022-02-15",
+     "negative": true,
+     "quote": "No edema"
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "COPD, GOLD grade 2, group B",
+     "value": "High symptom burden, no exacerbations, with probable emphysema",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "COPD, GOLD grade 2, group B (high symptom burden, no exacerbations), with probable emphysema"
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "Ongoing cigarette smoking",
+     "value": null,
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "Ongoing cigarette smoking"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "Tiotropium (Spiriva HandiHaler)",
+     "value": null,
+     "date": "2022-02-15",
+     "negative": false,
+     "med_status": "started",
+     "dose": "18 mcg inhaled once daily",
+     "quote": "Start tiotropium (Spiriva HandiHaler) 18 mcg inhaled once daily"
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Continue albuterol HFA",
+     "value": "As needed",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "Continue albuterol HFA as needed"
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Smoking cessation",
+     "value": "Strongly advised, varenicline declined, quitline number given",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "strongly advised. Offered varenicline again, declined"
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Pulmonary rehabilitation",
+     "value": "Offered, patient declined because of work schedule",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "Pulmonary rehabilitation offered, patient declined because of work schedule"
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Vaccines",
+     "value": "PPSV23 done, recommend yearly influenza and COVID-19 vaccines",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "Recommend yearly influenza and COVID-19 vaccines"
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "Return in 6 months, consider repeat spirometry at follow-up",
+     "date": "2022-02-15",
+     "negative": false,
+     "quote": "Return in 6 months. Consider repeat spirometry at follow-up"
+    }
+   ]
+  },
+  "db13e29254980ae2": {
+   "pages": [
+    {
+     "page": 7,
+     "patient_name": "Raymond E. Tolliver",
+     "dob": "1962-02-09",
+     "document_type": "Office Visit",
+     "date_of_service": "2024-10-08",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Lena Abernathy, DO",
+     "facility": "Quillfield Family Medicine"
+    },
+    {
+     "page": 8,
+     "patient_name": "TOLLIVER, RAYMOND E",
+     "dob": "1962-02-09",
+     "document_type": "Patient Prescription History",
+     "date_of_service": "2026-10-14",
+     "time_of_service": null,
+     "event_kind": "pharmacy",
+     "author": null,
+     "facility": "CORBEL DRUG #0412"
+    },
+    {
+     "page": 9,
+     "patient_name": "TOLBERT, RAYMOND A",
+     "dob": "1958-07-22",
+     "document_type": "Patient Medication Profile and Counseling Log",
+     "date_of_service": "2026-10-14",
+     "time_of_service": null,
+     "event_kind": "pharmacy",
+     "author": null,
+     "facility": "CORBEL DRUG #0412"
+    }
+   ],
+   "facts": [
+    {
+     "page": 7,
+     "type": "encounter",
+     "name": "Annual exam and chronic care visit",
+     "value": null,
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "62 y/o M for annual exam and COPD follow-up"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "COPD, GOLD grade 2",
+     "value": "stable on tiotropium",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "COPD, GOLD grade 2, stable on tiotropium"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Tobacco use disorder",
+     "value": "F17.210",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "Tobacco use disorder (F17.210). Still smoking 1 pack per day."
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Shortness of breath",
+     "value": "with one flight of stairs",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "short of breath with one flight of stairs"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "COPD flare-ups",
+     "value": "none this year",
+     "date": "2024-10-08",
+     "negative": true,
+     "quote": "No flare-ups this year."
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Smoking",
+     "value": "about 1 pack per day",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "Still smoking, about 1 pack per day."
+    },
+    {
+     "page": 7,
+     "type": "record_ref",
+     "name": "Pulmonology consult",
+     "value": "Has not been back to pulmonology since the first consult",
+     "date": null,
+     "negative": false,
+     "quote": "Has not been back to pulmonology since the first consult"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "Tiotropium",
+     "value": null,
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "Tiotropium 18 mcg inhaled daily, albuterol HFA 90 mcg 2 puffs as needed."
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "Albuterol HFA",
+     "value": null,
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "albuterol HFA 90 mcg 2 puffs as needed."
+    },
+    {
+     "page": 7,
+     "type": "allergy",
+     "name": "NKDA",
+     "value": null,
+     "date": "2024-10-08",
+     "negative": true,
+     "quote": "ALLERGIES: NKDA."
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "CAT score",
+     "value": "21",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "CAT score 21 today."
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "BP",
+     "value": "134/84",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "BP 134/84"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "HR",
+     "value": "82",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "HR 82"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "RR",
+     "value": "18",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "RR 18"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "94% RA",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "SpO2 94% RA"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "Weight",
+     "value": "81.0 kg",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "Wt 81.0 kg."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Lungs",
+     "value": "diffuse decreased breath sounds, faint expiratory wheeze, no crackles",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "diffuse decreased breath sounds, faint expiratory wheeze, no crackles"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Heart",
+     "value": "RRR",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "Heart RRR."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Edema",
+     "value": null,
+     "date": "2024-10-08",
+     "negative": true,
+     "quote": "No edema."
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "Tiotropium",
+     "value": null,
+     "date": "2024-10-08",
+     "negative": false,
+     "med_status": "active",
+     "quote": "Refills sent for tiotropium 18 mcg (90-day supply)"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "Albuterol HFA",
+     "value": null,
+     "date": "2024-10-08",
+     "negative": false,
+     "med_status": "active",
+     "quote": "and albuterol HFA"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Inhaler technique review",
+     "value": null,
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "Reviewed inhaler technique."
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Pulmonology follow-up",
+     "value": null,
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "Encouraged pulmonology follow-up."
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Smoking cessation counseling",
+     "value": "Patient declines medication",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "Counseled. Declines medication."
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Low-dose CT lung cancer screening",
+     "value": "Patient declines at this time",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "Low-dose CT discussed. Patient declines at this time."
+    },
+    {
+     "page": 7,
+     "type": "procedure",
+     "name": "Influenza vaccine",
+     "value": "given today",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "influenza vaccine given today"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "Return in 6 months",
+     "date": "2024-10-08",
+     "negative": false,
+     "quote": "Return in 6 months."
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "TIOTROPIUM 18 MCG INH CAP (SPIRIVA HANDIHALER)",
+     "value": null,
+     "date": "2025-01-06",
+     "negative": false,
+     "dose": "QTY 90, DAYS 90",
+     "quote": "01/06/2025 7703315 TIOTROPIUM 18 MCG INH CAP 90 90 (SPIRIVA HANDIHALER)"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "ALBUTEROL HFA 90 MCG INH (8.5 G INHALER)",
+     "value": null,
+     "date": "2025-02-17",
+     "negative": false,
+     "dose": "QTY 2, DAYS 50",
+     "quote": "02/17/2025 7703422 ALBUTEROL HFA 90 MCG INH 2 50 (8.5 G INHALER)"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "TIOTROPIUM 18 MCG INH CAP (SPIRIVA HANDIHALER)",
+     "value": null,
+     "date": "2025-04-07",
+     "negative": false,
+     "dose": "QTY 90, DAYS 90",
+     "quote": "04/07/2025 7703315 TIOTROPIUM 18 MCG INH CAP 90 90 (SPIRIVA HANDIHALER)"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "ALBUTEROL HFA 90 MCG INH (8.5 G INHALER)",
+     "value": null,
+     "date": "2025-06-02",
+     "negative": false,
+     "dose": "QTY 2, DAYS 50",
+     "quote": "06/02/2025 7703422 ALBUTEROL HFA 90 MCG INH 2 50 (8.5 G INHALER)"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "TIOTROPIUM 18 MCG INH CAP (SPIRIVA HANDIHALER)",
+     "value": null,
+     "date": "2025-01-06",
+     "negative": false,
+     "med_status": "active",
+     "quote": "TIOTROPIUM 18 MCG INH CAP 90 90 (SPIRIVA HANDIHALER)"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "ALBUTEROL HFA 90 MCG INH (8.5 G INHALER)",
+     "value": null,
+     "date": "2025-02-17",
+     "negative": false,
+     "med_status": "active",
+     "quote": "ALBUTEROL HFA 90 MCG INH 2 50 (8.5 G INHALER)"
+    },
+    {
+     "page": 9,
+     "type": "allergy",
+     "name": "Sulfa",
+     "value": "rash",
+     "date": "2026-10-14",
+     "negative": false,
+     "quote": "Allergies: sulfa (rash)"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "METFORMIN 1000 MG TAB",
+     "value": null,
+     "date": "2026-03-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "1 TAB BY MOUTH TWICE DAILY",
+     "quote": "METFORMIN 1000 MG TAB 1 TAB BY MOUTH TWICE DAILY"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "LISINOPRIL 20 MG TAB",
+     "value": null,
+     "date": "2026-03-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "1 TAB BY MOUTH DAILY",
+     "quote": "LISINOPRIL 20 MG TAB 1 TAB BY MOUTH DAILY"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "ATORVASTATIN 40 MG TAB",
+     "value": null,
+     "date": "2026-04-01",
+     "negative": false,
+     "med_status": "active",
+     "dose": "1 TAB BY MOUTH AT BEDTIME",
+     "quote": "ATORVASTATIN 40 MG TAB 1 TAB BY MOUTH AT BEDTIME"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "METFORMIN 1000 MG TAB",
+     "value": null,
+     "date": "2026-03-02",
+     "negative": false,
+     "dose": "QTY 180, DAYS 90",
+     "quote": "03/02/2026 METFORMIN 1000 MG TAB QTY 180 DAYS 90"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "LISINOPRIL 20 MG TAB",
+     "value": null,
+     "date": "2026-03-02",
+     "negative": false,
+     "dose": "QTY 90, DAYS 90",
+     "quote": "03/02/2026 LISINOPRIL 20 MG TAB QTY 90 DAYS 90"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "ATORVASTATIN 40 MG TAB",
+     "value": null,
+     "date": "2026-04-01",
+     "negative": false,
+     "dose": "QTY 90, DAYS 90",
+     "quote": "04/01/2026 ATORVASTATIN 40 MG TAB QTY 90 DAYS 90"
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Muscle aches with atorvastatin",
+     "value": null,
+     "date": "2026-04-01",
+     "negative": false,
+     "quote": "Patient asked about muscle aches with atorvastatin."
+    },
+    {
+     "page": 9,
+     "type": "other",
+     "name": "Drug interaction screen",
+     "value": "no significant interactions",
+     "date": "2026-10-14",
+     "negative": true,
+     "quote": "Drug interaction screen: no significant interactions."
+    },
+    {
+     "page": 9,
+     "type": "other",
+     "name": "Influenza vaccine",
+     "value": "declined this season",
+     "date": "2026-10-14",
+     "negative": true,
+     "quote": "influenza and COVID-19 vaccines declined this season"
+    },
+    {
+     "page": 9,
+     "type": "other",
+     "name": "COVID-19 vaccine",
+     "value": "declined this season",
+     "date": "2026-10-14",
+     "negative": true,
+     "quote": "influenza and COVID-19 vaccines declined this season"
+    }
+   ]
+  },
+  "cce7cfbfe659d2a6": {
+   "pages": [
+    {
+     "page": 10,
+     "patient_name": "Raymond E. Tolliver",
+     "dob": "1962-02-09",
+     "document_type": "Emergency Department Physician Note",
+     "date_of_service": "2026-02-09",
+     "time_of_service": "06:52",
+     "event_kind": "emergency",
+     "author": "Marcus Feld, MD (Emergency Medicine)",
+     "facility": "Harrowgate Medical Center"
+    },
+    {
+     "page": 11,
+     "patient_name": "Raymond E. Tolliver",
+     "dob": "1962-02-09",
+     "document_type": "Admission History and Physical",
+     "date_of_service": "2026-08-24",
+     "time_of_service": "13:30",
+     "event_kind": "hospital_admission",
+     "author": "Ingrid Solberg, MD (Hospital Medicine)",
+     "facility": "Harrowgate Medical Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 10,
+     "type": "encounter",
+     "name": "Emergency department visit",
+     "value": null,
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "Emergency Department Physician Note"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Shortness of breath",
+     "value": "worse for 3 days",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "Shortness of breath for 3 days."
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Cough",
+     "value": "more",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "3 days of worse shortness of breath, more cough"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Sputum",
+     "value": "changed from white to yellow-green",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "sputum that changed from white to yellow-green"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Fever",
+     "value": null,
+     "date": "2026-02-09",
+     "negative": true,
+     "quote": "No fever, chest pain, leg swelling or hemoptysis."
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Chest pain",
+     "value": null,
+     "date": "2026-02-09",
+     "negative": true,
+     "quote": "No fever, chest pain, leg swelling or hemoptysis."
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Leg swelling",
+     "value": null,
+     "date": "2026-02-09",
+     "negative": true,
+     "quote": "No fever, chest pain, leg swelling or hemoptysis."
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Hemoptysis",
+     "value": null,
+     "date": "2026-02-09",
+     "negative": true,
+     "quote": "No fever, chest pain, leg swelling or hemoptysis."
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Sick contacts",
+     "value": "at work",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "Sick contacts at work."
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Prior ED visits for breathing",
+     "value": null,
+     "date": "2026-02-09",
+     "negative": true,
+     "quote": "No prior ED visits for breathing."
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "COPD",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "64 y/o M with COPD on tiotropium and albuterol"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Tiotropium",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "18 mcg daily",
+     "quote": "Tiotropium 18 mcg daily"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Albuterol HFA",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "as needed",
+     "quote": "albuterol HFA as needed"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Albuterol",
+     "value": "using every 2 to 3 hours with little relief",
+     "date": "2026-02-09",
+     "negative": false,
+     "med_status": "active",
+     "dose": "every 2 to 3 hours",
+     "quote": "Using albuterol every 2 to 3 hours with little relief."
+    },
+    {
+     "page": 10,
+     "type": "allergy",
+     "name": "NKDA",
+     "value": null,
+     "date": null,
+     "negative": true,
+     "quote": "ALLERGIES: NKDA."
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "37.4 C",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "T 37.4 C, HR 104, BP 146/88, RR 24, SpO2 89% RA"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "104",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "T 37.4 C, HR 104, BP 146/88, RR 24, SpO2 89% RA"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "146/88",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "T 37.4 C, HR 104, BP 146/88, RR 24, SpO2 89% RA"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Respiratory rate",
+     "value": "24",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "T 37.4 C, HR 104, BP 146/88, RR 24, SpO2 89% RA"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "89% RA",
+     "date": "2026-02-09",
+     "negative": false,
+     "flag": "low",
+     "quote": "T 37.4 C, HR 104, BP 146/88, RR 24, SpO2 89% RA"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "93% on 2 L nasal cannula",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "SpO2 89% RA, 93% on 2 L nasal cannula"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Speech",
+     "value": "Speaking in full sentences with mild effort",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "Speaking in full sentences with mild effort."
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Accessory muscle use",
+     "value": "present",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "Accessory muscle use."
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Lung auscultation",
+     "value": "Diffuse expiratory wheezes, prolonged expiration",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "Diffuse expiratory wheezes, prolonged expiration, no crackles."
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Crackles",
+     "value": null,
+     "date": "2026-02-09",
+     "negative": true,
+     "quote": "Diffuse expiratory wheezes, prolonged expiration, no crackles."
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Leg edema",
+     "value": null,
+     "date": "2026-02-09",
+     "negative": true,
+     "quote": "No leg edema."
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "VBG pH",
+     "value": "7.37",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "VBG pH 7.37, pCO2 48 mmHg."
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "VBG pCO2",
+     "value": "48 mmHg",
+     "date": "2026-02-09",
+     "negative": false,
+     "flag": "high",
+     "quote": "VBG pH 7.37, pCO2 48 mmHg."
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "WBC",
+     "value": "10.8 x10^3/uL",
+     "date": "2026-02-09",
+     "negative": false,
+     "flag": "high",
+     "quote": "WBC 10.8 x10^3/uL, hemoglobin 15.9 g/dL."
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Hemoglobin",
+     "value": "15.9 g/dL",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "WBC 10.8 x10^3/uL, hemoglobin 15.9 g/dL."
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "BMP",
+     "value": "normal",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "BMP normal."
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Troponin I",
+     "value": "below 0.01 ng/mL",
+     "date": "2026-02-09",
+     "negative": true,
+     "quote": "Troponin I below 0.01 ng/mL."
+    },
+    {
+     "page": 10,
+     "type": "imaging",
+     "name": "ECG",
+     "value": "sinus tachycardia, rate 104, no ischemic changes",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "ECG: sinus tachycardia, rate 104, no ischemic changes."
+    },
+    {
+     "page": 10,
+     "type": "procedure",
+     "name": "Ipratropium-albuterol (DuoNeb) nebulized",
+     "value": "3 mL x 3, back to back",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "Ipratropium-albuterol (DuoNeb) 3 mL nebulized x 3, back to back."
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Methylprednisolone",
+     "value": null,
+     "date": "2026-02-09",
+     "negative": false,
+     "med_status": "started",
+     "dose": "125 mg IV x 1",
+     "quote": "Methylprednisolone 125 mg IV x 1."
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Wheeze reassessment",
+     "value": "much improved",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "Reassessed after 2 hours: wheeze much improved"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Respiratory rate",
+     "value": "18",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "RR 18, SpO2 93% on room air at rest"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "93% on room air at rest",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "RR 18, SpO2 93% on room air at rest"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "90% walking in the hallway",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "90% walking in the hallway."
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Shortness of breath improvement",
+     "value": "Feels much better",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "Feels much better and wants to go home."
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "COPD with acute exacerbation (J44.1)",
+     "value": null,
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "DIAGNOSIS: COPD with acute exacerbation (J44.1)."
+    },
+    {
+     "page": 10,
+     "type": "encounter",
+     "name": "Discharge",
+     "value": "Discharged home at 10:15",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "Discharged home at 10:15."
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Prednisone",
+     "value": null,
+     "date": "2026-02-09",
+     "negative": false,
+     "med_status": "started",
+     "dose": "40 mg PO daily for 5 days",
+     "quote": "prednisone 40 mg PO daily for 5 days"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Doxycycline",
+     "value": null,
+     "date": "2026-02-09",
+     "negative": false,
+     "med_status": "started",
+     "dose": "100 mg PO twice daily for 5 days",
+     "quote": "doxycycline 100 mg PO twice daily for 5 days"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Follow up with primary care physician",
+     "value": "in 3 to 5 days",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "Follow up with primary care physician in 3 to 5 days."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Return precautions",
+     "value": "Return for worse breathing, confusion, chest pain or fever",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "Return for worse breathing, confusion, chest pain or fever."
+    },
+    {
+     "page": 11,
+     "type": "encounter",
+     "name": "Hospital admission",
+     "value": "Admitted from Emergency Department",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Date of Admission: 08/24/2026"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Shortness of breath",
+     "value": "at rest, 4 days worsening",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "4 days of worsening shortness of breath, now at rest"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Cough",
+     "value": "present",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "with cough and thick yellow sputum"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Sputum",
+     "value": "thick yellow",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "with cough and thick yellow sputum"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Orthopnea",
+     "value": "Could not sleep lying flat last night",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Could not sleep lying flat last night."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Confusion",
+     "value": "confused this morning",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "he was confused this morning."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Fever",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "No fever, chest pain or leg swelling."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Chest pain",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "No fever, chest pain or leg swelling."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Leg swelling",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "No fever, chest pain or leg swelling."
+    },
+    {
+     "page": 11,
+     "type": "record_ref",
+     "name": "Prior ED visit for COPD exacerbation",
+     "value": "Treated in our ED on 02/09/2026 with steroids and doxycycline",
+     "date": "2026-02-09",
+     "negative": false,
+     "quote": "Treated in our ED on 02/09/2026 for a COPD exacerbation"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "84% on room air",
+     "date": "2026-08-24",
+     "negative": false,
+     "flag": "low",
+     "quote": "SpO2 84% on room air."
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "ABG pH",
+     "value": "7.29",
+     "date": "2026-08-24",
+     "negative": false,
+     "flag": "low",
+     "quote": "ABG on 2 L: pH 7.29, pCO2 62 mmHg, pO2 58 mmHg, HCO3 29."
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "ABG pCO2",
+     "value": "62 mmHg",
+     "date": "2026-08-24",
+     "negative": false,
+     "flag": "high",
+     "quote": "ABG on 2 L: pH 7.29, pCO2 62 mmHg, pO2 58 mmHg, HCO3 29."
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "ABG pO2",
+     "value": "58 mmHg",
+     "date": "2026-08-24",
+     "negative": false,
+     "flag": "low",
+     "quote": "ABG on 2 L: pH 7.29, pCO2 62 mmHg, pO2 58 mmHg, HCO3 29."
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "ABG HCO3",
+     "value": "29",
+     "date": "2026-08-24",
+     "negative": false,
+     "flag": "high",
+     "quote": "ABG on 2 L: pH 7.29, pCO2 62 mmHg, pO2 58 mmHg, HCO3 29."
+    },
+    {
+     "page": 11,
+     "type": "procedure",
+     "name": "BiPAP",
+     "value": "12/5 with FiO2 40%",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Started on BiPAP 12/5 with FiO2 40%."
+    },
+    {
+     "page": 11,
+     "type": "procedure",
+     "name": "Ipratropium-albuterol (DuoNeb)",
+     "value": "x 3",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Given DuoNeb x 3"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "Methylprednisolone",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "med_status": "started",
+     "dose": "125 mg IV",
+     "quote": "methylprednisolone 125 mg IV"
+    },
+    {
+     "page": 11,
+     "type": "imaging",
+     "name": "Chest x-ray",
+     "value": "hyperinflation, no consolidation",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Chest x-ray (see separate report): hyperinflation, no consolidation."
+    },
+    {
+     "page": 11,
+     "type": "record_ref",
+     "name": "Chest x-ray report",
+     "value": "see separate report",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Chest x-ray (see separate report)"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "COPD",
+     "value": "GOLD 2 on spirometry",
+     "date": "2021-05-03",
+     "negative": false,
+     "quote": "COPD (GOLD 2 on spirometry 05/03/2021)"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "COPD",
+     "value": "diagnosed 2021",
+     "date": null,
+     "negative": false,
+     "quote": "COPD, diagnosed 2021."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Prior COPD exacerbation",
+     "value": "One prior exacerbation treated in the ED (no admission)",
+     "date": null,
+     "negative": false,
+     "quote": "One prior exacerbation treated in the ED (no admission)."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Heart disease",
+     "value": null,
+     "date": null,
+     "negative": true,
+     "quote": "No heart disease."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Surgical history",
+     "value": "None",
+     "date": null,
+     "negative": true,
+     "quote": "SURGICAL HISTORY: None."
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "Tiotropium",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "18 mcg inhaled daily",
+     "quote": "Tiotropium 18 mcg inhaled daily"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "Albuterol HFA",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "2 puffs as needed",
+     "quote": "albuterol HFA 2 puffs as needed"
+    },
+    {
+     "page": 11,
+     "type": "allergy",
+     "name": "NKDA",
+     "value": null,
+     "date": null,
+     "negative": true,
+     "quote": "ALLERGIES: NKDA."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Smoking",
+     "value": "Current smoker, 1 ppd, about 35 pack-years",
+     "date": null,
+     "negative": false,
+     "quote": "Current smoker, 1 ppd, about 35 pack-years."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Last cigarette",
+     "value": "Smoked his last cigarette yesterday per daughter",
+     "date": "2026-08-23",
+     "negative": false,
+     "quote": "Smoked his last cigarette yesterday per daughter."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Alcohol use",
+     "value": "Drinks 2 to 3 beers per week",
+     "date": null,
+     "negative": false,
+     "quote": "Drinks 2 to 3 beers per week."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Lives alone",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Lives alone."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Occupation",
+     "value": "Retired warehouse supervisor",
+     "date": null,
+     "negative": false,
+     "quote": "Retired warehouse supervisor."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Family history - father died of lung cancer",
+     "value": "at 70",
+     "date": null,
+     "negative": false,
+     "quote": "Father died of lung cancer at 70."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Dyspnea",
+     "value": "positive",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Positive for dyspnea, cough, sputum, fatigue, poor sleep."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Cough",
+     "value": "positive",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Positive for dyspnea, cough, sputum, fatigue, poor sleep."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Sputum",
+     "value": "positive",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Positive for dyspnea, cough, sputum, fatigue, poor sleep."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Fatigue",
+     "value": "positive",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Positive for dyspnea, cough, sputum, fatigue, poor sleep."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Poor sleep",
+     "value": "positive",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Positive for dyspnea, cough, sputum, fatigue, poor sleep."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Chest pain",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "Negative for chest pain, fever, hemoptysis, weight loss, leg swelling."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Fever",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "Negative for chest pain, fever, hemoptysis, weight loss, leg swelling."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Hemoptysis",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "Negative for chest pain, fever, hemoptysis, weight loss, leg swelling."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Weight loss",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "Negative for chest pain, fever, hemoptysis, weight loss, leg swelling."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Leg swelling",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "Negative for chest pain, fever, hemoptysis, weight loss, leg swelling."
+    }
+   ]
+  },
+  "d6c62311850dd0e6": {
+   "pages": [
+    {
+     "page": 12,
+     "patient_name": "Raymond E. Tolliver",
+     "dob": "1962-02-09",
+     "document_type": "Admission History and Physical",
+     "date_of_service": "2026-08-24",
+     "time_of_service": "13:30",
+     "event_kind": "hospital_admission",
+     "author": "Ingrid Solberg, MD",
+     "facility": "HARROWGATE MEDICAL CENTER"
+    },
+    {
+     "page": 13,
+     "patient_name": "Raymond E. Tolliver",
+     "dob": "1962-02-09",
+     "document_type": "Discharge Summary",
+     "date_of_service": "2026-08-29",
+     "time_of_service": null,
+     "event_kind": "discharge",
+     "author": "Ingrid Solberg, MD",
+     "facility": "HARROWGATE MEDICAL CENTER"
+    }
+   ],
+   "facts": [
+    {
+     "page": 12,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "37.6 C",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "T 37.6 C"
+    },
+    {
+     "page": 12,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "112",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "HR 112"
+    },
+    {
+     "page": 12,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "152/90",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "BP 152/90"
+    },
+    {
+     "page": 12,
+     "type": "vital",
+     "name": "Respiratory rate",
+     "value": "28",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "RR 28"
+    },
+    {
+     "page": 12,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "91% on BiPAP FiO2 40%",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "SpO2 91% on BiPAP FiO2 40%"
+    },
+    {
+     "page": 12,
+     "type": "vital",
+     "name": "Weight",
+     "value": "74.2 kg",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Wt 74.2 kg"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "General",
+     "value": "ill-appearing, using accessory muscles, speaking 3 to 4 words at a time",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "ill-appearing, using accessory muscles, speaking 3 to 4 words at a time"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Mental status",
+     "value": "drowsy but follows commands, oriented to person and place",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Drowsy but follows commands, oriented to person and place"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Lungs",
+     "value": "poor air movement, diffuse expiratory wheezes",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "poor air movement, diffuse expiratory wheezes"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Crackles",
+     "value": "no crackles",
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "no crackles"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Heart",
+     "value": "tachycardic, regular, no murmur",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "tachycardic, regular, no murmur"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "JVP",
+     "value": "not elevated",
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "JVP not elevated"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Extremities",
+     "value": "no edema, no calf tenderness",
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "no edema, no calf tenderness"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Nicotine staining",
+     "value": "mild nicotine staining of right fingers",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Mild nicotine staining of right fingers"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "WBC",
+     "value": "13.2 x10^3/uL",
+     "date": "2026-08-24",
+     "negative": false,
+     "flag": "high",
+     "quote": "WBC 13.2 x10^3/uL"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Hemoglobin",
+     "value": "16.4 g/dL",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "hemoglobin 16.4 g/dL"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Platelets",
+     "value": "268",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "platelets 268"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "138",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Sodium 138"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.1",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "potassium 4.1"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Bicarbonate",
+     "value": "31",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "bicarbonate 31"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "0.9 mg/dL",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "creatinine 0.9 mg/dL"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Glucose",
+     "value": "164 mg/dL",
+     "date": "2026-08-24",
+     "negative": false,
+     "flag": "high",
+     "quote": "glucose 164 mg/dL"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "BNP",
+     "value": "62 pg/mL",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "BNP 62 pg/mL"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Troponin I",
+     "value": "below 0.01 ng/mL",
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "Troponin I below 0.01 ng/mL"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Procalcitonin",
+     "value": "0.18 ng/mL",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Procalcitonin 0.18 ng/mL"
+    },
+    {
+     "page": 12,
+     "type": "procedure",
+     "name": "ECG",
+     "value": "sinus tachycardia, rate 110, right axis deviation, no ischemic changes",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "sinus tachycardia, rate 110, right axis deviation, no ischemic changes"
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Acute on chronic hypercapnic respiratory failure due to acute exacerbation of COPD",
+     "value": "J96.22, J44.1",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Acute on chronic hypercapnic respiratory failure due to acute exacerbation of COPD"
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Tobacco use disorder",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Tobacco use disorder"
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Hyperglycemia from steroids",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Hyperglycemia from steroids"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Admit to step-down unit",
+     "value": "Continue BiPAP, wean as tolerated",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Admit to step-down unit. Continue BiPAP, wean as tolerated"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Repeat ABG",
+     "value": "in 2 hours",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Repeat ABG in 2 hours"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Ipratropium-albuterol nebulized",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "med_status": "active",
+     "dose": "every 4 hours and every 2 hours as needed",
+     "quote": "Ipratropium-albuterol nebulized every 4 hours and every 2 hours as needed"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Methylprednisolone",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "med_status": "started",
+     "dose": "40 mg IV every 12 hours",
+     "quote": "Methylprednisolone 40 mg IV every 12 hours"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Azithromycin",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "med_status": "started",
+     "dose": "500 mg IV daily",
+     "quote": "Azithromycin 500 mg IV daily"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Target SpO2",
+     "value": "88% to 92%",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Target SpO2 88% to 92%"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Nicotine patch",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "med_status": "started",
+     "dose": "21 mg daily",
+     "quote": "Nicotine patch 21 mg daily offered and accepted"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Cessation consult",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Cessation consult"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Point-of-care glucose with sliding-scale insulin",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Point-of-care glucose with sliding-scale insulin"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Enoxaparin",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "med_status": "started",
+     "dose": "40 mg subcutaneous daily",
+     "quote": "enoxaparin 40 mg subcutaneous daily"
+    },
+    {
+     "page": 12,
+     "type": "other",
+     "name": "Code status",
+     "value": "full code, confirmed with patient and daughter",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Code status: full code, confirmed with patient and daughter"
+    },
+    {
+     "page": 13,
+     "type": "encounter",
+     "name": "Hospital admission",
+     "value": "Admitted 08/24/2026, discharged 08/29/2026",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Date of Admission: 08/24/2026    Date of Discharge: 08/29/2026"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Acute on chronic hypercapnic respiratory failure due to acute exacerbation of COPD",
+     "value": null,
+     "date": "2026-08-29",
+     "negative": false,
+     "quote": "Acute on chronic hypercapnic respiratory failure due to acute exacerbation of COPD"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "COPD",
+     "value": "severe symptoms, two exacerbations this year",
+     "date": "2026-08-29",
+     "negative": false,
+     "quote": "COPD, severe symptoms, two exacerbations this year"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Chronic hypoxemia",
+     "value": "new home oxygen requirement",
+     "date": "2026-08-29",
+     "negative": false,
+     "quote": "Chronic hypoxemia, new home oxygen requirement"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Steroid-induced hyperglycemia",
+     "value": "resolved",
+     "date": "2026-08-29",
+     "negative": true,
+     "quote": "Steroid-induced hyperglycemia, resolved"
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "Repeat ABG",
+     "value": "pH 7.33, pCO2 55 mmHg",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Repeat ABG after 2 hours: pH 7.33, pCO2 55 mmHg"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Mental status",
+     "value": "cleared by day 2",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Mental status cleared by day 2"
+    },
+    {
+     "page": 13,
+     "type": "other",
+     "name": "BiPAP wean",
+     "value": "Weaned off BiPAP after 36 hours to 3 L nasal cannula, then 2 L",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Weaned off BiPAP after 36 hours to 3 L nasal cannula, then 2 L"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Ipratropium-albuterol nebulized",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "med_status": "active",
+     "dose": "nebulized",
+     "quote": "Treated with nebulized ipratropium-albuterol"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Methylprednisolone",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "med_status": "active",
+     "dose": "40 mg IV every 12 hours",
+     "quote": "methylprednisolone 40 mg IV every 12 hours"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Methylprednisolone",
+     "value": null,
+     "date": "2026-08-27",
+     "negative": false,
+     "med_status": "changed",
+     "dose": "changed to oral prednisone on day 3",
+     "quote": "changed to oral prednisone on day 3"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Azithromycin",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "med_status": "active",
+     "dose": "for 5 days",
+     "quote": "azithromycin for 5 days"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Sliding-scale insulin",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "med_status": "active",
+     "dose": "sliding-scale",
+     "quote": "Glucose controlled with sliding-scale insulin"
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "Glucose",
+     "value": "back to normal on the lower prednisone dose",
+     "date": "2026-08-29",
+     "negative": true,
+     "quote": "back to normal on the lower prednisone dose"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Six-minute walk",
+     "value": "SpO2 fell to 85% on room air, kept 90% or higher on 2 L",
+     "date": "2026-08-29",
+     "negative": false,
+     "quote": "Six-minute walk on the day of discharge: SpO2 fell to 85% on room air"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Home oxygen",
+     "value": "Qualifies for home oxygen",
+     "date": "2026-08-29",
+     "negative": false,
+     "quote": "Qualifies for home oxygen"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Smoking history",
+     "value": "Former smoker, quit 2020",
+     "date": null,
+     "negative": true,
+     "quote": "Former smoker, quit 2020"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Social history",
+     "value": "Lives alone. Daughter will stay with him for the first week",
+     "date": null,
+     "negative": false,
+     "quote": "Lives alone. Daughter will stay with him for the first week"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Fluticasone furoate-umeclidinium-vilanterol (Trelegy Ellipta)",
+     "value": null,
+     "date": "2026-08-29",
+     "negative": false,
+     "med_status": "started",
+     "dose": "100/62.5/25 mcg, 1 inhalation daily",
+     "quote": "Fluticasone furoate-umeclidinium-vilanterol (Trelegy Ellipta) 100/62.5/25 mcg, 1 inhalation daily. NEW"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Albuterol HFA",
+     "value": null,
+     "date": "2026-08-29",
+     "negative": false,
+     "med_status": "active",
+     "dose": "90 mcg, 2 puffs every 4 hours as needed",
+     "quote": "Albuterol HFA 90 mcg, 2 puffs every 4 hours as needed"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Prednisone",
+     "value": null,
+     "date": "2026-08-29",
+     "negative": false,
+     "med_status": "active",
+     "dose": "40 mg daily for 2 more days, then stop",
+     "quote": "Prednisone 40 mg daily for 2 more days, then stop"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Home oxygen",
+     "value": null,
+     "date": "2026-08-29",
+     "negative": false,
+     "med_status": "started",
+     "dose": "2 L/min by nasal cannula, continuous",
+     "quote": "Home oxygen 2 L/min by nasal cannula, continuous"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "Tiotropium",
+     "value": null,
+     "date": "2026-08-29",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": "STOP tiotropium",
+     "quote": "STOP tiotropium (Trelegy contains umeclidinium"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Condition at discharge",
+     "value": "Stable, walking with a rolling walker, SpO2 92% on 2 L at rest",
+     "date": "2026-08-29",
+     "negative": false,
+     "quote": "Stable, walking with a rolling walker, SpO2 92% on 2 L at rest"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Primary care physician follow-up",
+     "value": "within 1 week",
+     "date": "2026-08-29",
+     "negative": false,
+     "quote": "Primary care physician within 1 week"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Pulmonology follow-up",
+     "value": "in 2 to 4 weeks",
+     "date": "2026-08-29",
+     "negative": false,
+     "quote": "Pulmonology in 2 to 4 weeks"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Pulmonary rehabilitation referral",
+     "value": "placed",
+     "date": "2026-08-29",
+     "negative": false,
+     "quote": "Pulmonary rehabilitation referral placed"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Home oxygen set up",
+     "value": "by the DME supplier before discharge",
+     "date": "2026-08-29",
+     "negative": false,
+     "quote": "Home oxygen set up by the DME supplier before discharge"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Return precautions",
+     "value": "worse shortness of breath, confusion, sleepiness, chest pain, fever",
+     "date": "2026-08-29",
+     "negative": false,
+     "quote": "Return precautions: worse shortness of breath, confusion, sleepiness, chest pain, fever"
+    }
+   ]
+  },
+  "651af98f737895b8": {
+   "pages": [
+    {
+     "page": 14,
+     "patient_name": "Raymond E. Tolliver",
+     "dob": "1962-02-09",
+     "document_type": "Radiology Report",
+     "date_of_service": "2026-08-24",
+     "time_of_service": "10:48",
+     "event_kind": "imaging",
+     "author": "Tomas Rehn, MD (Diagnostic Radiology)",
+     "facility": "HARROWGATE MEDICAL CENTER"
+    }
+   ],
+   "facts": [
+    {
+     "page": 14,
+     "type": "encounter",
+     "name": "XR CHEST, 1 VIEW (PORTABLE AP)",
+     "value": "Single portable AP view of the chest, patient upright.",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Single portable AP view of the chest, patient upright."
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Shortness of breath",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Shortness of breath, hypoxia, history of COPD."
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Hypoxia",
+     "value": null,
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Shortness of breath, hypoxia, history of COPD."
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "COPD",
+     "value": "history of COPD",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Shortness of breath, hypoxia, history of COPD."
+    },
+    {
+     "page": 14,
+     "type": "imaging",
+     "name": "XR CHEST",
+     "value": "Hyperinflated lungs with flattened hemidiaphragms and increased retrosternal lucency",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Hyperinflated lungs with flattened hemidiaphragms and increased retrosternal lucency suggested on this single view."
+    },
+    {
+     "page": 14,
+     "type": "imaging",
+     "name": "XR CHEST",
+     "value": "Coarse interstitial markings at both bases",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Coarse interstitial markings at both bases."
+    },
+    {
+     "page": 14,
+     "type": "imaging",
+     "name": "XR CHEST",
+     "value": "No focal consolidation",
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "No focal consolidation."
+    },
+    {
+     "page": 14,
+     "type": "imaging",
+     "name": "XR CHEST",
+     "value": "No pleural effusion",
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "No pleural effusion."
+    },
+    {
+     "page": 14,
+     "type": "imaging",
+     "name": "XR CHEST",
+     "value": "No pneumothorax",
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "No pneumothorax."
+    },
+    {
+     "page": 14,
+     "type": "imaging",
+     "name": "XR CHEST",
+     "value": "Heart size within normal limits for an AP projection",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Heart size within normal limits for an AP projection."
+    },
+    {
+     "page": 14,
+     "type": "imaging",
+     "name": "XR CHEST",
+     "value": "Mediastinal contours normal",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Mediastinal contours normal."
+    },
+    {
+     "page": 14,
+     "type": "imaging",
+     "name": "XR CHEST",
+     "value": "Prominent central pulmonary arteries",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Prominent central pulmonary arteries."
+    },
+    {
+     "page": 14,
+     "type": "imaging",
+     "name": "XR CHEST",
+     "value": "No acute osseous abnormality",
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "No acute osseous abnormality."
+    },
+    {
+     "page": 14,
+     "type": "imaging",
+     "name": "XR CHEST",
+     "value": "Degenerative changes of the thoracic spine",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Degenerative changes of the thoracic spine."
+    },
+    {
+     "page": 14,
+     "type": "imaging",
+     "name": "XR CHEST",
+     "value": "Lines and tubes: None",
+     "date": "2026-08-24",
+     "negative": true,
+     "quote": "Lines and tubes: None."
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "COPD/emphysema",
+     "value": "Hyperinflation and basilar interstitial changes consistent with COPD/emphysema",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Hyperinflation and basilar interstitial changes consistent with COPD/emphysema."
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "Pulmonary hypertension",
+     "value": "Prominent central pulmonary arteries, which may reflect pulmonary hypertension",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Prominent central pulmonary arteries, which may reflect pulmonary hypertension."
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Clinical correlation",
+     "value": "Clinical correlation suggested",
+     "date": "2026-08-24",
+     "negative": false,
+     "quote": "Clinical correlation suggested."
+    }
+   ]
+  }
+ },
+ "summaries": {
+  "life_insurance": {
+   "overview": [
+    {
+     "text": "Records span May 2021 through September 2026, ending in the patient's death on September 14, 2026. COPD, GOLD grade 2, was diagnosed by spirometry on May 3, 2021 in a current cigarette smoker with a 30 pack-year history; albuterol HFA was started and varenicline and nicotine patch were declined. On the June 12, 2025 life insurance application, the patient denied any tobacco or nicotine use in the prior 12 months, denied ever smoking cigarettes, and denied any lung or respiratory disease in the prior 10 years. See conflict C2. See conflict C3. See conflict C4. After the application date, the patient had an ED-treated COPD exacerbation in February 2026 and was admitted in August 2026 with acute on chronic hypercapnic respiratory failure, discharged on home oxygen and triple-inhaler therapy. The death certificate lists the immediate cause as acute on chronic hypercapnic respiratory failure, due to acute exacerbation of COPD, due to COPD of 5 years, with tobacco use contributing to death.",
+     "facts": [
+      "F22",
+      "F117",
+      "F118",
+      "F119",
+      "F301",
+      "F303",
+      "F304",
+      "F305",
+      "F308",
+      "F46",
+      "F52",
+      "F53"
+     ]
+    }
+   ],
+   "rows": [
+    {
+     "row": "E1",
+     "sentences": [
+      {
+       "text": "Spirometry for chronic cough, dyspnea on exertion, and current cigarette smoking showed FEV1 58% predicted pre-bronchodilator, post-bronchodilator FEV1 2.22 L 61% predicted +5% change, post-bronchodilator FEV1/FVC 0.57, FEF25-75 35% predicted pre-bronchodilator and 1.06 L/s 38% predicted +8% change post-bronchodilator, and DLCO 68% predicted. Findings included a moderate obstructive ventilatory defect with no significant bronchodilator response, mildly reduced diffusing capacity, and COPD, GOLD grade 2.",
+       "facts": [
+        "F1",
+        "F2",
+        "F3",
+        "F9",
+        "F10",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E2",
+     "sentences": [
+      {
+       "text": "Follow-up for spirometry review: six months of productive morning cough with clear to white sputum, shortness of breath after one flight of stairs or carrying boxes, and wheezing some nights; no chest pain, hemoptysis, weight loss or fever. Current smoker at 1 pack per day since age 29 (30 pack-year history), alcohol 2 to 3 beers per week, no medications, NKDA. COPD, GOLD grade 2, newly diagnosed; tobacco use disorder, cigarettes (F17.210); started albuterol HFA 90 mcg/actuation 2 puffs every 4 to 6 hours as needed, given PPSV23, varenicline and nicotine patch declined, smoking cessation counseling performed, pulmonology referral placed, return in 3 months.",
+       "facts": [
+        "F24",
+        "F25",
+        "F26",
+        "F27",
+        "F28",
+        "F29",
+        "F30",
+        "F31",
+        "F32",
+        "F33",
+        "F34",
+        "F45",
+        "F50",
+        "F46",
+        "F47",
+        "F48",
+        "F49",
+        "F51",
+        "F52",
+        "F53",
+        "F54"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E3",
+     "sentences": [
+      {
+       "text": "Pulmonary consultation: shortness of breath walking up a slight hill or after one flight of stairs, daily morning cough with white sputum, no exacerbations needing steroids or antibiotics, no hospital stays, current smoker about 1 pack per day. CAT score 18, mMRC dyspnea grade 2; barrel-shaped chest, decreased breath sounds at both bases, scattered expiratory wheezes, no clubbing or edema. COPD, GOLD grade 2, group B, with probable emphysema and ongoing cigarette smoking; started tiotropium (Spiriva HandiHaler) 18 mcg inhaled once daily, continue albuterol HFA as needed, varenicline declined, pulmonary rehab declined, return in 6 months.",
+       "facts": [
+        "F56",
+        "F57",
+        "F58",
+        "F59",
+        "F60",
+        "F62",
+        "F63",
+        "F69",
+        "F70",
+        "F71",
+        "F72",
+        "F73",
+        "F74",
+        "F75",
+        "F76",
+        "F77",
+        "F78",
+        "F79",
+        "F81"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E4",
+     "sentences": [
+      {
+       "text": "Annual exam and COPD follow-up: COPD, GOLD grade 2, stable on tiotropium; shortness of breath with one flight of stairs, no flare-ups this year, still smoking about 1 pack per day. CAT score 21; diffuse decreased breath sounds, faint expiratory wheeze, no crackles, no edema. Tiotropium 18 mcg daily and albuterol HFA 90 mcg 2 puffs as needed refilled (90-day supply); influenza vaccine given; patient declines lung cancer screening CT and smoking cessation medication; return in 6 months.",
+       "facts": [
+        "F82",
+        "F83",
+        "F84",
+        "F85",
+        "F86",
+        "F87",
+        "F92",
+        "F98",
+        "F100",
+        "F89",
+        "F90",
+        "F101",
+        "F102",
+        "F107",
+        "F105",
+        "F106",
+        "F108"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E5",
+     "sentences": [
+      {
+       "text": "Pharmacy fill: tiotropium 18 mcg inhalation cap (Spiriva HandiHaler), quantity 90, 90-day supply.",
+       "facts": [
+        "F109",
+        "F110"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E6",
+     "sentences": [
+      {
+       "text": "Pharmacy fill: albuterol HFA 90 mcg inhaler, quantity 2, 50-day supply.",
+       "facts": [
+        "F111",
+        "F112"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E7",
+     "sentences": [
+      {
+       "text": "Pharmacy fill: tiotropium 18 mcg inhalation cap (Spiriva HandiHaler), quantity 90, 90-day supply.",
+       "facts": [
+        "F113"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E8",
+     "sentences": [
+      {
+       "text": "Pharmacy fill: albuterol HFA 90 mcg inhaler, quantity 2, 50-day supply.",
+       "facts": [
+        "F114"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E9",
+     "sentences": [
+      {
+       "text": "ED visit for 3 days of shortness of breath, more cough, sputum changed from white to yellow-green, using albuterol every 2 to 3 hours with little relief; no fever, chest pain, leg swelling or hemoptysis; sick contacts at work, no prior ED visits for breathing. SpO2 89% on room air, VBG pCO2 48 mmHg, WBC 10.8, ECG sinus tachycardia rate 104 with no ischemic changes; diffuse expiratory wheezes with accessory muscle use. COPD with acute exacerbation (J44.1); treated with ipratropium-albuterol (DuoNeb) 3 mL nebulized x 3 back to back, methylprednisolone 125 mg IV x 1, wheeze much improved; discharged home on started prednisone 40 mg PO daily for 5 days and started doxycycline 100 mg PO twice daily for 5 days, follow up with PCP in 3 to 5 days.",
+       "facts": [
+        "F129",
+        "F130",
+        "F131",
+        "F132",
+        "F133",
+        "F134",
+        "F135",
+        "F136",
+        "F137",
+        "F138",
+        "F139",
+        "F140",
+        "F141",
+        "F147",
+        "F149",
+        "F150",
+        "F151",
+        "F152",
+        "F153",
+        "F155",
+        "F156",
+        "F160",
+        "F161",
+        "F162",
+        "F163",
+        "F167",
+        "F168",
+        "F169",
+        "F170",
+        "F171",
+        "F172"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E10",
+     "sentences": [
+      {
+       "text": "Portable AP chest x-ray for shortness of breath, hypoxia, and history of COPD: hyperinflated lungs with flattened hemidiaphragms and increased retrosternal lucency, coarse interstitial markings at both bases, no focal consolidation, no pleural effusion, no pneumothorax. Heart size within normal limits for AP projection, mediastinal contours normal, prominent central pulmonary arteries, no acute osseous abnormality, degenerative changes of the thoracic spine, no lines or tubes. Findings consistent with COPD/emphysema; prominent central pulmonary arteries may reflect pulmonary hypertension; clinical correlation suggested.",
+       "facts": [
+        "F255",
+        "F256",
+        "F257",
+        "F258",
+        "F259",
+        "F260",
+        "F261",
+        "F262",
+        "F263",
+        "F264",
+        "F265",
+        "F266",
+        "F267",
+        "F268",
+        "F269",
+        "F270",
+        "F271",
+        "F272"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E11",
+     "sentences": [
+      {
+       "text": "Admitted from ED with 4 days of shortness of breath now at rest, cough with thick yellow sputum, orthopnea, confusion this morning; SpO2 84% on room air, ABG on 2 L pH 7.29, pCO2 62 mmHg, pO2 58 mmHg, HCO3 29; started on BiPAP 12/5 with FiO2 40%, DuoNeb x 3, methylprednisolone 125 mg IV. Current smoker 1 ppd about 35 pack-years, smoked his last cigarette yesterday per daughter; WBC 13.2, glucose 164, ECG sinus tachycardia rate 110 with right axis deviation and no ischemic changes; ill-appearing, using accessory muscles, speaking 3 to 4 words at a time, poor air movement with diffuse expiratory wheezes, mild nicotine staining of right fingers. Diagnosed acute on chronic hypercapnic respiratory failure due to acute exacerbation of COPD, tobacco use disorder, and hyperglycemia from steroids; started methylprednisolone 40 mg IV every 12 hours, started azithromycin 500 mg IV daily, started nicotine 21 mg daily, started enoxaparin 40 mg subcutaneous daily; full code confirmed.",
+       "facts": [
+        "F175",
+        "F176",
+        "F177",
+        "F178",
+        "F179",
+        "F180",
+        "F181",
+        "F182",
+        "F183",
+        "F184",
+        "F185",
+        "F186",
+        "F187",
+        "F188",
+        "F189",
+        "F190",
+        "F191",
+        "F192",
+        "F194",
+        "F195",
+        "F196",
+        "F197",
+        "F198",
+        "F199",
+        "F200",
+        "F201",
+        "F202",
+        "F203",
+        "F204",
+        "F205",
+        "F206",
+        "F207",
+        "F208",
+        "F209",
+        "F210",
+        "F211",
+        "F212",
+        "F213",
+        "F220",
+        "F221",
+        "F222",
+        "F223",
+        "F224",
+        "F225",
+        "F226",
+        "F227",
+        "F228",
+        "F235",
+        "F239",
+        "F240",
+        "F241",
+        "F242",
+        "F243",
+        "F244",
+        "F245",
+        "F246",
+        "F247",
+        "F248",
+        "F249",
+        "F250",
+        "F251",
+        "F252",
+        "F253"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E12",
+     "sentences": [
+      {
+       "text": "Discharged after 5-day admission for acute on chronic hypercapnic respiratory failure due to acute exacerbation of COPD; COPD with severe symptoms and two exacerbations this year, new home oxygen requirement for chronic hypoxemia, steroid-induced hyperglycemia resolved. BiPAP weaned off after 36 hours to 2 L nasal cannula, mental status cleared by day 2, methylprednisolone changed to oral prednisone on day 3, six-minute walk SpO2 fell to 85% on room air. Started fluticasone furoate-umeclidinium-vilanterol (Trelegy Ellipta) 100/62.5/25 mcg 1 inhalation daily, started home oxygen 2 L/min continuous, prednisone 40 mg daily for 2 more days then stop; stopped tiotropium; stable at discharge walking with a rolling walker, SpO2 92% on 2 L at rest; PCP follow-up within 1 week, pulmonology in 2 to 4 weeks, pulmonary rehab referral placed. Smoking history listed as former smoker, quit 2020. See conflict C5.",
+       "facts": [
+        "F273",
+        "F274",
+        "F275",
+        "F276",
+        "F277",
+        "F278",
+        "F279",
+        "F282",
+        "F286",
+        "F287",
+        "F288",
+        "F290",
+        "F291",
+        "F292",
+        "F293",
+        "F294",
+        "F295",
+        "F296",
+        "F297",
+        "F298"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E13",
+     "sentences": [
+      {
+       "text": "Death certificate: manner of death natural, no autopsy performed. Immediate cause acute on chronic hypercapnic respiratory failure (interval: hours), due to acute exacerbation of COPD (interval: 3 weeks), due to COPD (interval: 5 years); chronic hypoxemia requiring home oxygen listed as other significant condition contributing to death. Tobacco use contributed to death; disposition burial at Maple Hill Cemetery.",
+       "facts": [
+        "F302",
+        "F303",
+        "F304",
+        "F305",
+        "F306",
+        "F307",
+        "F308",
+        "F309"
+       ]
+      }
+     ]
+    }
+   ],
+   "disagreements": [
+    {
+     "facts": [
+      "F137",
+      "F195"
+     ],
+     "about": "finding",
+     "text": "No prior ED visits for breathing vs one prior exacerbation treated in the ED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,3185 @@
+{
+ "chunks": {
+  "a75652168441b046": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Yolanda Prewitt",
+     "dob": "1971-08-30",
+     "document_type": "Records request letter",
+     "date_of_service": "2026-10-28",
+     "time_of_service": null,
+     "event_kind": "not_medical",
+     "author": "Gwendolyn Lowe, Esq.",
+     "facility": "Abernathy Kessler & Lowe, PLLC"
+    },
+    {
+     "page": 2,
+     "patient_name": "Yolanda Prewitt",
+     "dob": "1971-08-30",
+     "document_type": "MRI Report",
+     "date_of_service": "2026-05-01",
+     "time_of_service": "10:20",
+     "event_kind": "imaging",
+     "author": "Harriet Olumide, MD",
+     "facility": "Silverbrook Imaging"
+    }
+   ],
+   "facts": [
+    {
+     "page": 1,
+     "type": "incident",
+     "name": "incident",
+     "value": "Fall at a Bramble Hill Grocers store",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "injuries she sustained in a fall at a Bramble Hill Grocers store"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Office visit notes, Theodore Abara, MD",
+     "value": "04/24/2026 and 05/08/2026",
+     "date": "2026-04-24",
+     "negative": false,
+     "quote": "Office visit notes, Theodore Abara, MD: 04/24/2026 and 05/08/2026"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "MRI right knee",
+     "value": "05/01/2026, Silverbrook Imaging",
+     "date": "2026-05-01",
+     "negative": false,
+     "quote": "MRI right knee, 05/01/2026, Silverbrook Imaging (report as filed in your chart)"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Operative report and anesthesia record, right knee arthroscopy",
+     "value": "06/12/2026, Willowmere Surgery Center",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Operative report and anesthesia record, right knee arthroscopy, 06/12/2026"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Post-operative visit notes",
+     "value": "06/24/2026 and 08/07/2026",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "Post-operative visit notes: 06/24/2026 and 08/07/2026"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Tidewell Urgent Care visit",
+     "value": "04/17/2026, including discharge instructions",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Tidewell Urgent Care visit of 04/17/2026, including discharge instructions"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Stridewell Physical Therapy initial evaluation, daily notes and discharge summary",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Stridewell Physical Therapy initial evaluation, daily notes and discharge summary"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "All work status forms and disability slips",
+     "value": "issued to Ms. Prewitt",
+     "date": null,
+     "negative": false,
+     "quote": "All work status forms and disability slips issued to Ms. Prewitt"
+    },
+    {
+     "page": 2,
+     "type": "incident",
+     "name": "incident",
+     "value": "Fall at grocery store",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Fall at grocery store 04/17/2026"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Medial right knee pain",
+     "value": "catching, swelling",
+     "date": "2026-05-01",
+     "negative": false,
+     "quote": "Medial right knee pain, catching, swelling"
+    },
+    {
+     "page": 2,
+     "type": "imaging",
+     "name": "MRI KNEE RIGHT WITHOUT CONTRAST",
+     "value": "Complex tear of the posterior horn of the medial meniscus with a horizontal component extending to the inferior articular surface and an oblique flap component. No displaced fragment in the intercondylar notch.",
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Complex tear of the posterior horn with a horizontal component extending to the inferior articular surface and an oblique flap component"
+    },
+    {
+     "page": 2,
+     "type": "imaging",
+     "name": "Lateral meniscus",
+     "value": "Intact",
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": true,
+     "quote": "Lateral meniscus: Intact"
+    },
+    {
+     "page": 2,
+     "type": "imaging",
+     "name": "ACL and PCL",
+     "value": "Intact",
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": true,
+     "quote": "ACL and PCL intact"
+    },
+    {
+     "page": 2,
+     "type": "imaging",
+     "name": "MCL",
+     "value": "Mild periligamentous edema about the proximal MCL, consistent with grade 1 sprain",
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Mild periligamentous edema about the proximal MCL, consistent with grade 1 sprain"
+    },
+    {
+     "page": 2,
+     "type": "imaging",
+     "name": "LCL complex",
+     "value": "Intact",
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": true,
+     "quote": "LCL complex intact"
+    },
+    {
+     "page": 2,
+     "type": "imaging",
+     "name": "Quadriceps and patellar tendons",
+     "value": "Intact",
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": true,
+     "quote": "Quadriceps and patellar tendons intact"
+    },
+    {
+     "page": 2,
+     "type": "imaging",
+     "name": "Cartilage, medial femoral condyle",
+     "value": "Mild partial-thickness chondral thinning of the medial femoral condyle weight-bearing surface",
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Mild partial-thickness chondral thinning of the medial femoral condyle weight-bearing surface"
+    },
+    {
+     "page": 2,
+     "type": "imaging",
+     "name": "Patellofemoral cartilage",
+     "value": "Preserved",
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": true,
+     "quote": "Patellofemoral cartilage preserved"
+    },
+    {
+     "page": 2,
+     "type": "imaging",
+     "name": "Bone marrow, medial tibial plateau",
+     "value": "Small focus of bone marrow edema in the medial tibial plateau. No fracture.",
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": true,
+     "quote": "Small focus of bone marrow edema in the medial tibial plateau. No fracture."
+    },
+    {
+     "page": 2,
+     "type": "imaging",
+     "name": "Joint fluid",
+     "value": "Small joint effusion. Small Baker's cyst, 1.8 cm.",
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Small joint effusion. Small Baker's cyst, 1.8 cm."
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Complex tear of the posterior horn of the medial meniscus",
+     "value": "right knee",
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Complex tear of the posterior horn of the medial meniscus, right knee"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Grade 1 MCL sprain",
+     "value": null,
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Grade 1 MCL sprain"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Mild medial femoral condyle chondral thinning and small medial tibial plateau bone bruise",
+     "value": null,
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Mild medial femoral condyle chondral thinning and small medial tibial plateau bone bruise"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Small joint effusion and small Baker's cyst",
+     "value": null,
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Small joint effusion and small Baker's cyst"
+    }
+   ]
+  },
+  "3b8ab5b3950838b4": {
+   "pages": [
+    {
+     "page": 3,
+     "patient_name": "Yolanda Prewitt",
+     "dob": "1971-08-30",
+     "document_type": "Urgent Care Visit Note",
+     "date_of_service": "2026-04-17",
+     "time_of_service": "18:05",
+     "event_kind": "urgent_care",
+     "author": "Andre Vasquez, PA-C",
+     "facility": "Tidewell Urgent Care"
+    },
+    {
+     "page": 4,
+     "patient_name": "Yolanda Prewitt",
+     "dob": "1971-08-30",
+     "document_type": "Discharge Instructions",
+     "date_of_service": "2026-04-17",
+     "time_of_service": null,
+     "event_kind": "urgent_care",
+     "author": "Andre Vasquez, PA-C",
+     "facility": "Tidewell Urgent Care"
+    },
+    {
+     "page": 5,
+     "patient_name": "Yolanda Prewitt",
+     "dob": "1971-08-30",
+     "document_type": "Physical Therapy Initial Evaluation",
+     "date_of_service": "2026-06-29",
+     "time_of_service": null,
+     "event_kind": "therapy",
+     "author": "Marisol Ketter, PT, DPT",
+     "facility": "Stridewell Physical Therapy"
+    }
+   ],
+   "facts": [
+    {
+     "page": 3,
+     "type": "incident",
+     "name": "incident",
+     "value": "Slipped on spilled liquid on the floor near the dairy cooler at Bramble Hill Grocers. Right foot went out to the side and she landed on her right knee with the knee bent and twisted.",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "slipped on spilled liquid on the floor near the dairy cooler"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Right knee pain",
+     "value": "7/10, sharp with twisting, swelling within 1 hour",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Pain medial right knee, 7/10, sharp with twisting, swelling within 1 hour"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Head strike",
+     "value": null,
+     "date": "2026-04-17",
+     "negative": true,
+     "quote": "No head strike, no LOC."
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "LOC",
+     "value": null,
+     "date": "2026-04-17",
+     "negative": true,
+     "quote": "No head strike, no LOC."
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Other injuries",
+     "value": null,
+     "date": "2026-04-17",
+     "negative": true,
+     "quote": "No other injuries."
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Prior right knee injury or surgery",
+     "value": null,
+     "date": "2026-04-17",
+     "negative": true,
+     "quote": "Denies prior right knee injury or surgery."
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "PMH: Hypertension, hypothyroidism."
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Hypothyroidism",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "PMH: Hypertension, hypothyroidism."
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "Lisinopril",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "10 mg daily",
+     "quote": "Lisinopril 10 mg daily"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "Levothyroxine",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "75 mcg daily",
+     "quote": "levothyroxine 75 mcg daily"
+    },
+    {
+     "page": 3,
+     "type": "allergy",
+     "name": "Sulfa",
+     "value": "rash",
+     "date": null,
+     "negative": false,
+     "quote": "Allergies: Sulfa (rash)."
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "BP",
+     "value": "148/92",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "BP 148/92, HR 88, T 36.7 C."
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "HR",
+     "value": "88",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "BP 148/92, HR 88, T 36.7 C."
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "T",
+     "value": "36.7 C",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "BP 148/92, HR 88, T 36.7 C."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Right knee effusion",
+     "value": "mild effusion",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Right knee: mild effusion, tenderness over the medial joint line"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Tenderness over medial joint line",
+     "value": null,
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "tenderness over the medial joint line, no patellar tenderness"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Patellar tenderness",
+     "value": null,
+     "date": "2026-04-17",
+     "negative": true,
+     "quote": "no patellar tenderness, no fibular head tenderness."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Fibular head tenderness",
+     "value": null,
+     "date": "2026-04-17",
+     "negative": true,
+     "quote": "no patellar tenderness, no fibular head tenderness."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Flexion",
+     "value": "95 deg limited by pain",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Flexion to 95 deg limited by pain."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Valgus stress test",
+     "value": "pain without laxity",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Valgus stress: pain without laxity."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Lachman test",
+     "value": "negative",
+     "date": "2026-04-17",
+     "negative": true,
+     "quote": "Lachman negative."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Weight bearing",
+     "value": "Able to bear weight and take 4 steps with a limp",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Able to bear weight and take 4 steps with a limp."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Neurovascular status",
+     "value": "intact distally",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Neurovascularly intact distally."
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "Ottawa knee rule",
+     "value": "negative",
+     "date": "2026-04-17",
+     "negative": true,
+     "quote": "Ottawa knee rule negative (age under 55, no isolated patellar or"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Right knee sprain",
+     "value": "suspect medial meniscus or MCL injury",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Right knee sprain, suspect medial meniscus or MCL injury."
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Fall on wet floor",
+     "value": null,
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "2. Fall on wet floor."
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Knee immobilizer",
+     "value": "for comfort",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Knee immobilizer for comfort, crutches, weight bearing as tolerated."
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Crutches",
+     "value": null,
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Knee immobilizer for comfort, crutches, weight bearing as tolerated."
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Weight bearing",
+     "value": "as tolerated",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Knee immobilizer for comfort, crutches, weight bearing as tolerated."
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "Ibuprofen",
+     "value": null,
+     "date": "2026-04-17",
+     "negative": false,
+     "med_status": "started",
+     "dose": "600 mg PO q8h with food PRN",
+     "quote": "Ibuprofen 600 mg PO q8h with food PRN."
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "RICE",
+     "value": null,
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "RICE. Orthopedic follow-up within 1 week"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Orthopedic follow-up",
+     "value": "within 1 week (Kestrel Orthopaedic Associates)",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Orthopedic follow-up within 1 week (Kestrel Orthopaedic Associates)."
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "Off work",
+     "value": "3 days",
+     "date": "2026-04-17",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Off work 3 days."
+    },
+    {
+     "page": 3,
+     "type": "record_ref",
+     "name": "Discharge instructions",
+     "value": "see attached",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Discharge instructions given, see attached."
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "Right knee sprain",
+     "value": null,
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Diagnosis: Right knee sprain"
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "X-rays",
+     "value": "not needed",
+     "date": "2026-04-17",
+     "negative": true,
+     "quote": "X-rays not needed."
+    },
+    {
+     "page": 4,
+     "type": "procedure",
+     "name": "Knee immobilizer fitting",
+     "value": "fitted",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Knee immobilizer fitted."
+    },
+    {
+     "page": 4,
+     "type": "procedure",
+     "name": "Crutch fitting and gait training",
+     "value": "fitted and gait training done",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Crutches fitted and gait training done."
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "Ibuprofen",
+     "value": null,
+     "date": "2026-04-17",
+     "negative": false,
+     "med_status": "started",
+     "dose": "600 mg by mouth every 8 hours with food as needed for pain",
+     "quote": "Ibuprofen.600 mg by mouth every 8 hours with food as needed for pain."
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Home care",
+     "value": "Rest, ice 20 min every 2-3 hours, wrap, keep leg raised above heart. Walk with crutches, put weight on the leg as you can tolerate. Wear the immobilizer for walking only.",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Rest, ice 20 min every 2-3 hours, wrap, keep leg raised"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Kestrel Orthopaedic Associates follow-up",
+     "value": "within 1 week, (555) 690-2214",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Kestrel Orthopaedic Associates (555) 690-2214, within 1 week."
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Return to ER",
+     "value": "Calf pain or swelling, chest pain or shortness of breath, numb/cold/blue foot, fever or redness of knee",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Return or go to the ER for: Calf pain or swelling, chest pain"
+    },
+    {
+     "page": 4,
+     "type": "function",
+     "name": "Off work",
+     "value": "3 days",
+     "date": "2026-04-17",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Work note: Off work .3 days."
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Complex tear of medial meniscus, right knee",
+     "value": "subsequent encounter",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "Complex tear of medial meniscus, right knee, subsequent encounter"
+    },
+    {
+     "page": 5,
+     "type": "incident",
+     "name": "incident",
+     "value": "Injuring R knee in a fall at a grocery store",
+     "date": "2026-04-18",
+     "negative": false,
+     "quote": "Pt reports injuring R knee in a fall at a grocery store."
+    },
+    {
+     "page": 5,
+     "type": "procedure",
+     "name": "R knee arthroscopic partial medial meniscectomy",
+     "value": null,
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "R knee arthroscopic partial medial meniscectomy"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Pain at rest after activity",
+     "value": "5/10",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "Current pain 5/10 at rest after activity, 3/10 at best."
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Best pain level",
+     "value": "3/10",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "Current pain 5/10 at rest after activity, 3/10 at best."
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Swelling",
+     "value": "at end of day",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "Swelling at end of day."
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Walking",
+     "value": "single-point cane outdoors, no device indoors",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "Walking with a single-point cane outdoors, no device indoors."
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Difficulty with stairs",
+     "value": "step-to pattern",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "Difficulty with stairs (step-to pattern)"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Difficulty getting up from low chairs",
+     "value": null,
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "getting up from low chairs."
+    },
+    {
+     "page": 5,
+     "type": "function",
+     "name": "Work status",
+     "value": "Unable to work yet; job requires standing 8 hours, lifting 30 lb trays",
+     "date": "2026-06-29",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Unable to work yet; job requires standing 8 hours, lifting 30 lb trays."
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Portals",
+     "value": "healed",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "Portals healed."
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Effusion",
+     "value": "mild, stroke test 1+",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "Mild effusion, stroke test 1+."
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "AROM R knee extension",
+     "value": "-5 deg",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "AROM R knee: extension -5 deg, flexion 105 deg."
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "AROM R knee flexion",
+     "value": "105 deg",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "AROM R knee: extension -5 deg, flexion 105 deg."
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "AROM L knee",
+     "value": "0 to 135 deg",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "L knee 0 to 135 deg."
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "R quad strength",
+     "value": "4-/5 with 5 deg extensor lag",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "R quad 4-/5 with 5 deg extensor lag, hamstrings 4/5"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "R hamstrings strength",
+     "value": "4/5",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "hamstrings 4/5, hip abduction 4/5."
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "R hip abduction strength",
+     "value": "4/5",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "hamstrings 4/5, hip abduction 4/5."
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Gait",
+     "value": "antalgic, reduced R stance time, decreased knee flexion in swing",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "Gait: antalgic, reduced R stance time, decreased knee flexion"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Single-leg stance R",
+     "value": "6 seconds",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "single-leg stance R 6 seconds, L 25 seconds."
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Single-leg stance L",
+     "value": "25 seconds",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "single-leg stance R 6 seconds, L 25 seconds."
+    },
+    {
+     "page": 5,
+     "type": "function",
+     "name": "Lower Extremity Functional Scale (LEFS)",
+     "value": "31/80",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "Lower Extremity Functional Scale (LEFS): 31/80."
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Physical therapy frequency",
+     "value": "2x/week x 8 weeks",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "Plan: 2x/week x 8 weeks."
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "PT treatment",
+     "value": "Quad sets, SLR, NMES to quad, stationary bike for ROM, closed chain strengthening, balance training, gait training, effusion control, home exercise program",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "Quad sets, SLR, NMES to quad, stationary bike for ROM"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "PT goals",
+     "value": "full extension, flexion 130 deg, LEFS 65/80 or better, pain 2/10 or less, reciprocal stairs, stand 8 hours",
+     "date": "2026-06-29",
+     "negative": false,
+     "quote": "Goals: full extension, flexion 130 deg, LEFS 65/80 or better"
+    }
+   ]
+  },
+  "091167e27dabdee8": {
+   "pages": [
+    {
+     "page": 6,
+     "patient_name": "Yolanda Prewitt",
+     "dob": "1971-08-30",
+     "document_type": "New Patient Consultation - Sports Medicine and Arthroscopy",
+     "date_of_service": "2026-04-24",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Theodore Abara, MD (Orthopaedic Surgery)",
+     "facility": "Kestrel Orthopaedic Associates"
+    },
+    {
+     "page": 7,
+     "patient_name": "Yolanda Prewitt",
+     "dob": "1971-08-30",
+     "document_type": "Operative Report",
+     "date_of_service": "2026-06-12",
+     "time_of_service": null,
+     "event_kind": "surgery",
+     "author": "Theodore Abara, MD",
+     "facility": "Willowmere Surgery Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 6,
+     "type": "incident",
+     "name": "incident",
+     "value": "Tripped over a pallet left in the aisle near the dairy section at a grocery store, fell forward and landed on the R knee, twisting it",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "tripped over a pallet that had been left in the aisle near the dairy section, fell forward and landed on the R knee, twisting it"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "medial knee pain",
+     "value": "6/10",
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "medial knee pain, 6/10, swelling, and a catching sensation"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "knee swelling",
+     "value": null,
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Since then medial knee pain, 6/10, swelling, and a catching sensation"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "catching sensation in knee",
+     "value": "when turning on the leg",
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "a catching sensation when turning on the leg"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "knee giving way",
+     "value": "Two episodes on stairs",
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Two episodes of the knee \"giving way\" on stairs"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "limp",
+     "value": "walking with a limp",
+     "date": "2026-04-24",
+     "negative": false,
+     "quote": "now walking with a limp"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "prior R knee problems",
+     "value": null,
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": true,
+     "quote": "No prior R knee problems"
+    },
+    {
+     "page": 6,
+     "type": "record_ref",
+     "name": "urgent care visit",
+     "value": "Seen at urgent care the same evening, no imaging",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "Seen at urgent care the same evening, no imaging"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "gait",
+     "value": "antalgic",
+     "date": "2026-04-24",
+     "negative": false,
+     "quote": "Antalgic gait"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "R knee effusion",
+     "value": "moderate",
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "moderate effusion, medial joint line tenderness posteriorly"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "medial joint line tenderness",
+     "value": "posteriorly",
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "medial joint line tenderness posteriorly"
+    },
+    {
+     "page": 6,
+     "type": "function",
+     "name": "ROM",
+     "value": "0 to 110 deg with pain at end flexion",
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "ROM 0 to 110 deg with pain at end flexion"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "McMurray test",
+     "value": "positive medially with a palpable click",
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "McMurray positive medially with a palpable click"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Thessaly test",
+     "value": "positive at 20 deg",
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Thessaly positive at 20 deg"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Valgus stress at 30 deg",
+     "value": "pain, grade 1 opening with firm endpoint",
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Valgus stress at 30 deg: pain, grade 1 opening with firm endpoint"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Lachman test",
+     "value": "1A",
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Lachman 1A, posterior drawer negative"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "posterior drawer",
+     "value": null,
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": true,
+     "quote": "posterior drawer negative"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "neurovascular status",
+     "value": "intact",
+     "date": "2026-04-24",
+     "negative": false,
+     "quote": "Neurovascularly intact"
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "R knee medial meniscus tear",
+     "value": "suspected, with mechanical symptoms",
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "R knee medial meniscus tear, suspected, with mechanical symptoms"
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "R knee MCL sprain",
+     "value": "grade 1",
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "R knee MCL sprain, grade 1"
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "MRI R knee without contrast",
+     "value": "to evaluate meniscus",
+     "date": "2026-04-24",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "MRI R knee without contrast to evaluate meniscus"
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Discontinue immobilizer",
+     "value": "Hinged knee brace for walking",
+     "date": "2026-04-24",
+     "negative": false,
+     "quote": "Discontinue immobilizer. Hinged knee brace for walking"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "ibuprofen",
+     "value": null,
+     "date": "2026-04-24",
+     "negative": false,
+     "med_status": "active",
+     "dose": "600 mg TID with food; continue",
+     "quote": "Ibuprofen 600 mg TID with food; continue"
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Home exercises",
+     "value": "quad sets and straight leg raises",
+     "date": "2026-04-24",
+     "negative": false,
+     "quote": "Home quad sets and straight leg raises"
+    },
+    {
+     "page": 6,
+     "type": "function",
+     "name": "work status",
+     "value": "Off work until re-evaluated",
+     "date": "2026-04-24",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Off work until re-evaluated"
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "follow-up",
+     "value": "Return after MRI to review results and options",
+     "date": "2026-04-24",
+     "negative": false,
+     "quote": "Return after MRI to review results and options"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "ibuprofen",
+     "value": null,
+     "date": "2026-04-24",
+     "negative": false,
+     "med_status": "active",
+     "dose": null,
+     "quote": "Ibuprofen helps partly"
+    },
+    {
+     "page": 7,
+     "type": "encounter",
+     "name": "Right knee arthroscopic partial medial meniscectomy",
+     "value": "CPT 29881",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Right knee arthroscopic partial medial meniscectomy (CPT 29881)"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Complex tear posterior horn medial meniscus",
+     "value": "right knee",
+     "date": "2026-06-12",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Complex tear, posterior horn medial meniscus, right knee"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Grade 2 chondromalacia medial femoral condyle",
+     "value": "postoperative diagnosis",
+     "date": "2026-06-12",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "grade 2 chondromalacia medial femoral condyle"
+    },
+    {
+     "page": 7,
+     "type": "incident",
+     "name": "incident",
+     "value": "Fall in April 2026 resulting in R knee medial meniscus tear",
+     "date": "2026-04-17",
+     "negative": false,
+     "quote": "R knee medial meniscus tear after a fall in April 2026"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "cefazolin",
+     "value": null,
+     "date": "2026-06-12",
+     "negative": false,
+     "med_status": "started",
+     "dose": "2 g IV before incision",
+     "quote": "Cefazolin 2 g IV before incision"
+    },
+    {
+     "page": 7,
+     "type": "procedure",
+     "name": "arthroscopic partial medial meniscectomy",
+     "value": "about 30 percent of the posterior horn removed",
+     "date": "2026-06-12",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Unstable flap and horizontal leaflet resected with basket punches and 4.0 mm shaver to a stable rim, about 30 percent of the posterior horn removed"
+    },
+    {
+     "page": 7,
+     "type": "imaging",
+     "name": "Diagnostic arthroscopy findings",
+     "value": "suprapatellar pouch with mild synovitis, patellofemoral cartilage intact",
+     "date": "2026-06-12",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "suprapatellar pouch with mild synovitis, patellofemoral cartilage intact"
+    },
+    {
+     "page": 7,
+     "type": "imaging",
+     "name": "Medial compartment arthroscopy findings",
+     "value": "complex horizontal and flap tear of the posterior horn of the medial meniscus; grade 2 softening and fibrillation of the medial femoral condyle, no full-thickness loss",
+     "date": "2026-06-12",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "complex horizontal and flap tear of the posterior horn of the medial meniscus; grade 2 softening and fibrillation of the medial femoral condyle, no full-thickness loss"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "ACL and PCL",
+     "value": "intact",
+     "date": "2026-06-12",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "ACL and PCL intact"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Lateral compartment meniscus and cartilage",
+     "value": "normal",
+     "date": "2026-06-12",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Lateral compartment: meniscus and cartilage normal"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "bupivacaine with epinephrine",
+     "value": null,
+     "date": "2026-06-12",
+     "negative": false,
+     "med_status": "started",
+     "dose": "20 mL 0.25% intra-articular",
+     "quote": "Injected 20 mL 0.25% bupivacaine with epinephrine intra-articular"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "weight bearing",
+     "value": "as tolerated with crutches",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Weight bearing as tolerated with crutches"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "physical therapy",
+     "value": "Begin PT at 2 weeks",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Begin PT at 2 weeks"
+    },
+    {
+     "page": 7,
+     "type": "other",
+     "name": "Anesthesia",
+     "value": "General, LMA",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Anesthesia: General, LMA"
+    },
+    {
+     "page": 7,
+     "type": "other",
+     "name": "Estimated blood loss",
+     "value": "Minimal",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Estimated blood loss: Minimal"
+    },
+    {
+     "page": 7,
+     "type": "other",
+     "name": "Complications",
+     "value": "None",
+     "date": "2026-06-12",
+     "negative": true,
+     "quote": "Complications: None"
+    },
+    {
+     "page": 7,
+     "type": "other",
+     "name": "Disposition",
+     "value": "To PACU awake and stable",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "To PACU awake and stable"
+    }
+   ]
+  },
+  "d6bec03346b1d4b2": {
+   "pages": [
+    {
+     "page": 8,
+     "patient_name": "Yolanda Prewitt",
+     "dob": "1971-08-30",
+     "document_type": "Office Visit - Follow-Up",
+     "date_of_service": "2026-05-08",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Theodore Abara, MD (Orthopaedic Surgery)",
+     "facility": "Kestrel Orthopaedic Associates"
+    },
+    {
+     "page": 9,
+     "patient_name": "Yolanda Prewitt",
+     "dob": "1971-08-30",
+     "document_type": "Anesthesia Record",
+     "date_of_service": "2026-06-12",
+     "time_of_service": "07:34",
+     "event_kind": "surgery",
+     "author": "Nadia Brannigan, MD",
+     "facility": "Willowmere Surgery Center - Anesthesia Services"
+    },
+    {
+     "page": 10,
+     "patient_name": "Yolanda Prewitt",
+     "dob": null,
+     "document_type": "Work / Duty Status Report",
+     "date_of_service": null,
+     "time_of_service": null,
+     "event_kind": "medical_form",
+     "author": "Theodore Abara, MD, Orthopaedic Surgery",
+     "facility": "Kestrel Orthopaedic Associates"
+    }
+   ],
+   "facts": [
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "knee catching",
+     "value": "persistent catching",
+     "date": "2026-05-08",
+     "negative": false,
+     "quote": "Still catching and medial pain 6/10, worse on stairs and when pivoting."
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "medial knee pain",
+     "value": "6/10, worse on stairs and when pivoting",
+     "date": "2026-05-08",
+     "negative": false,
+     "quote": "Still catching and medial pain 6/10, worse on stairs and when pivoting."
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "knee swelling",
+     "value": "down somewhat in the hinged brace",
+     "date": "2026-05-08",
+     "negative": false,
+     "quote": "Swelling down somewhat in the hinged brace."
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "knee giving-way",
+     "value": "one more episode at home",
+     "date": "2026-05-08",
+     "negative": false,
+     "quote": "One more giving-way episode at home."
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "work status",
+     "value": "Not working",
+     "date": "2026-05-08",
+     "negative": false,
+     "quote": "Not working."
+    },
+    {
+     "page": 8,
+     "type": "imaging",
+     "name": "MRI R knee",
+     "value": "complex tear of the posterior horn of the medial meniscus, grade 1 MCL sprain, mild medial femoral condyle chondral thinning, small effusion",
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "MRI R knee 05/01/2026 (Silverbrook Imaging) reviewed with patient: complex tear of the posterior horn of the medial meniscus, grade 1 MCL sprain, mild medial femoral condyle chondral thinning, small effusion."
+    },
+    {
+     "page": 8,
+     "type": "record_ref",
+     "name": "MRI R knee at Silverbrook Imaging",
+     "value": "performed 05/01/2026",
+     "date": "2026-05-01",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "MRI R knee 05/01/2026 (Silverbrook Imaging) reviewed with patient"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "knee effusion",
+     "value": "small",
+     "date": "2026-05-08",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Small effusion."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "medial joint line tenderness",
+     "value": "present",
+     "date": "2026-05-08",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Medial joint line tenderness."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "ROM",
+     "value": "0 to 115 deg",
+     "date": "2026-05-08",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "ROM 0 to 115 deg."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "McMurray test",
+     "value": "positive medially",
+     "date": "2026-05-08",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "McMurray positive medially."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "valgus stress test",
+     "value": "painless at 30 deg, stable",
+     "date": "2026-05-08",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Valgus stress now painless at 30 deg, stable."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "quad atrophy",
+     "value": "visible, R thigh 1.5 cm smaller than L at 10 cm above patella",
+     "date": "2026-05-08",
+     "side": "right",
+     "body_site": "thigh",
+     "negative": false,
+     "quote": "Quad atrophy visible, R thigh 1.5 cm smaller than L at 10 cm above patella."
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "R knee complex medial meniscus tear with persistent mechanical symptoms",
+     "value": null,
+     "date": "2026-05-08",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "R knee complex medial meniscus tear with persistent mechanical symptoms."
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "R knee MCL sprain, grade 1, healing",
+     "value": null,
+     "date": "2026-05-08",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "R knee MCL sprain, grade 1, healing."
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "surgery election",
+     "value": "patient elects arthroscopic partial medial meniscectomy",
+     "date": "2026-05-08",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "patient elects surgery."
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "R knee arthroscopic partial medial meniscectomy",
+     "value": "scheduled for 06/12/2026 at Willowmere Surgery Center",
+     "date": "2026-06-12",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "R knee arthroscopic partial medial meniscectomy, scheduled for 06/12/2026 at Willowmere Surgery Center."
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "pre-operative instructions",
+     "value": "surgical consent reviewed; patient given surgery center packet",
+     "date": "2026-05-08",
+     "negative": false,
+     "quote": "Pre-operative instructions and surgical consent reviewed; patient given surgery center packet."
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "ibuprofen",
+     "value": null,
+     "date": "2026-05-08",
+     "negative": false,
+     "quote": "Hold ibuprofen 7 days before surgery."
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "off work",
+     "value": "off work until cleared after surgery",
+     "date": "2026-05-08",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Off work until cleared after surgery."
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "R knee arthroscopic partial medial meniscectomy",
+     "value": "performed",
+     "date": "2026-06-12",
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Procedure: R knee arthroscopic partial medial meniscectomy"
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "controlled hypertension",
+     "value": null,
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "ASA II (controlled hypertension, hypothyroidism)"
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "hypothyroidism",
+     "value": null,
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "ASA II (controlled hypertension, hypothyroidism)"
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "Height",
+     "value": "165 cm",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Ht 165 cm, Wt 82 kg, BMI 30.1."
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "Weight",
+     "value": "82 kg",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Ht 165 cm, Wt 82 kg, BMI 30.1."
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "BMI",
+     "value": "30.1",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Ht 165 cm, Wt 82 kg, BMI 30.1."
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Mallampati",
+     "value": "II",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Airway: Mallampati II, full dentition."
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "dentition",
+     "value": "full",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Airway: Mallampati II, full dentition."
+    },
+    {
+     "page": 9,
+     "type": "allergy",
+     "name": "Sulfa",
+     "value": null,
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Allergies: Sulfa."
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "lisinopril",
+     "value": null,
+     "date": "2026-06-12",
+     "negative": false,
+     "med_status": "active",
+     "quote": "Took lisinopril and levothyroxine with sip of water this AM."
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "levothyroxine",
+     "value": null,
+     "date": "2026-06-12",
+     "negative": false,
+     "med_status": "active",
+     "quote": "Took lisinopril and levothyroxine with sip of water this AM."
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "anesthesia plan",
+     "value": "General anesthesia, LMA",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Anesthesia plan: General anesthesia, LMA."
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "midazolam",
+     "value": "2 mg IV pre-op holding",
+     "date": "2026-06-12",
+     "negative": false,
+     "dose": "2 mg IV",
+     "quote": "Midazolam 2 mg IV (pre-op holding)"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "fentanyl",
+     "value": "100 mcg IV",
+     "date": "2026-06-12",
+     "negative": false,
+     "dose": "100 mcg IV",
+     "quote": "Fentanyl 100 mcg IV"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "propofol",
+     "value": "180 mg IV",
+     "date": "2026-06-12",
+     "negative": false,
+     "dose": "180 mg IV",
+     "quote": "Propofol 180 mg IV"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "lidocaine 2%",
+     "value": "60 mg IV",
+     "date": "2026-06-12",
+     "negative": false,
+     "dose": "60 mg IV",
+     "quote": "Lidocaine 2% 60 mg IV"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "cefazolin",
+     "value": "2 g IV at 07:45",
+     "date": "2026-06-12",
+     "negative": false,
+     "dose": "2 g IV",
+     "quote": "Cefazolin 2 g IV at 07:45"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "dexamethasone",
+     "value": "4 mg IV",
+     "date": "2026-06-12",
+     "negative": false,
+     "dose": "4 mg IV",
+     "quote": "Dexamethasone 4 mg IV"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "ondansetron",
+     "value": "4 mg IV at 08:25",
+     "date": "2026-06-12",
+     "negative": false,
+     "dose": "4 mg IV",
+     "quote": "Ondansetron 4 mg IV at 08:25"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "ketorolac",
+     "value": "15 mg IV at 08:30",
+     "date": "2026-06-12",
+     "negative": false,
+     "dose": "15 mg IV",
+     "quote": "Ketorolac 15 mg IV at 08:30"
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "LMA airway",
+     "value": "size 4, first attempt",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Airway: LMA size 4, first attempt."
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "sevoflurane",
+     "value": "2% in O2/air",
+     "date": "2026-06-12",
+     "negative": false,
+     "dose": "2% in O2/air",
+     "quote": "Maintenance: sevoflurane 2% in O2/air."
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "IV fluids",
+     "value": "Lactated Ringer's 700 mL",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "IV fluids: Lactated Ringer's 700 mL."
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "EBL",
+     "value": "minimal",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "EBL: minimal."
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "BP range",
+     "value": "104-138 / 62-84",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "BP range 104-138 / 62-84, HR 64-82, SpO2 98-100%, EtCO2 34-40."
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "HR range",
+     "value": "64-82",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "BP range 104-138 / 62-84, HR 64-82, SpO2 98-100%, EtCO2 34-40."
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "98-100%",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "BP range 104-138 / 62-84, HR 64-82, SpO2 98-100%, EtCO2 34-40."
+    },
+    {
+     "page": 9,
+     "type": "vital",
+     "name": "EtCO2",
+     "value": "34-40",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "BP range 104-138 / 62-84, HR 64-82, SpO2 98-100%, EtCO2 34-40."
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "intraoperative events",
+     "value": null,
+     "date": "2026-06-12",
+     "negative": true,
+     "quote": "No events."
+    },
+    {
+     "page": 9,
+     "type": "function",
+     "name": "Aldrete score",
+     "value": "9 on arrival",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Aldrete 9 on arrival, 10 at 09:40."
+    },
+    {
+     "page": 9,
+     "type": "function",
+     "name": "Aldrete score",
+     "value": "10 at 09:40",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Aldrete 9 on arrival, 10 at 09:40."
+    },
+    {
+     "page": 9,
+     "type": "function",
+     "name": "pain score",
+     "value": "2/10",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Pain on discharge from PACU 2/10."
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "oxycodone",
+     "value": "5 mg PO x1 at 09:10",
+     "date": "2026-06-12",
+     "negative": false,
+     "dose": "5 mg PO x1",
+     "quote": "Oxycodone 5 mg PO x1 at 09:10."
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "nausea",
+     "value": null,
+     "date": "2026-06-12",
+     "negative": true,
+     "quote": "No nausea."
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "discharge",
+     "value": "discharged home with spouse at 10:05",
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "Discharged home with spouse at 10:05."
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Right knee complex medial meniscus tear",
+     "value": "status post right knee arthroscopic partial medial meniscectomy",
+     "date": null,
+     "side": "right",
+     "body_site": "knee",
+     "negative": false,
+     "quote": "Diagnosis: Right knee complex medial meniscus tear, status post right knee arthroscopic partial medial meniscectomy."
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "work status",
+     "value": "Off work until cleared by physician",
+     "date": null,
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Off work until cleared by physician."
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "restriction",
+     "value": "no squatting, kneeling or crawling",
+     "date": null,
+     "negative": false,
+     "topic": "other",
+     "quote": "No squatting, kneeling or crawling."
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "restriction",
+     "value": "no climbing ladders or step stools",
+     "date": null,
+     "negative": false,
+     "topic": "other",
+     "quote": "No climbing ladders or step stools."
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "lifting restriction",
+     "value": "no lifting over 15 lb from the floor",
+     "date": null,
+     "negative": false,
+     "topic": "lifting",
+     "quote": "No lifting over 15 lb from the floor."
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "sitting allowance",
+     "value": "must be allowed to sit 10 minutes every hour",
+     "date": null,
+     "negative": false,
+     "topic": "sitting",
+     "quote": "Must be allowed to sit 10 minutes every hour."
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "restriction",
+     "value": "no standing on wet or uneven floors",
+     "date": null,
+     "negative": false,
+     "topic": "standing",
+     "quote": "No standing on wet or uneven floors."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "treatment plan",
+     "value": "post-operative physical therapy 2x/week",
+     "date": null,
+     "negative": false,
+     "quote": "Treatment plan: Post-operative physical therapy 2x/week."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "re-evaluation",
+     "value": "at next post-operative visit to decide on modified duty",
+     "date": null,
+     "negative": false,
+     "quote": "Re-evaluation at next post-operative visit to decide on modified duty."
+    }
+   ]
+  },
+  "636bbdefa9a97db1": {
+   "pages": [
+    {
+     "page": 11,
+     "patient_name": "Yolanda Prewitt",
+     "dob": "1971-08-30",
+     "document_type": "Post-Operative Visit",
+     "date_of_service": "2026-06-24",
+     "time_of_service": "10:55",
+     "event_kind": "office_visit",
+     "author": "Theodore Abara, MD (Orthopaedic Surgery)",
+     "facility": "Kestrel Orthopaedic Associates"
+    },
+    {
+     "page": 12,
+     "patient_name": "Yolanda Prewitt",
+     "dob": "1971-08-30",
+     "document_type": "Daily Treatment Note",
+     "date_of_service": "2026-07-15",
+     "time_of_service": "16:48",
+     "event_kind": "therapy",
+     "author": "Marisol Ketter, PT, DPT",
+     "facility": "Stridewell Physical Therapy"
+    },
+    {
+     "page": 13,
+     "patient_name": "Yolanda Prewitt",
+     "dob": "1971-08-30",
+     "document_type": "Physical Therapy Discharge Summary",
+     "date_of_service": "2026-08-26",
+     "time_of_service": "18:05",
+     "event_kind": "therapy",
+     "author": "Marisol Ketter, PT, DPT",
+     "facility": "Stridewell Physical Therapy"
+    }
+   ],
+   "facts": [
+    {
+     "page": 11,
+     "type": "encounter",
+     "name": "Post-operative visit",
+     "value": "12 days post-op R knee arthroscopic partial medial meniscectomy",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "12 days s/p R knee arthroscopic partial medial meniscectomy"
+    },
+    {
+     "page": 11,
+     "type": "procedure",
+     "name": "R knee arthroscopic partial medial meniscectomy",
+     "value": null,
+     "date": "2026-06-12",
+     "negative": false,
+     "quote": "R knee arthroscopic partial medial meniscectomy"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Pain score",
+     "value": "4/10",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "Pain 4/10, mostly at night and after walking"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "oxycodone",
+     "value": null,
+     "date": "2026-06-16",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": null,
+     "quote": "Off oxycodone since post-op day 4"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "acetaminophen",
+     "value": null,
+     "date": "2026-06-24",
+     "negative": false,
+     "med_status": "active",
+     "dose": "1,000 mg TID",
+     "quote": "using acetaminophen 1,000 mg TID and ice"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Catching",
+     "value": null,
+     "date": "2026-06-24",
+     "negative": true,
+     "quote": "No catching since surgery"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Fever",
+     "value": null,
+     "date": "2026-06-24",
+     "negative": true,
+     "quote": "No fever, calf pain or wound drainage"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Calf pain",
+     "value": null,
+     "date": "2026-06-24",
+     "negative": true,
+     "quote": "No fever, calf pain or wound drainage"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Wound drainage",
+     "value": null,
+     "date": "2026-06-24",
+     "negative": true,
+     "quote": "No fever, calf pain or wound drainage"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "36.6 C",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "T 36.6 C"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Portals",
+     "value": "clean, dry, well approximated, no erythema",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "Portals clean, dry, well approximated, no erythema"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Sutures",
+     "value": "removed today, Steri-Strips applied",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "Sutures removed today, Steri-Strips applied"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Effusion",
+     "value": "Small effusion",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "Small effusion"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "ROM R knee",
+     "value": "5 to 100 deg",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "ROM 5 to 100 deg"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Quad set",
+     "value": "5 deg lag",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "Quad set with 5 deg lag"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Calf",
+     "value": "soft and non-tender",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "Calf soft and non-tender, Homans negative"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Homans sign",
+     "value": "negative",
+     "date": "2026-06-24",
+     "negative": true,
+     "quote": "Calf soft and non-tender, Homans negative"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Distal neurovascular exam",
+     "value": "intact",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "Distal neurovascular exam intact"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Complex posterior horn medial meniscus tear",
+     "value": "intra-operative finding",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "complex posterior horn medial meniscus tear"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Grade 2 chondromalacia medial femoral condyle",
+     "value": "intra-operative finding",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "grade 2 chondromalacia medial femoral condyle"
+    },
+    {
+     "page": 11,
+     "type": "procedure",
+     "name": "Partial meniscectomy",
+     "value": "to a stable rim",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "partial meniscectomy to a stable rim"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "R knee arthroscopic partial medial meniscectomy",
+     "value": "post-op",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "R knee arthroscopic partial medial meniscectomy"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Start physical therapy",
+     "value": "Stridewell Physical Therapy, 2x/week x 8 weeks: ROM, quad strengthening, gait",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "Start physical therapy, Stridewell Physical Therapy, 2x/week x 8 weeks"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Wean crutches",
+     "value": "as quad control allows",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "Wean crutches as quad control allows"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "ibuprofen",
+     "value": null,
+     "date": "2026-06-24",
+     "negative": false,
+     "med_status": "started",
+     "dose": "600 mg TID with food",
+     "quote": "May resume ibuprofen 600 mg TID with food"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Work status",
+     "value": "Remain off work; work status form updated",
+     "date": "2026-06-24",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Remain off work; work status form updated"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Return visit",
+     "value": "in 6 weeks",
+     "date": "2026-06-24",
+     "negative": false,
+     "quote": "Return in 6 weeks"
+    },
+    {
+     "page": 12,
+     "type": "encounter",
+     "name": "Physical therapy visit",
+     "value": "Visit #6",
+     "date": "2026-07-15",
+     "negative": false,
+     "quote": "Date of Service: 07/15/2026 Visit #: 6"
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Complex tear of medial meniscus, right knee",
+     "value": "s/p partial meniscectomy",
+     "date": "2026-07-15",
+     "negative": false,
+     "quote": "Complex tear of medial meniscus, right knee, s/p partial meniscectomy"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Pain score",
+     "value": "3/10 after yesterday's walk, 1/10 at rest",
+     "date": "2026-07-15",
+     "negative": false,
+     "quote": "Pain 3/10 after yesterday's walk, 1/10 at rest"
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "Swelling",
+     "value": "only after long days",
+     "date": "2026-07-15",
+     "negative": false,
+     "quote": "Swelling only after long days"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "AROM R knee",
+     "value": "extension 0 deg, flexion 122 deg",
+     "date": "2026-07-15",
+     "negative": false,
+     "quote": "AROM R knee: extension 0 deg, flexion 122 deg"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Quad lag",
+     "value": "resolved",
+     "date": "2026-07-15",
+     "negative": true,
+     "quote": "Quad lag resolved"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Effusion",
+     "value": "trace",
+     "date": "2026-07-15",
+     "negative": false,
+     "quote": "Effusion trace"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Single-leg stance R",
+     "value": "15 seconds",
+     "date": "2026-07-15",
+     "negative": false,
+     "quote": "SLS R 15 seconds"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Step-down",
+     "value": "15 cm box with mild valgus",
+     "date": "2026-07-15",
+     "negative": false,
+     "quote": "Step-down 15 cm box with mild valgus"
+    },
+    {
+     "page": 12,
+     "type": "procedure",
+     "name": "Therapeutic exercise",
+     "value": "25 min: stationary bike 8 min full revolutions, mini squats 3x15, leg press 2x15 at 45 lb, bridges 3x12, SLR 3x15",
+     "date": "2026-07-15",
+     "negative": false,
+     "quote": "97110 Therapeutic exercise 25 min"
+    },
+    {
+     "page": 12,
+     "type": "procedure",
+     "name": "Neuromuscular re-education",
+     "value": "15 min: single-leg balance on foam, lateral step-ups, step-downs with mirror feedback",
+     "date": "2026-07-15",
+     "negative": false,
+     "quote": "97112 Neuromuscular re-education 15 min"
+    },
+    {
+     "page": 12,
+     "type": "procedure",
+     "name": "Gait training",
+     "value": "8 min: reciprocal stairs with rail",
+     "date": "2026-07-15",
+     "negative": false,
+     "quote": "97116 Gait training 8 min"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Continue therapy",
+     "value": "Continue 2x/week. Add lateral band walks and standing endurance (20 to 30 min). Recheck LEFS at discharge.",
+     "date": "2026-07-15",
+     "negative": false,
+     "quote": "Continue 2x/week. Add lateral band walks"
+    },
+    {
+     "page": 13,
+     "type": "encounter",
+     "name": "Physical therapy discharge",
+     "value": "Total visits: 15",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "Total visits: 15, from initial evaluation through today"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Complex tear of medial meniscus, right knee",
+     "value": "s/p arthroscopic partial medial meniscectomy",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "Complex tear of medial meniscus, right knee, s/p arthroscopic partial medial meniscectomy"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Pain score",
+     "value": "1/10",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "Pain 1/10, occasional ache after standing over 6 hours"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Catching",
+     "value": null,
+     "date": "2026-08-26",
+     "negative": true,
+     "quote": "No catching or giving way"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Giving way",
+     "value": null,
+     "date": "2026-08-26",
+     "negative": true,
+     "quote": "No catching or giving way"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Occasional ache",
+     "value": "after standing over 6 hours or kneeling",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "occasional ache after standing over 6 hours or kneeling"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "AROM R knee",
+     "value": "extension 0 deg (-5), flexion 133 deg (105)",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "AROM R knee: extension 0 deg (-5), flexion 133 deg (105)"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Strength R quad",
+     "value": "5-/5 (4-/5)",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "R quad 5-/5 (4-/5)"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Strength hamstrings",
+     "value": "5/5 (4/5)",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "hamstrings 5/5 (4/5)"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Strength hip abduction",
+     "value": "5-/5 (4/5)",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "hip abduction 5-/5 (4/5)"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Single-leg stance R",
+     "value": "28 seconds (6)",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "Single-leg stance R: 28 seconds (6)"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Step-down",
+     "value": "20 cm: good control, minimal valgus",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "Step-down 20 cm: good control, minimal valgus"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Effusion",
+     "value": "none (1+)",
+     "date": "2026-08-26",
+     "negative": true,
+     "quote": "Effusion: none (1+)"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "LEFS",
+     "value": "68/80 (31/80)",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "Lower Extremity Functional Scale (LEFS): 68/80 (31/80)"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Goal: Full extension",
+     "value": "met",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "Full extension: met"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Goal: Flexion 130 deg",
+     "value": "met",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "Flexion 130 deg: met"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Goal: LEFS 65/80 or better",
+     "value": "met",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "LEFS 65/80 or better: met"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Goal: Pain 2/10 or less",
+     "value": "met",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "Pain 2/10 or less: met"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Goal: Reciprocal stairs",
+     "value": "met",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "Reciprocal stairs: met"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Goal: Stand 8 hours",
+     "value": "partially met, tolerates 6 hours",
+     "date": "2026-08-26",
+     "negative": false,
+     "topic": "standing",
+     "quote": "Stand 8 hours: partially met, tolerates 6 hours"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Discharge from skilled PT",
+     "value": "to independent home exercise program",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "Discharged from skilled PT to independent home exercise program"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Return to work recommendation",
+     "value": "gradual return to work; standing tolerance limitation reported to Dr. Abara for work status decision",
+     "date": "2026-08-26",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Recommend gradual return to work; standing tolerance limitation reported to Dr. Abara"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Re-evaluation",
+     "value": "may return with a new referral if symptoms recur",
+     "date": "2026-08-26",
+     "negative": false,
+     "quote": "Patient may return for re-evaluation with a new referral if symptoms recur"
+    }
+   ]
+  }
+ },
+ "summaries": {
+  "personal_injury": {
+   "overview": [
+    {
+     "text": "Records cover care from April 17, 2026 through August 26, 2026, spanning urgent care, orthopedic consultation, MRI, arthroscopic surgery, and physical therapy for a right knee injury sustained in a fall at a grocery store.",
+     "facts": [
+      "F3",
+      "F47",
+      "F251"
+     ]
+    },
+    {
+     "text": "The patient was 54 years old with a history of hypertension and hypothyroidism, and she denied any prior right knee injury or surgery.",
+     "facts": [
+      "F9",
+      "F10",
+      "F8",
+      "F53"
+     ]
+    },
+    {
+     "text": "On April 17, 2026, she presented to urgent care reporting right medial knee pain rated 7/10 after slipping on spilled liquid at Bramble Hill Grocers; examination showed mild effusion, medial joint line tenderness, flexion limited to 95 degrees by pain, and a valgus stress test positive for pain without laxity.",
+     "facts": [
+      "F3",
+      "F4",
+      "F17",
+      "F18",
+      "F21",
+      "F22"
+     ]
+    },
+    {
+     "text": "At orthopedic follow-up one week later, she gave a different account of the incident, reporting she tripped over a pallet left in the aisle near the dairy section; she was diagnosed with a suspected medial meniscus tear and grade 1 MCL sprain, and MRI on May 1, 2026 confirmed a complex tear of the posterior horn of the medial meniscus with a grade 1 MCL sprain.",
+     "facts": [
+      "F47",
+      "F65",
+      "F66",
+      "F76",
+      "F79",
+      "F86",
+      "F87"
+     ]
+    },
+    {
+     "text": "On June 12, 2026, she underwent right knee arthroscopic partial medial meniscectomy with removal of approximately 30 percent of the posterior horn, followed by 15 visits of physical therapy from June 29 through August 26, 2026.",
+     "facts": [
+      "F111",
+      "F116",
+      "F228"
+     ]
+    },
+    {
+     "text": "At discharge from physical therapy, pain was 1/10 with no catching or giving way, LEFS was 68/80 (31/80), and all goals were met except standing 8 hours, which was partially met at a tolerance of 6 hours; a gradual return to work was recommended with standing tolerance limitations reported to the surgeon for a work status decision.",
+     "facts": [
+      "F230",
+      "F231",
+      "F232",
+      "F241",
+      "F247",
+      "F249"
+     ]
+    }
+   ],
+   "rows": [
+    {
+     "row": "E1",
+     "sentences": [
+      {
+       "text": "Patient reports she slipped on spilled liquid on the floor near the dairy cooler at Bramble Hill Grocers, with her right foot going out to the side and landing on her right knee with the knee bent and twisted; she denies any head strike, loss of consciousness, or other injuries, and denies prior right knee injury or surgery. See conflict C6.",
+       "facts": [
+        "F3",
+        "F5",
+        "F6",
+        "F7",
+        "F8"
+       ]
+      },
+      {
+       "text": "Right medial knee pain is 7/10, sharp with twisting, with swelling within 1 hour; examination shows mild effusion, tenderness over the medial joint line, no patellar or fibular head tenderness, flexion to 95 deg limited by pain, valgus stress with pain without laxity, Lachman negative, and ability to bear weight and take 4 steps with a limp. PMH includes hypertension and hypothyroidism; current medications are lisinopril 10 mg daily and levothyroxine 75 mcg daily; allergy to sulfa (rash).",
+       "facts": [
+        "F4",
+        "F17",
+        "F18",
+        "F19",
+        "F20",
+        "F21",
+        "F22",
+        "F23",
+        "F24",
+        "F9",
+        "F10",
+        "F11",
+        "F12",
+        "F13"
+       ]
+      },
+      {
+       "text": "Diagnoses are right knee sprain with suspected medial meniscus or MCL injury and fall on wet floor; Ottawa knee rule is negative and x-rays were not needed. Treatment includes a fitted knee immobilizer for comfort, fitted crutches with gait training, weight bearing as tolerated, RICE, and ibuprofen 600 mg PO q8h with food PRN started. Orthopedic follow-up with Kestrel Orthopaedic Associates was arranged within 1 week, and she was taken off work for 3 days.",
+       "facts": [
+        "F26",
+        "F38",
+        "F27",
+        "F28",
+        "F29",
+        "F30",
+        "F31",
+        "F39",
+        "F40",
+        "F33",
+        "F32",
+        "F41",
+        "F34",
+        "F43",
+        "F35",
+        "F37",
+        "F42",
+        "F44"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E2",
+     "sentences": [
+      {
+       "text": "Patient reports she tripped over a pallet left in the aisle near the dairy section at a grocery store, fell forward, and landed on the right knee, twisting it; she denies prior right knee problems. See conflict C6.",
+       "facts": [
+        "F47",
+        "F53"
+       ]
+      },
+      {
+       "text": "Right medial knee pain is 6/10 with swelling and a catching sensation when turning on the leg; she reports two episodes of the knee giving way on stairs and is walking with a limp. Examination shows antalgic gait, moderate effusion, medial joint line tenderness posteriorly, ROM 0 to 110 deg with pain at end flexion, McMurray positive medially with a palpable click, Thessaly positive at 20 deg, valgus stress at 30 deg with pain and grade 1 opening with firm endpoint, Lachman 1A, and posterior drawer negative.",
+       "facts": [
+        "F48",
+        "F49",
+        "F50",
+        "F51",
+        "F52",
+        "F55",
+        "F56",
+        "F57",
+        "F58",
+        "F59",
+        "F60",
+        "F61",
+        "F62",
+        "F63"
+       ]
+      },
+      {
+       "text": "Diagnoses are suspected right knee medial meniscus tear with mechanical symptoms and grade 1 right knee MCL sprain. Plan includes MRI of the right knee without contrast to evaluate the meniscus, discontinuation of the immobilizer with a hinged knee brace for walking, home quad sets and straight leg raises, continuation of ibuprofen 600 mg TID with food, and return after MRI to review results and options. She is off work until re-evaluated.",
+       "facts": [
+        "F65",
+        "F66",
+        "F67",
+        "F68",
+        "F70",
+        "F69",
+        "F73",
+        "F72",
+        "F71"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E3",
+     "sentences": [
+      {
+       "text": "MRI of the right knee without contrast shows a complex tear of the posterior horn of the medial meniscus with a horizontal component extending to the inferior articular surface and an oblique flap component, with no displaced fragment in the intercondylar notch; the lateral meniscus, ACL, PCL, and LCL complex are intact.",
+       "facts": [
+        "F76",
+        "F77",
+        "F78",
+        "F80"
+       ]
+      },
+      {
+       "text": "The MRI also shows mild periligamentous edema about the proximal MCL consistent with grade 1 sprain, intact quadriceps and patellar tendons, mild partial-thickness chondral thinning of the medial femoral condyle weight-bearing surface, preserved patellofemoral cartilage, a small focus of bone marrow edema in the medial tibial plateau with no fracture, a small joint effusion, and a small Baker's cyst measuring 1.8 cm.",
+       "facts": [
+        "F79",
+        "F81",
+        "F82",
+        "F83",
+        "F84",
+        "F85"
+       ]
+      },
+      {
+       "text": "Diagnoses are complex tear of the posterior horn of the medial meniscus (right knee), grade 1 MCL sprain, mild medial femoral condyle chondral thinning and small medial tibial plateau bone bruise, and small joint effusion with small Baker's cyst.",
+       "facts": [
+        "F86",
+        "F87",
+        "F88",
+        "F89",
+        "F2",
+        "F75"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E4",
+     "sentences": [
+      {
+       "text": "The patient reports persistent catching and medial knee pain rated 6/10, worse on stairs and when pivoting, with swelling down somewhat in the hinged brace and one additional giving-way episode at home; she is not working.",
+       "facts": [
+        "F92",
+        "F93",
+        "F94",
+        "F95",
+        "F96"
+       ]
+      },
+      {
+       "text": "Examination shows a small effusion, medial joint line tenderness, ROM 0 to 115 deg, McMurray positive medially, valgus stress now painless at 30 deg and stable, and visible quad atrophy with the right thigh 1.5 cm smaller than the left at 10 cm above the patella.",
+       "facts": [
+        "F97",
+        "F98",
+        "F99",
+        "F100",
+        "F101",
+        "F102"
+       ]
+      },
+      {
+       "text": "Diagnoses are right knee complex medial meniscus tear with persistent mechanical symptoms and right knee grade 1 MCL sprain, healing. The patient elects arthroscopic partial medial meniscectomy; surgical consent and pre-operative instructions were reviewed and a surgery center packet was provided. Ibuprofen is to be held 7 days before surgery, and she is off work until cleared after surgery.",
+       "facts": [
+        "F103",
+        "F104",
+        "F105",
+        "F106",
+        "F107",
+        "F108"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E5",
+     "sentences": [
+      {
+       "text": "The patient underwent right knee arthroscopic partial medial meniscectomy (CPT 29881) under general anesthesia with LMA; diagnoses are complex tear of the posterior horn of the medial meniscus (right knee) and grade 2 chondromalacia of the medial femoral condyle. The operative record states the right knee medial meniscus tear resulted from a fall in April 2026.",
+       "facts": [
+        "F111",
+        "F112",
+        "F113",
+        "F114",
+        "F124",
+        "F140",
+        "F129",
+        "F130",
+        "F131"
+       ]
+      },
+      {
+       "text": "Diagnostic arthroscopy showed mild synovitis in the suprapatellar pouch with intact patellofemoral cartilage; the medial compartment showed a complex horizontal and flap tear of the posterior horn of the medial meniscus with grade 2 softening and fibrillation of the medial femoral condyle and no full-thickness loss. Approximately 30 percent of the posterior horn was resected to a stable rim. Cefazolin 2 g IV was given before incision and 20 mL of 0.25% bupivacaine with epinephrine was injected intra-articularly.",
+       "facts": [
+        "F117",
+        "F118",
+        "F116",
+        "F115",
+        "F121"
+       ]
+      },
+      {
+       "text": "Anesthesia medications included midazolam 2 mg IV, fentanyl 100 mcg IV, propofol 180 mg IV, lidocaine 2% 60 mg IV, cefazolin 2 g IV, dexamethasone 4 mg IV, ondansetron 4 mg IV, ketorolac 15 mg IV, and sevoflurane 2% in O2/air; there were no intraoperative events, estimated blood loss was minimal, and there were no complications. Postoperatively, pain was 2/10, oxycodone 5 mg PO was given once, there was no nausea, and the patient was discharged home with her spouse at 10:05. Plan includes weight bearing as tolerated with crutches and beginning physical therapy at 2 weeks.",
+       "facts": [
+        "F141",
+        "F142",
+        "F143",
+        "F144",
+        "F145",
+        "F146",
+        "F147",
+        "F148",
+        "F150",
+        "F157",
+        "F125",
+        "F126",
+        "F160",
+        "F161",
+        "F162",
+        "F163",
+        "F122",
+        "F123",
+        "F127",
+        "F158",
+        "F159",
+        "F135",
+        "F136",
+        "F137",
+        "F138",
+        "F139",
+        "F149"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E6",
+     "sentences": [
+      {
+       "text": "Twelve days post-op, pain is 4/10, mostly at night and after walking; oxycodone was stopped on post-op day 4, and the patient is using acetaminophen 1,000 mg TID and ice. There is no catching since surgery, no fever, calf pain, or wound drainage.",
+       "facts": [
+        "F165",
+        "F167",
+        "F168",
+        "F169",
+        "F170",
+        "F171",
+        "F172",
+        "F173"
+       ]
+      },
+      {
+       "text": "Examination shows portals clean, dry, well approximated with no erythema; sutures were removed with Steri-Strips applied; there is a small effusion, ROM 5 to 100 deg, quad set with 5 deg lag, and the calf is soft and non-tender with a negative Homans sign. Intra-operative diagnoses were a complex posterior horn medial meniscus tear and grade 2 chondromalacia of the medial femoral condyle, treated with partial meniscectomy to a stable rim.",
+       "facts": [
+        "F175",
+        "F176",
+        "F177",
+        "F178",
+        "F179",
+        "F180",
+        "F181",
+        "F183",
+        "F184",
+        "F185",
+        "F186",
+        "F166"
+       ]
+      },
+      {
+       "text": "Physical therapy at Stridewell Physical Therapy, 2x/week for 8 weeks, was started for ROM, quad strengthening, and gait; crutches are to be weaned as quad control allows, ibuprofen 600 mg TID with food was resumed, she is to remain off work with the work status form updated, and return is scheduled in 6 weeks.",
+       "facts": [
+        "F187",
+        "F188",
+        "F189",
+        "F190",
+        "F191"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E7",
+     "sentences": [
+      {
+       "text": "The patient reports injuring her right knee in a fall at a grocery store. See conflict C3. Current pain is 5/10 at rest after activity and 3/10 at best, with swelling at the end of the day; she walks with a single-point cane outdoors and no device indoors, has difficulty with stairs using a step-to pattern, and difficulty getting up from low chairs. She is unable to work yet; her job requires standing 8 hours and lifting 30 lb trays.",
+       "facts": [
+        "F45",
+        "F193",
+        "F194",
+        "F195",
+        "F196",
+        "F197",
+        "F198",
+        "F199"
+       ]
+      },
+      {
+       "text": "Examination shows healed portals, mild effusion with stroke test 1+, AROM right knee extension -5 deg and flexion 105 deg (left knee 0 to 135 deg), right quad strength 4-/5 with 5 deg extensor lag, hamstrings 4/5, hip abduction 4/5, antalgic gait with reduced right stance time and decreased knee flexion in swing, single-leg stance right 6 seconds and left 25 seconds, and LEFS 31/80.",
+       "facts": [
+        "F200",
+        "F201",
+        "F202",
+        "F203",
+        "F204",
+        "F205",
+        "F206",
+        "F207",
+        "F208",
+        "F209",
+        "F210",
+        "F211"
+       ]
+      },
+      {
+       "text": "Diagnosis is complex tear of the medial meniscus, right knee, subsequent encounter. Plan is physical therapy 2x/week for 8 weeks including quad sets, SLR, NMES to quad, stationary bike for ROM, closed chain strengthening, balance training, gait training, effusion control, and a home exercise program; goals are full extension, flexion 130 deg, LEFS 65/80 or better, pain 2/10 or less, reciprocal stairs, and standing 8 hours.",
+       "facts": [
+        "F192",
+        "F212",
+        "F213",
+        "F214"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E8",
+     "sentences": [
+      {
+       "text": "At physical therapy visit #6, pain is 3/10 after yesterday's walk and 1/10 at rest, with swelling only after long days; AROM right knee is extension 0 deg and flexion 122 deg, quad lag has resolved, effusion is trace, single-leg stance right is 15 seconds, and step-down on a 15 cm box shows mild valgus.",
+       "facts": [
+        "F215",
+        "F217",
+        "F218",
+        "F219",
+        "F220",
+        "F221",
+        "F222",
+        "F223",
+        "F216"
+       ]
+      },
+      {
+       "text": "Treatment included 25 min therapeutic exercise (stationary bike 8 min full revolutions, mini squats 3x15, leg press 2x15 at 45 lb, bridges 3x12, SLR 3x15), 15 min neuromuscular re-education (single-leg balance on foam, lateral step-ups, step-downs with mirror feedback), and 8 min gait training (reciprocal stairs with rail). Plan is to continue therapy 2x/week with addition of lateral band walks and standing endurance 20 to 30 min, and to recheck LEFS at discharge.",
+       "facts": [
+        "F224",
+        "F225",
+        "F226",
+        "F227"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E9",
+     "sentences": [
+      {
+       "text": "After 15 total physical therapy visits, pain is 1/10 with occasional ache after standing over 6 hours or kneeling, and there is no catching or giving way; AROM right knee is extension 0 deg and flexion 133 deg, right quad strength is 5-/5, hip abduction is 5-/5, single-leg stance right is 28 seconds, step-down at 20 cm shows good control with minimal valgus, and effusion is none. LEFS is 68/80 (31/80).",
+       "facts": [
+        "F228",
+        "F230",
+        "F231",
+        "F232",
+        "F233",
+        "F234",
+        "F235",
+        "F237",
+        "F238",
+        "F239",
+        "F240",
+        "F241",
+        "F229"
+       ]
+      },
+      {
+       "text": "All therapy goals were met (full extension, flexion 130 deg, LEFS 65/80 or better, pain 2/10 or less, reciprocal stairs) except standing 8 hours, which was partially met at a tolerance of 6 hours. The patient was discharged from skilled physical therapy to an independent home exercise program, with a recommendation for gradual return to work and standing tolerance limitations reported to Dr. Abara for a work status decision; she may return for re-evaluation with a new referral if symptoms recur.",
+       "facts": [
+        "F242",
+        "F243",
+        "F244",
+        "F245",
+        "F246",
+        "F247",
+        "F248",
+        "F249",
+        "F250"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E10",
+     "sentences": [
+      {
+       "text": "The Work/Duty Status Report lists the diagnosis as right knee complex medial meniscus tear, status post right knee arthroscopic partial medial meniscectomy, with the patient off work until cleared by the physician.",
+       "facts": [
+        "F254",
+        "F255"
+       ]
+      },
+      {
+       "text": "Restrictions include no squatting, kneeling, or crawling; no climbing ladders or step stools; no lifting over 15 lb from the floor; must be allowed to sit 10 minutes every hour; and no standing on wet or uneven floors. The treatment plan is post-operative physical therapy 2x/week, with re-evaluation at the next post-operative visit to decide on modified duty.",
+       "facts": [
+        "F256",
+        "F257",
+        "F258",
+        "F259",
+        "F260",
+        "F261",
+        "F262"
+       ]
+      }
+     ]
+    }
+   ],
+   "disagreements": [
+    {
+     "facts": [
+      "F3",
+      "F47"
+     ],
+     "about": "how",
+     "text": "slipped on spilled liquid vs tripped over a pallet"
+    }
+   ]
+  }
+ }
+}

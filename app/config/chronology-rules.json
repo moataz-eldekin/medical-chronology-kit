@@ -1,0 +1,111 @@
+{
+  "_about": "Plain-code rules for the chronology. Edit them here; no model reads this file except the purpose's reader and focus and the row and overview rules, which go into the M1 prompt.",
+  "gapDays": 60,
+  "_gapDays": "Two rows of the chronology after the key date more than this many days apart are flagged as a gap in care.",
+  "doseWindowDays": 120,
+  "_doseWindowDays": "A medicine listed with a different dose within this many days, with no documented change, is flagged as a conflict.",
+  "stableFindings": [
+    {
+      "name": "blood type",
+      "match": "\\b(blood type|ABO)\\b"
+    }
+  ],
+  "_stableFindings": "Findings that should not change between documents. Two different values are flagged as a conflict (the reviewer decides which is right; the app never picks one).",
+  "rowRule": "For each row: what happened at that visit, study, procedure, call or fill, in 1 to 3 short sentences: the complaint and how bad (pain score), the key findings or result, the diagnosis, and the treatment, medicine changes, work status and plan. Copy numbers exactly. Leave out routine normal findings and vital signs unless they matter to the claim.",
+  "maxRowSentences": 3,
+  "overviewRule": "The case in 3 to 6 sentences: what the records cover (first and last date), the history before the key date, what happened on the key date, the course of care after it, and the status at the last record.",
+  "maxOverviewSentences": 6,
+  "purposes": {
+    "personal_injury": {
+      "label": "Personal injury",
+      "keyDate": "Date of incident",
+      "reader": "a personal injury attorney, paralegal or claims adjuster",
+      "focus": "the incident and how it was described, complaints and findings by body part, prior history of the same body parts, treatment and gaps in it, pain scores, work status",
+      "required": [
+        "diagnosis",
+        "procedure",
+        "imaging",
+        "function",
+        "medication_change",
+        "abnormal_lab"
+      ],
+      "keyDateIsIncident": true
+    },
+    "workers_comp": {
+      "label": "Workers' compensation",
+      "keyDate": "Date of injury",
+      "reader": "a workers' compensation adjuster, attorney or nurse case manager",
+      "focus": "how the injury happened at work, work status and restrictions over time, treatment, prior history of the same body part, maximum medical improvement and impairment rating",
+      "required": [
+        "diagnosis",
+        "procedure",
+        "imaging",
+        "function",
+        "medication_change",
+        "abnormal_lab"
+      ],
+      "keyDateIsIncident": true
+    },
+    "disability": {
+      "label": "Disability claim",
+      "keyDate": "Date last worked",
+      "reader": "a disability claims examiner or attorney",
+      "focus": "symptoms, functional limits and restrictions over time (sitting, standing, lifting), what each clinician says the patient can and cannot do, treatment, and history before the date last worked",
+      "required": [
+        "diagnosis",
+        "procedure",
+        "imaging",
+        "function",
+        "medication_change",
+        "abnormal_lab"
+      ],
+      "keyDateIsIncident": false
+    },
+    "malpractice": {
+      "label": "Medical malpractice",
+      "keyDate": "Date of the care in question",
+      "reader": "a medical malpractice attorney or reviewing physician",
+      "focus": "times, who saw the patient, what was found and ordered, what was and was not done, results and when they came back, and the outcome",
+      "required": [
+        "diagnosis",
+        "procedure",
+        "imaging",
+        "function",
+        "medication_change",
+        "abnormal_lab",
+        "encounter"
+      ],
+      "keyDateIsIncident": false
+    },
+    "elder_care": {
+      "label": "Elder care or nursing home",
+      "keyDate": "Date the injury was found",
+      "reader": "an attorney, ombudsman or investigator reviewing nursing home care",
+      "focus": "assessments and risk scores, when a problem was first documented, how it changed, what care was documented, transfers and outcome",
+      "required": [
+        "diagnosis",
+        "procedure",
+        "imaging",
+        "function",
+        "medication_change",
+        "abnormal_lab"
+      ],
+      "keyDateIsIncident": false
+    },
+    "life_insurance": {
+      "label": "Life insurance",
+      "keyDate": "Date of application",
+      "reader": "a life insurance claims examiner or underwriter",
+      "focus": "diagnoses, treatment, tobacco and substance use, and medicines documented before the application date, and the cause and date of death",
+      "required": [
+        "diagnosis",
+        "procedure",
+        "imaging",
+        "function",
+        "medication_change",
+        "abnormal_lab"
+      ],
+      "keyDateIsIncident": false
+    }
+  }
+}

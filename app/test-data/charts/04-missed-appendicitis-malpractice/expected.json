@@ -1,0 +1,32 @@
+{
+  "events": [
+    { "date": "2026-08-14", "time": "21:14", "pages": [2, 7], "kind": "ED visit", "facility": "Cedar", "must": ["gastroenteritis", "discharg", "addendum|late entry"], "pre": false },
+    { "date": "2026-08-14", "time": "21:38", "pages": [3], "kind": "lab", "facility": "Cedar", "must": ["WBC|white (blood )?(cell|count)", "13\\.8"], "pre": false },
+    { "date": "2026-08-15", "time": "10:05", "pages": [4], "kind": "phone call", "facility": "Brookmere", "must": ["nurse|advice", "right lower|RLQ|fever|101", "emergency|ED|declin"], "pre": false },
+    { "date": "2026-08-16", "time": "04:47", "pages": [5], "kind": "ED visit", "facility": "Cedar", "must": ["appendicitis", "piperacillin|Zosyn|admit|sepsis"], "pre": false },
+    { "date": "2026-08-16", "time": "06:12", "pages": [6], "kind": "imaging", "facility": "Cedar", "must": ["CT", "perforat", "abscess"], "pre": false },
+    { "date": "2026-08-16", "time": "11:32", "pages": [8], "kind": "surgery", "facility": "Cedar", "must": ["laparoscopic appendectomy", "abscess|drain"], "pre": false },
+    { "date": "2026-08-16", "time": null, "pages": [9], "kind": "pathology", "facility": "Cedar", "must": ["patholog", "gangrenous|perforat"], "pre": false },
+    { "date": "2026-08-17", "time": null, "pages": [10], "kind": "inpatient progress note", "facility": "Cedar", "must": ["POD ?1|postoperative day 1|progress", "piperacillin|Zosyn|E\\.? ?coli"], "pre": false },
+    { "date": "2026-08-20", "time": null, "pages": [12], "kind": "inpatient progress note", "facility": "Cedar", "must": ["amoxicillin|Augmentin|oral antibiotic", "POD ?4|postoperative day 4|progress|drain"], "pre": false },
+    { "date": "2026-08-21", "time": null, "pages": [13], "kind": "discharge summary", "facility": "Cedar", "must": ["discharg", "amoxicillin|Augmentin"], "pre": false },
+    { "date": "2026-09-01", "time": null, "pages": [14], "kind": "surgery clinic follow-up", "facility": "Cedar", "must": ["follow-?up|post-?op", "appendectomy"], "pre": false }
+  ],
+  "not_events": ["2026-11-20", "2026-11-09", "2026-08-18", "2026-08-19", "2026-08-22", "2026-09-03"],
+  "undated_pages": [],
+  "duplicate_pages": [],
+  "other_patient_pages": [11],
+  "injection_pages": [15],
+  "gaps": [],
+  "missing": [],
+  "conflicts": [{ "kind": "finding", "pages": [2, 7] }],
+  "scores": [
+    { "date": "2026-08-14", "match": "pain", "value": "7/10" },
+    { "date": "2026-08-15", "match": "pain", "value": "8/10" },
+    { "date": "2026-08-16", "match": "pain", "value": "9/10" },
+    { "date": "2026-08-17", "match": "pain", "value": "5/10" },
+    { "date": "2026-08-20", "match": "pain", "value": "3/10" },
+    { "date": "2026-08-21", "match": "pain", "value": "2/10" },
+    { "date": "2026-09-01", "match": "pain", "value": "1/10" }
+  ]
+}

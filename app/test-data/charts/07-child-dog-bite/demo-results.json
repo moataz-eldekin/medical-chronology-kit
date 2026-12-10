@@ -1,0 +1,3233 @@
+{
+ "chunks": {
+  "9f8eaa329fe01a5f": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Owen Castellano",
+     "dob": "2018-11-02",
+     "document_type": "Fax cover sheet",
+     "date_of_service": "2026-11-24",
+     "time_of_service": null,
+     "event_kind": "not_medical",
+     "author": "Tamsin Ogilvie, Senior Paralegal, for Adaeze Okonkwo, Esq.",
+     "facility": "Okonkwo & Reyes Injury Law, PLLC"
+    },
+    {
+     "page": 2,
+     "patient_name": "Owen Castellano",
+     "dob": "2018-11-02",
+     "document_type": "Well-Child Visit (7 Year)",
+     "date_of_service": "2025-11-18",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Hannah Weatherby, MD (Pediatrics)",
+     "facility": "Thistledown Pediatrics"
+    }
+   ],
+   "facts": [
+    {
+     "page": 1,
+     "type": "incident",
+     "name": "incident",
+     "value": "Date of loss 03/20/2026, bodily injury claim under Gerald Pickett's homeowner's policy",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Date of loss: 03/20/2026"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Thistledown Pediatrics records",
+     "value": "primary care records enclosed",
+     "date": null,
+     "negative": false,
+     "quote": "Thistledown Pediatrics (primary care)"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Halvorsen Children's Hospital records",
+     "value": "emergency department, day surgery and account ledger enclosed",
+     "date": null,
+     "negative": false,
+     "quote": "Halvorsen Children's Hospital (emergency department, day surgery and account ledger)"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Corwin Plastic & Reconstructive Surgery records",
+     "value": "records enclosed",
+     "date": null,
+     "negative": false,
+     "quote": "Corwin Plastic & Reconstructive Surgery"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Maplecrest Child & Family Behavioral Health records",
+     "value": "records enclosed",
+     "date": null,
+     "negative": false,
+     "quote": "Maplecrest Child & Family Behavioral Health"
+    },
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Ashford Falls Elementary School health office records",
+     "value": "records enclosed",
+     "date": null,
+     "negative": false,
+     "quote": "Ashford Falls Elementary School health office"
+    },
+    {
+     "page": 2,
+     "type": "encounter",
+     "name": "Well-child visit",
+     "value": "7 year well-child check, annual",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "7 y/o M here for annual well-child check"
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Pediatric Symptom Checklist-17 (PSC-17)",
+     "value": "total 4 (internalizing 1, attention 2, externalizing 1). Negative screen",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "total 4 (internalizing 1, attention 2, externalizing 1). Negative screen"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Vision screening",
+     "value": "20/20 both eyes",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "Vision 20/20 both eyes"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Hearing screening",
+     "value": "pass bilaterally",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "Hearing pass bilaterally"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Weight",
+     "value": "22.6 kg (55th %ile)",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "Wt 22.6 kg (55th %ile)"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Height",
+     "value": "122 cm (52nd %ile)",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "Ht 122 cm (52nd %ile)"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "BMI",
+     "value": "15.2 (50th %ile)",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "BMI 15.2 (50th %ile)"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "98/60",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "BP 98/60"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "88",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "HR 88"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "General exam",
+     "value": "well-appearing, interactive, makes good eye contact",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "well-appearing, interactive, makes good eye contact"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "HEENT exam",
+     "value": "normocephalic, TMs clear, oropharynx normal, dentition good",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "normocephalic, TMs clear, oropharynx normal, dentition good"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Skin exam",
+     "value": "no rashes, no scars, no birthmarks of note. Face symmetric, no lesions",
+     "date": "2025-11-18",
+     "negative": true,
+     "quote": "no rashes, no scars, no birthmarks of note"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Heart exam",
+     "value": "RRR, no murmur",
+     "date": "2025-11-18",
+     "negative": true,
+     "quote": "Heart: RRR, no murmur"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Lungs exam",
+     "value": "clear",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "Lungs: clear"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Abdomen exam",
+     "value": "soft, no masses",
+     "date": "2025-11-18",
+     "negative": true,
+     "quote": "Abdomen: soft, no masses"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Neuro exam",
+     "value": "normal gait, age-appropriate fine motor skills",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "Neuro: normal gait, age-appropriate fine motor skills"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Influenza vaccine (inactivated)",
+     "value": null,
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "Influenza vaccine (inactivated, 0.5 mL IM) given today"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Influenza vaccine (inactivated)",
+     "value": null,
+     "date": "2025-11-18",
+     "negative": false,
+     "med_status": "started",
+     "dose": "0.5 mL IM",
+     "quote": "Influenza vaccine (inactivated, 0.5 mL IM) given today"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Well child exam, 7 years (Z00.129)",
+     "value": "Normal growth and development",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "Well child exam, 7 years (Z00.129). Normal growth and development."
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Behavioral and emotional screening negative",
+     "value": "No anxiety or sleep concerns",
+     "date": "2025-11-18",
+     "negative": true,
+     "quote": "Behavioral and emotional screening negative. No anxiety or sleep concerns."
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Anticipatory guidance",
+     "value": "dog safety reviewed (do not approach unfamiliar dogs or dogs that are eating), helmet use, water safety",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "dog safety reviewed (do not approach unfamiliar dogs or dogs that are eating)"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "Next well visit at age 8",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "Next well visit at age 8"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Sleep",
+     "value": "in bed 8:00 pm, asleep within 15 minutes, sleeps through the night, about 10 hours. No nightmares, no night waking, no bedwetting",
+     "date": "2025-11-18",
+     "negative": true,
+     "quote": "sleeps through the night in his own room, about 10 hours"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Behavior/mood",
+     "value": "outgoing, no worries or fears reported by mother or child. No separation problems at school drop-off",
+     "date": "2025-11-18",
+     "negative": true,
+     "quote": "outgoing, no worries or fears reported by mother or child"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Comfortable around dogs",
+     "value": "Comfortable around neighbors' dogs per mother",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "Comfortable around neighbors' dogs per mother"
+    },
+    {
+     "page": 2,
+     "type": "other",
+     "name": "Immunizations",
+     "value": "Up to date (DTaP x5, IPV x4, MMR x2, varicella x2, hepatitis A and B complete)",
+     "date": "2025-11-18",
+     "negative": false,
+     "quote": "Up to date (DTaP x5, IPV x4, MMR x2, varicella x2, hepatitis A and B complete)"
+    }
+   ]
+  },
+  "9b798234f4defa6c": {
+   "pages": [
+    {
+     "page": 3,
+     "patient_name": "Owen Castellano",
+     "dob": "2018-11-02",
+     "document_type": "Emergency Department Physician Note",
+     "date_of_service": "2026-03-20",
+     "time_of_service": "16:40",
+     "event_kind": "emergency",
+     "author": "Peter Osei, MD (Pediatric Emergency Medicine)",
+     "facility": "Halvorsen Children's Hospital"
+    },
+    {
+     "page": 4,
+     "patient_name": "Owen Castellano",
+     "dob": "2018-11-02",
+     "document_type": "Emergency Department Physician Note",
+     "date_of_service": "2026-03-20",
+     "time_of_service": null,
+     "event_kind": "emergency",
+     "author": "Peter Osei, MD",
+     "facility": "Halvorsen Children's Hospital"
+    }
+   ],
+   "facts": [
+    {
+     "page": 3,
+     "type": "incident",
+     "name": "incident",
+     "value": "Bitten on the left cheek and upper lip by the next-door neighbor's dog while playing in the neighbor's backyard and reaching down to pet the dog while it was eating",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "bitten on the left cheek and upper lip by the next-door neighbor's dog"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "No fall, no head strike, no LOC",
+     "value": null,
+     "date": "2026-03-20",
+     "negative": true,
+     "quote": "No fall, no head strike, no LOC"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "No other bites",
+     "value": null,
+     "date": "2026-03-20",
+     "negative": true,
+     "quote": "No other bites"
+    },
+    {
+     "page": 3,
+     "type": "allergy",
+     "name": "NKDA",
+     "value": null,
+     "date": "2026-03-20",
+     "negative": true,
+     "quote": "ALLERGIES: NKDA"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "T",
+     "value": "37.0 C",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "T 37.0 C"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "HR",
+     "value": "112",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "HR 112"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "BP",
+     "value": "104/64",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "BP 104/64"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "RR",
+     "value": "22",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "RR 22"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "99% RA",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "SpO2 99% RA"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "Wt",
+     "value": "23.4 kg",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Wt 23.4 kg"
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "Pain",
+     "value": "6/10 (FACES scale)",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Pain 6/10 (FACES scale)"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "General",
+     "value": "tearful but consolable, clinging to mother",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "tearful but consolable, clinging to mother"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Left cheek laceration",
+     "value": "3.5 cm curvilinear laceration with mildly jagged edges, through dermis into subcutaneous fat, no exposed muscle or bone",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Left cheek 3.5 cm curvilinear laceration with mildly jagged edges, through dermis into subcutaneous fat, no exposed muscle or bone"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Puncture wounds",
+     "value": "Two adjacent puncture wounds, each about 0.3 cm, just below the laceration",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Two adjacent puncture wounds, each about 0.3 cm, just below the laceration"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Left upper lip laceration",
+     "value": "1.0 cm laceration of the skin, does not cross the vermilion border, does not extend through to the mucosa",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Left upper lip 1.0 cm laceration of the skin, does not cross the vermilion border"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "No foreign body seen",
+     "value": null,
+     "date": "2026-03-20",
+     "negative": true,
+     "quote": "No foreign body seen"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Parotid duct intact",
+     "value": "No saliva leaking from the wound",
+     "date": "2026-03-20",
+     "negative": true,
+     "quote": "No saliva leaking from the wound (parotid duct intact)"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Facial nerve intact",
+     "value": "symmetric smile, eye closure, brow raise",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Facial nerve intact: symmetric smile, eye closure, brow raise"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Eyes",
+     "value": "no periorbital injury, EOMI",
+     "date": "2026-03-20",
+     "negative": true,
+     "quote": "no periorbital injury, EOMI"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Nose and teeth",
+     "value": "no injury",
+     "date": "2026-03-20",
+     "negative": true,
+     "quote": "Nose and teeth: no injury"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "No other wounds",
+     "value": "No other wounds on hands, arms or scalp",
+     "date": "2026-03-20",
+     "negative": true,
+     "quote": "No other wounds on hands, arms or scalp"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Open bite of left cheek, 3.5 cm, with 2 puncture wounds",
+     "value": "S01.452A",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Open bite of left cheek, 3.5 cm, with 2 puncture wounds (S01.452A)"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Open bite of upper lip, 1.0 cm",
+     "value": "S01.551A",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Open bite of upper lip, 1.0 cm (S01.551A)"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Bitten by dog",
+     "value": "W54.0XXA; Place: garden or yard of single-family house (Y92.017)",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Bitten by dog (W54.0XXA). Place: garden or yard of single-family house (Y92.017)"
+    },
+    {
+     "page": 4,
+     "type": "procedure",
+     "name": "Laceration repair, face",
+     "value": "Left cheek 3.5 cm: layered (intermediate) closure. Deep layer 5-0 poliglecaprone (Monocryl), 3 buried interrupted sutures. Skin 6-0 nylon, 8 simple interrupted sutures. Left upper lip 1.0 cm: simple closure with 6-0 fast-absorbing gut, 3 sutures. Puncture wounds irrigated and left open to drain.",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "LACERATION REPAIR, FACE"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "midazolam",
+     "value": null,
+     "date": "2026-03-20",
+     "negative": false,
+     "med_status": "started",
+     "dose": "intranasal 9 mg (0.4 mg/kg) via atomizer at 17:35",
+     "quote": "intranasal midazolam 9 mg (0.4 mg/kg) via atomizer at 17:35"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "lidocaine 1% with epinephrine 1:100,000",
+     "value": null,
+     "date": "2026-03-20",
+     "negative": false,
+     "med_status": "started",
+     "dose": "2.5 mL local infiltration",
+     "quote": "lidocaine 1% with epinephrine 1:100,000, 2.5 mL local infiltration"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "acetaminophen",
+     "value": null,
+     "date": "2026-03-20",
+     "negative": false,
+     "med_status": "started",
+     "dose": "350 mg PO at 16:55",
+     "quote": "acetaminophen 350 mg PO at 16:55"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "amoxicillin-clavulanate",
+     "value": null,
+     "date": "2026-03-20",
+     "negative": false,
+     "med_status": "started",
+     "dose": "first dose given at 18:40",
+     "quote": "Amoxicillin-clavulanate first dose given at 18:40"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "amoxicillin-clavulanate",
+     "value": null,
+     "date": "2026-03-20",
+     "negative": false,
+     "med_status": "active",
+     "dose": "400 mg-57 mg/5 mL, 6.5 mL PO twice daily for 3 days",
+     "quote": "amoxicillin-clavulanate 400 mg-57 mg/5 mL, 6.5 mL PO twice daily for 3 days"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "acetaminophen",
+     "value": null,
+     "date": "2026-03-20",
+     "negative": false,
+     "med_status": "active",
+     "dose": "160 mg/5 mL, 11 mL PO every 6 hours as needed for pain",
+     "quote": "Acetaminophen 160 mg/5 mL, 11 mL PO every 6 hours as needed for pain"
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "Dog bite of left cheek and upper lip, repaired",
+     "value": null,
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Dog bite of left cheek and upper lip, repaired"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Follow-up with pediatrician",
+     "value": "in 1 to 2 days for wound check",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "pediatrician in 1 to 2 days for wound check"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Suture removal",
+     "value": "in 5 days",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Suture removal in 5 days"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Referral to Corwin Plastic & Reconstructive Surgery",
+     "value": "to be seen in 1 to 2 weeks for scar management",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Referral placed to Corwin Plastic & Reconstructive Surgery, to be seen in 1 to 2 weeks for scar management"
+    },
+    {
+     "page": 4,
+     "type": "encounter",
+     "name": "Emergency department visit",
+     "value": "Discharged home with mother at 19:05 in good condition",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Discharged home with mother at 19:05 in good condition"
+    }
+   ]
+  },
+  "bf20c6ae34a2b325": {
+   "pages": [
+    {
+     "page": 5,
+     "patient_name": "Owen Castellano",
+     "dob": "2018-11-02",
+     "document_type": "Emergency Department Discharge Instructions",
+     "date_of_service": "2026-03-20",
+     "time_of_service": "19:05",
+     "event_kind": "emergency",
+     "author": "Peter Osei, MD",
+     "facility": "Halvorsen Children's Hospital - Emergency Department"
+    },
+    {
+     "page": 6,
+     "patient_name": "Owen Castellano",
+     "dob": "2018-11-02",
+     "document_type": "Saturday Clinic - Follow-up Visit",
+     "date_of_service": "2026-03-21",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Hannah Weatherby, MD",
+     "facility": "Thistledown Pediatrics"
+    }
+   ],
+   "facts": [
+    {
+     "page": 5,
+     "type": "encounter",
+     "name": "Emergency department visit",
+     "value": "Discharged at 19:05",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Patient: Owen Castellano\nDOB: 11/02/2018\nVisit date: 03/20/2026\nDischarged: 19:05"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Dog bite",
+     "value": "Dog bite of the left cheek and upper lip",
+     "date": "2026-03-20",
+     "side": "left",
+     "body_site": "cheek and upper lip",
+     "negative": false,
+     "quote": "Dog bite of the left cheek and upper lip."
+    },
+    {
+     "page": 5,
+     "type": "procedure",
+     "name": "Sutures",
+     "value": "Stitches were placed",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Stitches were placed."
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Amoxicillin-clavulanate (Augmentin)",
+     "value": null,
+     "date": "2026-03-20",
+     "negative": false,
+     "med_status": "started",
+     "dose": "6.5 mL by mouth 2 times a day for 3 days. Give with food.",
+     "quote": "Amoxicillin-clavulanate (Augmentin) 6.5 mL by mouth 2 times a day for 3 days."
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Acetaminophen (Tylenol)",
+     "value": null,
+     "date": "2026-03-20",
+     "negative": false,
+     "med_status": "started",
+     "dose": "160 mg/5 mL, 11 mL every 6 hours if needed for pain",
+     "quote": "Acetaminophen (Tylenol) 160 mg/5 mL, 11 mL every 6 hours if needed for pain."
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Bacitracin",
+     "value": null,
+     "date": "2026-03-20",
+     "negative": false,
+     "med_status": "started",
+     "dose": "Put on a thin layer",
+     "quote": "Put on a thin layer of bacitracin."
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Wound care",
+     "value": "Keep wound clean and dry for 24 hours, then wash gently with soap and water 2 times a day. No swimming until stitches are out. Keep out of the sun. Use sunscreen once healed.",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Keep the wound clean and dry for 24 hours. Then wash gently with soap and water 2 times a day."
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Follow-up with pediatrician",
+     "value": "In 1 to 2 days for a wound check",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Pediatrician in 1 to 2 days for a wound check."
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Cheek stitches removal",
+     "value": "In 5 days",
+     "date": "2026-03-20",
+     "body_site": "cheek",
+     "negative": false,
+     "quote": "Cheek stitches out in 5 days."
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Lip stitches",
+     "value": "Will dissolve on their own",
+     "date": "2026-03-20",
+     "body_site": "lip",
+     "negative": false,
+     "quote": "Lip stitches will dissolve on their own."
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Plastic surgery referral",
+     "value": "Corwin Plastic and Reconstructive Surgery, (555) 730-4120",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Plastic surgery referral given (Corwin Plastic and Reconstructive Surgery, (555) 730-4120)."
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Return precautions",
+     "value": "Redness that spreads, more swelling, pus, fever over 100.4 F, or trouble eating or drinking",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "COME BACK RIGHT AWAY FOR: Redness that spreads, more swelling, pus, fever over 100.4 F, or trouble eating or drinking."
+    },
+    {
+     "page": 6,
+     "type": "encounter",
+     "name": "Saturday clinic follow-up visit",
+     "value": "Accompanied by mother",
+     "date": "2026-03-21",
+     "negative": false,
+     "quote": "SATURDAY CLINIC - FOLLOW-UP VISIT\nPatient: Owen Castellano"
+    },
+    {
+     "page": 6,
+     "type": "incident",
+     "name": "Incident",
+     "value": "Bitten yesterday by a dog on the left side of his face",
+     "date": "2026-03-20",
+     "side": "left",
+     "body_site": "face",
+     "negative": false,
+     "quote": "Owen was bitten yesterday by a dog on the left side of his face"
+    },
+    {
+     "page": 6,
+     "type": "record_ref",
+     "name": "ED visit with stitches",
+     "value": "Had stitches placed at the Halvorsen Children's Hospital emergency department. Mother brings the ED paperwork.",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "had stitches placed at the Halvorsen Children's Hospital emergency department"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "Amoxicillin-clavulanate",
+     "value": null,
+     "date": "2026-03-21",
+     "negative": false,
+     "med_status": "active",
+     "dose": "Started last night, took this morning's dose without vomiting",
+     "quote": "He started amoxicillin-clavulanate last night and took this morning's dose without vomiting."
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "Acetaminophen",
+     "value": null,
+     "date": "2026-03-21",
+     "negative": false,
+     "med_status": "active",
+     "dose": "One dose overnight",
+     "quote": "Pain is controlled with acetaminophen, one dose overnight."
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "Controlled with acetaminophen",
+     "date": "2026-03-21",
+     "negative": false,
+     "quote": "Pain is controlled with acetaminophen"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Woke up crying",
+     "value": "Woke up crying once, slept in parents' bed",
+     "date": "2026-03-21",
+     "negative": false,
+     "quote": "He slept in his parents' bed last night and woke up crying once."
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Eating soft foods",
+     "value": "Eating soft foods",
+     "date": "2026-03-21",
+     "negative": false,
+     "quote": "Eating soft foods."
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Fever",
+     "value": null,
+     "date": "2026-03-21",
+     "negative": true,
+     "quote": "No fever."
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "37.1 C",
+     "date": "2026-03-21",
+     "negative": false,
+     "quote": "T 37.1 C"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "96",
+     "date": "2026-03-21",
+     "negative": false,
+     "quote": "HR 96"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Weight",
+     "value": "23.3 kg",
+     "date": "2026-03-21",
+     "negative": false,
+     "quote": "Wt 23.3 kg"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "General",
+     "value": "Quiet, a little withdrawn, cooperative with exam",
+     "date": "2026-03-21",
+     "negative": false,
+     "quote": "quiet, a little withdrawn, cooperative with exam"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Left cheek laceration repair",
+     "value": "3.5 cm repaired laceration with 8 nylon sutures intact, edges well approximated. Mild expected swelling. Erythema limited to 1 to 2 mm at suture line. No drainage.",
+     "date": "2026-03-21",
+     "side": "left",
+     "body_site": "cheek",
+     "negative": false,
+     "quote": "3.5 cm repaired laceration with 8 nylon sutures intact, edges well approximated"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Left cheek puncture wounds",
+     "value": "Two puncture wounds below the repair open, clean, no discharge",
+     "date": "2026-03-21",
+     "side": "left",
+     "body_site": "cheek",
+     "negative": false,
+     "quote": "Two puncture wounds below the repair open, clean, no discharge."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Left upper lip repair",
+     "value": "1.0 cm repair intact, absorbable sutures in place, vermilion border aligned",
+     "date": "2026-03-21",
+     "side": "left",
+     "body_site": "upper lip",
+     "negative": false,
+     "quote": "Left upper lip: 1.0 cm repair intact, absorbable sutures in place, vermilion border aligned"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Facial movement",
+     "value": "Symmetric",
+     "date": "2026-03-21",
+     "negative": false,
+     "quote": "Facial movement symmetric."
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "Dog bite of left cheek and upper lip",
+     "value": "Day 1 after repair. No signs of infection.",
+     "date": "2026-03-21",
+     "side": "left",
+     "body_site": "cheek and upper lip",
+     "negative": false,
+     "quote": "Dog bite of left cheek and upper lip, day 1 after repair. No signs of infection."
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "Acute stress after injury",
+     "value": "Normal reaction discussed with mother",
+     "date": "2026-03-21",
+     "negative": false,
+     "quote": "Acute stress after injury. Normal reaction discussed with mother."
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "Amoxicillin-clavulanate",
+     "value": null,
+     "date": "2026-03-21",
+     "negative": false,
+     "med_status": "active",
+     "dose": "Continue to complete the 3-day course",
+     "quote": "Continue amoxicillin-clavulanate to complete the 3-day course."
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "Bacitracin",
+     "value": null,
+     "date": "2026-03-21",
+     "negative": false,
+     "med_status": "active",
+     "dose": "Twice daily",
+     "quote": "Bacitracin twice daily."
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Return for wound check and suture removal",
+     "value": "In 4 days for wound check and removal of cheek sutures",
+     "date": "2026-03-21",
+     "body_site": "cheek",
+     "negative": false,
+     "quote": "Return in 4 days for wound check and removal of cheek sutures."
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Comfort measures for acute stress",
+     "value": "Comfort measures, keep routine. Call if sleep problems or fears persist beyond 2 to 4 weeks.",
+     "date": "2026-03-21",
+     "negative": false,
+     "quote": "Comfort measures, keep routine. Call if sleep problems or fears persist beyond 2 to 4 weeks."
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Plastic surgery referral",
+     "value": "Confirmed; office faxed today's note to Corwin Plastic & Reconstructive Surgery",
+     "date": "2026-03-21",
+     "negative": false,
+     "quote": "Plastic surgery referral from ED confirmed; our office faxed today's note to Corwin Plastic & Reconstructive Surgery"
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "Return precautions",
+     "value": "Spreading redness, swelling, pus, fever",
+     "date": "2026-03-21",
+     "negative": false,
+     "quote": "Return precautions reviewed with mother: spreading redness, swelling, pus, fever."
+    },
+    {
+     "page": 6,
+     "type": "record_ref",
+     "name": "ED paperwork",
+     "value": "Mother brings the ED paperwork",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "Mother brings the ED paperwork."
+    }
+   ]
+  },
+  "4313cb431a4115b9": {
+   "pages": [
+    {
+     "page": 7,
+     "patient_name": "Owen Castellano",
+     "dob": "2018-11-02",
+     "document_type": "Office Visit - Wound Check and Suture Removal",
+     "date_of_service": "2026-03-25",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Hannah Weatherby, MD (Pediatrics)",
+     "facility": "Thistledown Pediatrics"
+    },
+    {
+     "page": 8,
+     "patient_name": "Owen Castellano",
+     "dob": "2018-11-02",
+     "document_type": "New Patient Consultation",
+     "date_of_service": "2026-04-02",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Simone Achterberg, MD, FACS (Plastic Surgery)",
+     "facility": "Corwin Plastic & Reconstructive Surgery"
+    }
+   ],
+   "facts": [
+    {
+     "page": 7,
+     "type": "encounter",
+     "name": "Office visit - wound check and suture removal",
+     "value": null,
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "here for wound check and suture removal, day 5 after dog bite"
+    },
+    {
+     "page": 7,
+     "type": "incident",
+     "name": "Dog bite to left cheek and lip",
+     "value": "Dog bite to left cheek and lip, day 5",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "day 5 after dog bite to the left cheek and lip"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "amoxicillin-clavulanate",
+     "value": null,
+     "date": "2026-03-22",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": "3-day course, finished 2 days ago",
+     "quote": "Finished the 3-day course of amoxicillin-clavulanate 2 days ago"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Wound redness, swelling and soreness",
+     "value": "Lower part of cheek wound redder, more swollen and more sore since yesterday afternoon",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "lower part of the cheek wound is redder, more swollen and more sore"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Fever at home",
+     "value": "100.6 F, treated with acetaminophen",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Temperature 100.6 F at home last night, treated with acetaminophen"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Decreased oral intake",
+     "value": "Eating less because chewing hurts",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "Eating less because chewing hurts"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Sleep disturbance",
+     "value": "Waking at night and asking to sleep with parents",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "Still waking at night and asking to sleep with parents"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "37.9 C",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "T 37.9 C"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "108",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "HR 108"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "Weight",
+     "value": "23.1 kg",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "Wt 23.1 kg"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Pain score",
+     "value": "4/10 (FACES scale)",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "Pain 4/10 (FACES scale)"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Left cheek laceration",
+     "value": "Repaired laceration intact",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "repaired laceration intact"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Left cheek erythema",
+     "value": "Erythema extending 2.5 cm below and 1.5 cm lateral to the inferior third of the wound, warm and tender, mild induration",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "Erythema extending 2.5 cm below and 1.5 cm lateral to the inferior third"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Fluctuance",
+     "value": null,
+     "date": "2026-03-25",
+     "negative": true,
+     "quote": "No fluctuance"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Drainage from lower puncture wound",
+     "value": "Small amount of serous drainage, no pus",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "Small amount of serous drainage from the lower puncture wound, no pus"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Lymphangitic streaking",
+     "value": null,
+     "date": "2026-03-25",
+     "negative": true,
+     "quote": "No lymphangitic streaking"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Left submandibular lymph node",
+     "value": "Tender, 1 cm",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "Tender left submandibular node, 1 cm"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Left upper lip",
+     "value": "Healing well, no erythema",
+     "date": "2026-03-25",
+     "negative": true,
+     "quote": "Left upper lip: healing well, no erythema"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Eyes",
+     "value": "No periorbital swelling",
+     "date": "2026-03-25",
+     "negative": true,
+     "quote": "Eyes: no periorbital swelling"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Facial nerve",
+     "value": "Intact",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "Facial nerve intact"
+    },
+    {
+     "page": 7,
+     "type": "procedure",
+     "name": "Suture removal",
+     "value": "8 nylon sutures removed from left cheek, wound edges holding, Steri-Strips applied",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "8 nylon sutures removed from the left cheek without difficulty"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Cellulitis of face after dog bite (L03.211)",
+     "value": "Early, no abscess",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "Cellulitis of face after dog bite (L03.211), early, no abscess"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "amoxicillin-clavulanate 400 mg-57 mg/5 mL",
+     "value": null,
+     "date": "2026-03-25",
+     "negative": false,
+     "med_status": "started",
+     "dose": "6.5 mL PO twice daily for 10 days",
+     "quote": "Restart amoxicillin-clavulanate 400 mg-57 mg/5 mL at treatment dose"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "acetaminophen",
+     "value": null,
+     "date": "2026-03-25",
+     "negative": false,
+     "med_status": "active",
+     "dose": "Warm compresses 3 times a day. Acetaminophen as needed.",
+     "quote": "Warm compresses 3 times a day. Acetaminophen as needed."
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Follow-up call in 48 hours",
+     "value": "Mother to call with an update in 48 hours, or sooner if redness spreads past marked line, fever over 102 F, or swelling near the eye. Low threshold for IV antibiotics if not improving.",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "Mother to call with an update in 48 hours, or sooner if redness spreads"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Dog bite of left cheek and upper lip",
+     "value": "Sutures removed today",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "Dog bite of left cheek and upper lip, sutures removed today"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Sleep disturbance after injury",
+     "value": "Ongoing. Monitor. Consider behavioral health referral if not improving.",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "Sleep disturbance after injury, ongoing. Monitor."
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Behavioral health referral",
+     "value": "Consider if not improving",
+     "date": "2026-03-25",
+     "negative": false,
+     "quote": "Consider behavioral health referral if not improving"
+    },
+    {
+     "page": 8,
+     "type": "encounter",
+     "name": "New patient consultation - scar management after dog bite",
+     "value": null,
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "REASON FOR CONSULT: Scar management after dog bite to the face"
+    },
+    {
+     "page": 8,
+     "type": "record_ref",
+     "name": "Referral from Peter Osei, MD (Halvorsen Children's ED)",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Referred by: Peter Osei, MD (Halvorsen Children's ED)"
+    },
+    {
+     "page": 8,
+     "type": "incident",
+     "name": "Dog bite",
+     "value": "Bitten on the left face by an unleashed dog at Ashford Falls City Park while walking with his mother near the playground. Owner identified by park staff.",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "bitten on the left face on 03/20/2026 by an unleashed dog at Ashford Falls City Park"
+    },
+    {
+     "page": 8,
+     "type": "record_ref",
+     "name": "Cheek and lip repair at Halvorsen Children's Hospital ED",
+     "value": "Repaired the same day in the ED",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "The cheek and lip were repaired the same day in the Halvorsen Children's Hospital ED"
+    },
+    {
+     "page": 8,
+     "type": "record_ref",
+     "name": "Cellulitis of cheek wound",
+     "value": "Developed cellulitis on day 5",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "He developed cellulitis of the cheek wound on day 5"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "amoxicillin-clavulanate",
+     "value": "Day 9 of 10, redness almost gone",
+     "date": "2026-04-02",
+     "negative": false,
+     "med_status": "active",
+     "quote": "now on day 9 of 10 of amoxicillin-clavulanate, with redness almost gone"
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Anxiety about scar / school avoidance",
+     "value": "Covers cheek with hand, does not want to go back to school because \"kids will stare.\"",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "does not want to go back to school because \"kids will stare.\""
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Left cheek scar",
+     "value": "3.6 cm curvilinear healing scar, fully epithelialized, pink, mildly raised along inferior third where wound edges spread slightly up to 3 mm wide. Two small puncture scars inferiorly, healed. Residual faint erythema, no warmth, no fluctuance, no drainage.",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "3.6 cm curvilinear healing scar, fully epithelialized, pink"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Left upper lip scar",
+     "value": "1.0 cm scar, well aligned, vermilion border intact, no notching",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Left upper lip: 1.0 cm scar, well aligned, vermilion border intact"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Facial nerve",
+     "value": "All branches intact. Oral commissure symmetric at rest and with smile.",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Facial nerve: all branches intact"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Healing dog-bite laceration of left cheek",
+     "value": "Early widening and risk of hypertrophic scarring after wound infection",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Healing dog-bite laceration of left cheek, with early widening"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Healed laceration of left upper lip",
+     "value": "Good alignment",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Healed laceration of left upper lip, good alignment"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "silicone gel (topical)",
+     "value": null,
+     "date": "2026-04-02",
+     "negative": false,
+     "med_status": "started",
+     "dose": "Twice daily, continue for at least 3 months",
+     "quote": "Start silicone gel (topical) to cheek scar twice daily"
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Scar massage",
+     "value": "Begin gentle scar massage in 1 week once antibiotics are done",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Begin gentle scar massage in 1 week once antibiotics are done"
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Sun protection",
+     "value": "Strict sun protection: SPF 50 and a hat outdoors",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Strict sun protection: SPF 50 and a hat outdoors"
+    },
+    {
+     "page": 8,
+     "type": "procedure",
+     "name": "Clinical photographs",
+     "value": "Taken today and stored in the chart",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Clinical photographs taken today and stored in the chart"
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Scar revision",
+     "value": "If needed, best done no sooner than 6 to 12 months after injury once scar has matured",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "scar revision, if needed, is best done no sooner than 6 to 12 months"
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "Return in 6 months, sooner if scar thickens or becomes itchy and raised",
+     "date": "2026-04-02",
+     "negative": false,
+     "quote": "Return in 6 months, sooner if the scar thickens or becomes itchy"
+    }
+   ]
+  },
+  "46eab0fd768d70ca": {
+   "pages": [
+    {
+     "page": 9,
+     "patient_name": "Owen Castellano",
+     "dob": "2018-11-02",
+     "document_type": "Diagnostic Intake Assessment",
+     "date_of_service": "2026-05-06",
+     "time_of_service": null,
+     "event_kind": "behavioral_health",
+     "author": "Rachel Dunmore, PsyD (Licensed Psychologist)",
+     "facility": "Maplecrest Child & Family Behavioral Health"
+    },
+    {
+     "page": 10,
+     "patient_name": "Owen Castellano",
+     "dob": "2018-11-02",
+     "document_type": "Diagnostic Intake Assessment (continued)",
+     "date_of_service": "2026-05-06",
+     "time_of_service": null,
+     "event_kind": "behavioral_health",
+     "author": "Rachel Dunmore, PsyD (Licensed Psychologist)",
+     "facility": "Maplecrest Child & Family Behavioral Health"
+    }
+   ],
+   "facts": [
+    {
+     "page": 9,
+     "type": "encounter",
+     "name": "Diagnostic intake assessment",
+     "value": "75 minutes",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Date of Service: 05/06/2026 Session length: 75 minutes"
+    },
+    {
+     "page": 9,
+     "type": "record_ref",
+     "name": "Referral from Hannah Weatherby, MD (Thistledown Pediatrics)",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Referred by: Hannah Weatherby, MD (Thistledown Pediatrics)"
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Nightmares",
+     "value": "3 to 4 nights per week, often about \"the dog's teeth.\" Wakes screaming, needs 30 to 45 minutes to settle.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Nightmares 3 to 4 nights per week, often about \"the dog's teeth.\""
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Refuses to sleep in his own room",
+     "value": "Sleeps in his parents' bed every night.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Refuses to sleep in his own room. Sleeps in his parents' bed every night."
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Startles and cries at the sound of barking",
+     "value": null,
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Startles and cries at the sound of barking."
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Avoidance of dogs",
+     "value": "Will not walk past houses with dogs, will not play in the yard, and asks to be carried when a dog is in view.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Will not walk past houses with dogs, will not play in the yard"
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Stomachaches",
+     "value": "Most school mornings. Has missed 6 school days since the bite.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Stomachaches most school mornings. Has missed 6 school days since the bite."
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Self-conscious about cheek scar",
+     "value": "Covers his face, became upset when a classmate asked about it.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Self-conscious about his cheek scar. Covers his face"
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Less interest in soccer",
+     "value": null,
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Less interest in soccer."
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "More irritable with his younger sister",
+     "value": null,
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "More irritable with his younger sister."
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Baseline before bite",
+     "value": "Outgoing and fearless, sleeping through the night in his own room with no worries.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Mother describes Owen before the bite as outgoing and fearless"
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Pediatric well-child screen",
+     "value": "Negative",
+     "date": null,
+     "negative": true,
+     "quote": "pediatric well-child screen from last fall, which was negative"
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Developmental history",
+     "value": "Normal development",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Normal development."
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Prior mental health care",
+     "value": null,
+     "date": "2026-05-06",
+     "negative": true,
+     "quote": "No prior mental health care."
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "Antibiotics",
+     "value": null,
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "No medications other than recent antibiotics."
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Prior trauma",
+     "value": null,
+     "date": "2026-05-06",
+     "negative": true,
+     "quote": "No prior trauma reported."
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Family history of anxiety",
+     "value": "Paternal aunt with anxiety.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Paternal aunt with anxiety."
+    },
+    {
+     "page": 9,
+     "type": "function",
+     "name": "Child PTSD Symptom Scale for DSM-5 (CPSS-5)",
+     "value": "Total symptom severity 33. Clinically significant range.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "total symptom severity 33. Clinically significant range."
+    },
+    {
+     "page": 9,
+     "type": "incident",
+     "name": "Dog bite to the face",
+     "value": "Bitten in the face by a dog, needed stitches in the emergency room. The wound later became infected.",
+     "date": "2026-03-19",
+     "negative": false,
+     "quote": "Owen was bitten in the face by a dog on 03/19/2026"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Mental status exam",
+     "value": "Well-groomed 7 y/o boy, small pink raised scar on left cheek, which he touched often during the interview. Shy at first, warmed up with drawing. Speech normal. Mood \"scared sometimes.\" Affect anxious, became tearful when describing the dog. Thought process linear and age-appropriate. No suicidal or homicidal ideation. No psychotic symptoms. Insight and judgment age-appropriate.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Well-groomed 7 y/o boy, small pink raised scar on left cheek"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Scar on left cheek",
+     "value": "Small pink raised scar on left cheek, which he touched often during the interview.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "small pink raised scar on left cheek, which he touched often during the interview"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Suicidal or homicidal ideation",
+     "value": null,
+     "date": "2026-05-06",
+     "negative": true,
+     "quote": "No suicidal or homicidal ideation."
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Psychotic symptoms",
+     "value": null,
+     "date": "2026-05-06",
+     "negative": true,
+     "quote": "No psychotic symptoms."
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Posttraumatic stress disorder, child (F43.10)",
+     "value": "Symptoms began right after the dog bite and have lasted more than 1 month, with intrusion, avoidance, negative mood and arousal symptoms causing clear impairment at home and at school.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Posttraumatic stress disorder, child (F43.10)"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Rule out specific phobia, animal type (dogs)",
+     "value": "To reassess after trauma treatment.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Rule out specific phobia, animal type (dogs), to reassess after trauma treatment."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Trauma-focused cognitive behavioral therapy (TF-CBT)",
+     "value": "Weekly 50-minute sessions, estimated 12 to 16 sessions, with parent component.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Trauma-focused cognitive behavioral therapy (TF-CBT), weekly 50-minute sessions"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Sleep plan",
+     "value": "Graded return to his own bed, consistent bedtime routine, night light.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Sleep plan: graded return to his own bed, consistent bedtime routine, night light."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "School coordination",
+     "value": "Calm-down plan and quiet space for panic or crying episodes, approved breathing exercise.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Coordinate with school nurse and teacher: calm-down plan and quiet space"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Repeat CPSS-5 at follow-up sessions",
+     "value": "To track progress.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Repeat CPSS-5 at follow-up sessions to track progress."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Referral back to pediatrician",
+     "value": "For any medical concerns.",
+     "date": "2026-05-06",
+     "negative": false,
+     "quote": "Referral back to pediatrician for any medical concerns."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Safety",
+     "value": "No risk concerns identified.",
+     "date": "2026-05-06",
+     "negative": true,
+     "quote": "Safety: no risk concerns identified."
+    }
+   ]
+  },
+  "35c62d1a96f2f785": {
+   "pages": [
+    {
+     "page": 11,
+     "patient_name": "Owen Castellano",
+     "dob": null,
+     "document_type": "Student Health Office Visit Note",
+     "date_of_service": null,
+     "time_of_service": "10:20",
+     "event_kind": "phone_call",
+     "author": "Bettina Lowry, RN, School Nurse",
+     "facility": "Ashford Falls Elementary School Health Office"
+    },
+    {
+     "page": 12,
+     "patient_name": "Owen Castellano",
+     "dob": "2018-11-02",
+     "document_type": "Individual Psychotherapy Progress Note (TF-CBT)",
+     "date_of_service": "2026-06-17",
+     "time_of_service": null,
+     "event_kind": "behavioral_health",
+     "author": "Rachel Dunmore, PsyD",
+     "facility": "Maplecrest Child & Family Behavioral Health"
+    }
+   ],
+   "facts": [
+    {
+     "page": 11,
+     "type": "encounter",
+     "name": "Health office visit",
+     "value": "Crying and shaking after a large dog barked loudly behind the playground fence during recess",
+     "date": null,
+     "negative": false,
+     "quote": "Student was crying and shaking after a large dog barked loudly behind the playground fence"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "stomachache",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Complained of a stomachache and said \"my face itches.\""
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "face itching",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Complained of a stomachache and said \"my face itches.\""
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "fear/anxiety",
+     "value": "Student tearful, trembling, breathing fast, would not sit near the window facing the field",
+     "date": null,
+     "negative": false,
+     "quote": "Student tearful, trembling, breathing fast, holding onto aide's hand"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "radial pulse",
+     "value": "118, easing to 96 after 10 minutes in quiet room",
+     "date": null,
+     "negative": false,
+     "quote": "Radial pulse 118, respirations 24, easing to pulse 96"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "respirations",
+     "value": "24, easing to 18 after 10 minutes in quiet room",
+     "date": null,
+     "negative": false,
+     "quote": "respirations 24, easing to pulse 96 and respirations 18 after 10 minutes"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "oral temperature",
+     "value": "98.4 F",
+     "date": null,
+     "negative": false,
+     "quote": "Oral temp 98.4 F"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "abdomen",
+     "value": "Points to middle of belly, no vomiting, no diarrhea, ate breakfast",
+     "date": null,
+     "negative": false,
+     "quote": "points to middle of belly, no vomiting, no diarrhea, ate breakfast"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "left cheek",
+     "value": "Raised pink scar about 3.5 cm long from previous dog bite. Mild scratch marks over the scar from itching. Skin intact, no bleeding, no drainage, no warmth or swelling.",
+     "date": null,
+     "negative": false,
+     "quote": "Raised pink scar about 3.5 cm long from previous dog bite"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "cool compress",
+     "value": "Applied to the cheek for itching",
+     "date": null,
+     "negative": false,
+     "quote": "Cool compress applied to the cheek for itching"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "petroleum jelly",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Parent-supplied petroleum jelly applied"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "balloon breathing",
+     "value": "Coached per the calm-down plan from his counselor",
+     "date": null,
+     "negative": false,
+     "quote": "Coached \"balloon breathing\" per the calm-down plan from his counselor"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "called mother",
+     "value": "Discussed episode. Mother asked that he stay at school if calm.",
+     "date": null,
+     "negative": false,
+     "quote": "Called mother, Daniela Castellano, at work. Discussed episode."
+    },
+    {
+     "page": 11,
+     "type": "encounter",
+     "name": "Health office visit outcome",
+     "value": "Calm, color good, stomachache resolved. Returned to class at 10:55 am.",
+     "date": null,
+     "negative": false,
+     "quote": "Calm, color good, stomachache resolved. Returned to class at 10:55 am"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "follow-up with counselor",
+     "value": "Mother to update his counselor",
+     "date": null,
+     "negative": false,
+     "quote": "Mother to update his counselor."
+    },
+    {
+     "page": 12,
+     "type": "encounter",
+     "name": "Individual psychotherapy session (TF-CBT)",
+     "value": "Session length 53 minutes. First therapy session since the intake. Mother joined for the last 15 minutes.",
+     "date": "2026-06-17",
+     "negative": false,
+     "quote": "First therapy session since the intake."
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "nightmares",
+     "value": "Down to 1 to 2 nights per week. Falls asleep in his own bed with a night light but still moves to his parents' room most nights.",
+     "date": "2026-06-17",
+     "negative": false,
+     "quote": "nightmares down to 1 to 2 nights per week, now falls asleep in his own bed"
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "avoidance of dogs",
+     "value": "Still avoids dogs and crossed the street twice this week to avoid one",
+     "date": "2026-06-17",
+     "negative": false,
+     "quote": "Still avoids dogs and crossed the street twice this week to avoid one"
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "crying episode at school",
+     "value": "One crying episode at school, handled by the school nurse with the breathing plan",
+     "date": "2026-06-17",
+     "negative": false,
+     "quote": "One crying episode at school, handled by the school nurse with the breathing plan"
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "missed school days",
+     "value": "Missed 2 more school days since intake",
+     "date": "2026-06-17",
+     "negative": false,
+     "quote": "Missed 2 more school days since intake."
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "CPSS-5 total symptom severity",
+     "value": "22 (intake 33). Improved, but still with significant symptoms.",
+     "date": "2026-06-17",
+     "negative": false,
+     "quote": "CPSS-5 total symptom severity 22 (intake 33). Improved, but still with significant symptoms."
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "PTSD",
+     "value": "F43.10, partial improvement",
+     "date": "2026-06-17",
+     "negative": false,
+     "quote": "PTSD (F43.10), partial improvement. Engaged and cooperative."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "TF-CBT psychoeducation",
+     "value": "Common reactions to scary events, using a picture book",
+     "date": "2026-06-17",
+     "negative": false,
+     "quote": "TF-CBT psychoeducation about common reactions to scary events"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "relaxation skills",
+     "value": "Practiced balloon breathing and progressive muscle relaxation (\"spaghetti body\")",
+     "date": "2026-06-17",
+     "negative": false,
+     "quote": "practiced balloon breathing and progressive muscle relaxation (\"spaghetti body\")"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "gradual exposure ladder",
+     "value": "Looking at a cartoon dog, then a photo of a small dog, then watching a dog video with no sound. Owen rated distress highest for barking sounds.",
+     "date": "2026-06-17",
+     "negative": false,
+     "quote": "Began a gradual exposure ladder with Owen: looking at a cartoon dog"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "parent component",
+     "value": "Reviewed praise for brave behavior, a consistent bedtime routine, and not forcing contact with dogs.",
+     "date": "2026-06-17",
+     "negative": false,
+     "quote": "Reviewed praise for brave behavior, a consistent bedtime routine"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "telehealth sessions",
+     "value": "Mother will ask about telehealth sessions to work around her shifts",
+     "date": "2026-06-17",
+     "negative": false,
+     "quote": "Mother will ask about telehealth sessions to work around her shifts."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Weekly TF-CBT",
+     "value": "Next: trauma narrative preparation. Repeat CPSS-5 in 4 to 6 sessions.",
+     "date": "2026-06-17",
+     "negative": false,
+     "quote": "Weekly TF-CBT. Next: trauma narrative preparation. Repeat CPSS-5 in 4 to 6 sessions."
+    },
+    {
+     "page": 12,
+     "type": "other",
+     "name": "cancelled appointments",
+     "value": "Three weekly appointments after the intake were cancelled by the family because of mother's work schedule and no transportation.",
+     "date": "2026-06-17",
+     "negative": false,
+     "quote": "Three weekly appointments after the intake were cancelled by the family"
+    }
+   ]
+  },
+  "d5815c10ceb47840": {
+   "pages": [
+    {
+     "page": 13,
+     "patient_name": "Owen Castellano",
+     "dob": "2018-11-02",
+     "document_type": "Follow-Up Visit and Pre-Operative Evaluation",
+     "date_of_service": "2026-10-08",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Simone Achterberg, MD, FACS",
+     "facility": "Corwin Plastic & Reconstructive Surgery"
+    },
+    {
+     "page": 14,
+     "patient_name": "Owen Castellano",
+     "dob": "2018-11-02",
+     "document_type": "Operative Report",
+     "date_of_service": "2026-11-12",
+     "time_of_service": null,
+     "event_kind": "surgery",
+     "author": "Simone Achterberg, MD, FACS",
+     "facility": "Halvorsen Children's Hospital Day Surgery Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 13,
+     "type": "encounter",
+     "name": "Follow-up visit and pre-operative evaluation",
+     "value": null,
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "FOLLOW-UP VISIT AND PRE-OPERATIVE EVALUATION"
+    },
+    {
+     "page": 13,
+     "type": "incident",
+     "name": "incident",
+     "value": "Dog bite to the left cheek",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "about 6.5 months after a dog bite to the left cheek"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Scar thickening",
+     "value": "Thicker, itchy and red over the summer",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "The scar has become thicker, itchy and red over the summer"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Teasing about scar",
+     "value": "Teased about it, will not take school photos",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Mother says he is teased about it and he will not take school photos"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Lip scar concern",
+     "value": null,
+     "date": "2026-10-08",
+     "negative": true,
+     "quote": "Lip scar is not a concern"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "New medical problems",
+     "value": null,
+     "date": "2026-10-08",
+     "negative": true,
+     "quote": "No new medical problems"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Counseling for anxiety after the bite",
+     "value": "In counseling for anxiety after the bite",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "In counseling for anxiety after the bite"
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "silicone gel",
+     "value": null,
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Used silicone gel for about 2 months, then less often"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Left cheek scar",
+     "value": "3.8 cm x 0.6 cm hypertrophic scar, raised about 2 mm, firm, erythematous, widest in the inferior third",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "3.8 cm x 0.6 cm hypertrophic scar, raised about 2 mm, firm, erythematous"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Left cheek tethering",
+     "value": "Mild tethering with a slight upward pull of the cheek skin on smiling",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Mild tethering with a slight upward pull of the cheek skin on smiling"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Keloid",
+     "value": "Scar stays within the original wound borders",
+     "date": "2026-10-08",
+     "negative": true,
+     "quote": "Scar stays within the original wound borders (not keloid)"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Puncture scars",
+     "value": "Two small flat puncture scars below it",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Two small flat puncture scars below it"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Left upper lip scar",
+     "value": "Flat, pale, well aligned",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Left upper lip scar flat, pale, well aligned"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Vancouver Scar Scale",
+     "value": "8 (of 13) - vascularity 2, pigmentation 1, pliability 3, height 2",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Vancouver Scar Scale: 8 (of 13) - vascularity 2, pigmentation 1, pliability 3, height 2"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Heart",
+     "value": "RRR",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Heart RRR"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Lungs",
+     "value": "Clear",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "lungs clear"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Airway",
+     "value": "Mallampati 1, no loose teeth",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Airway: Mallampati 1, no loose teeth"
+    },
+    {
+     "page": 13,
+     "type": "vital",
+     "name": "Weight",
+     "value": "24.0 kg",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Wt 24.0 kg"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Hypertrophic scar of left cheek after dog bite and wound infection",
+     "value": "With mild tethering, not improved with silicone and massage",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Hypertrophic scar of left cheek after dog bite and wound infection"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Healed left upper lip laceration",
+     "value": "No revision needed",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Healed left upper lip laceration, no revision needed"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Scar revision of the left cheek",
+     "value": "Full excision of the hypertrophic scar, layered closure and Z-plasty to break up the line and release the tethering, under general anesthesia as an outpatient at Halvorsen Children's Hospital Day Surgery. Surgery scheduled for 11/12/2026.",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Scar revision of the left cheek: full excision of the hypertrophic scar"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Risks discussed",
+     "value": "Recurrent hypertrophic scar, infection, bleeding, asymmetry and need for further treatment",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Risks discussed with mother, including recurrent hypertrophic scar, infection"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Possible intralesional triamcinolone after surgery",
+     "value": "If the scar thickens again",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Possible intralesional triamcinolone after surgery if the scar thickens again"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Preoperative labs",
+     "value": null,
+     "date": "2026-10-08",
+     "negative": true,
+     "quote": "No preoperative labs needed for a healthy child"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "NPO instructions",
+     "value": "Given",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "NPO instructions given"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Resume silicone gel",
+     "value": "2 weeks after surgery",
+     "date": "2026-10-08",
+     "negative": false,
+     "quote": "Resume silicone gel 2 weeks after surgery"
+    },
+    {
+     "page": 14,
+     "type": "encounter",
+     "name": "Operative report",
+     "value": null,
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "OPERATIVE REPORT"
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "Hypertrophic scar of left cheek with tethering",
+     "value": "After dog bite injury of 03/20/2026",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Hypertrophic scar of left cheek with tethering, after dog bite injury of 03/20/2026"
+    },
+    {
+     "page": 14,
+     "type": "incident",
+     "name": "incident",
+     "value": "Dog bite injury",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "after dog bite injury of 03/20/2026"
+    },
+    {
+     "page": 14,
+     "type": "procedure",
+     "name": "Excision of hypertrophic scar of left cheek with adjacent tissue transfer (single Z-plasty) and layered closure",
+     "value": "4.0 cm scar excised, defect about 6 sq cm",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Excision of hypertrophic scar of left cheek, 4.0 cm, with adjacent tissue transfer"
+    },
+    {
+     "page": 14,
+     "type": "procedure",
+     "name": "Lidocaine 1% with epinephrine 1:100,000 infiltration",
+     "value": "3 mL",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Lidocaine 1% with epinephrine 1:100,000, 3 mL, was infiltrated"
+    },
+    {
+     "page": 14,
+     "type": "procedure",
+     "name": "Bipolar cautery",
+     "value": "Hemostasis",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Hemostasis with bipolar cautery"
+    },
+    {
+     "page": 14,
+     "type": "procedure",
+     "name": "Z-plasty flaps",
+     "value": "Raised, transposed and inset, releasing the tethering",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "The Z-plasty flaps were raised, transposed and inset, releasing the tethering"
+    },
+    {
+     "page": 14,
+     "type": "procedure",
+     "name": "Deep dermal closure with 5-0 poliglecaprone (Monocryl) buried interrupted sutures",
+     "value": null,
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Deep dermal closure with 5-0 poliglecaprone (Monocryl) buried interrupted sutures"
+    },
+    {
+     "page": 14,
+     "type": "procedure",
+     "name": "Skin closure with 6-0 nylon simple interrupted sutures",
+     "value": null,
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Skin closed with 6-0 nylon simple interrupted sutures"
+    },
+    {
+     "page": 14,
+     "type": "procedure",
+     "name": "Dermabond",
+     "value": "Not used",
+     "date": "2026-11-12",
+     "negative": true,
+     "quote": "Dermabond was not used"
+    },
+    {
+     "page": 14,
+     "type": "procedure",
+     "name": "Bacitracin and Steri-Strips applied",
+     "value": null,
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Bacitracin and Steri-Strips applied"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Operative findings",
+     "value": "Thick dermal scar",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Thick dermal scar, no foreign body, no sign of residual infection"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Foreign body",
+     "value": null,
+     "date": "2026-11-12",
+     "negative": true,
+     "quote": "no foreign body"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Residual infection",
+     "value": null,
+     "date": "2026-11-12",
+     "negative": true,
+     "quote": "no sign of residual infection"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Estimated blood loss",
+     "value": "less than 5 mL",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "ESTIMATED BLOOD LOSS: less than 5 mL"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Specimens",
+     "value": "Scar tissue discarded",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "SPECIMENS: none (scar tissue discarded)"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Complications",
+     "value": null,
+     "date": "2026-11-12",
+     "negative": true,
+     "quote": "COMPLICATIONS: none"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Condition after surgery",
+     "value": "Extubated in the OR, to PACU awake and stable. Discharged home with mother the same day.",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Extubated in the OR, to PACU awake and stable"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Acetaminophen",
+     "value": "15 mg/kg every 6 hours as needed",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Acetaminophen 15 mg/kg every 6 hours as needed"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Bacitracin",
+     "value": "Twice daily",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Bacitracin twice daily"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Suture removal",
+     "value": "In 5 to 7 days in the plastic surgery office",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Suture removal in 5 to 7 days in the plastic surgery office"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Silicone gel",
+     "value": "To start 2 weeks after surgery",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Silicone gel to start 2 weeks after surgery"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Sun protection",
+     "value": null,
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Sun protection"
+    },
+    {
+     "page": 14,
+     "type": "other",
+     "name": "Anesthesia",
+     "value": "General, laryngeal mask airway",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Anesthesia: general, laryngeal mask airway"
+    },
+    {
+     "page": 14,
+     "type": "other",
+     "name": "Anesthesiologist",
+     "value": "Leonard Fiske, MD",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Anesthesiologist: Leonard Fiske, MD"
+    },
+    {
+     "page": 14,
+     "type": "other",
+     "name": "Assistant",
+     "value": "None",
+     "date": "2026-11-12",
+     "negative": true,
+     "quote": "Assistant: none"
+    }
+   ]
+  },
+  "93650cd5733868fe": {
+   "pages": [
+    {
+     "page": 15,
+     "patient_name": "Owen Castellano",
+     "dob": "2018-11-02",
+     "document_type": "Patient Account Ledger",
+     "date_of_service": "2026-11-20",
+     "time_of_service": null,
+     "event_kind": "not_medical",
+     "author": null,
+     "facility": "Halvorsen Children's Hospital"
+    }
+   ],
+   "facts": [
+    {
+     "page": 15,
+     "type": "billed",
+     "name": "ED visit, moderate complexity",
+     "value": "1,486.00",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "03/20/2026  99284    ED visit, moderate complexity                    1,486.00"
+    },
+    {
+     "page": 15,
+     "type": "billed",
+     "name": "Intermediate repair, face, 2.6 to 5.0 cm",
+     "value": "1,120.00",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "03/20/2026  12052    Intermediate repair, face, 2.6 to 5.0 cm          1,120.00"
+    },
+    {
+     "page": 15,
+     "type": "billed",
+     "name": "Simple repair, face, 2.5 cm or less",
+     "value": "410.00",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "03/20/2026  12011    Simple repair, face, 2.5 cm or less                 410.00"
+    },
+    {
+     "page": 15,
+     "type": "billed",
+     "name": "Midazolam, intranasal, per 1 mg x 9",
+     "value": "63.00",
+     "date": "2026-03-20",
+     "negative": false,
+     "quote": "03/20/2026  J2250    Midazolam, intranasal, per 1 mg x 9                  63.00"
+    },
+    {
+     "page": 15,
+     "type": "billed",
+     "name": "Payment, Crestline Family Health Plan",
+     "value": "-2,214.30",
+     "date": "2026-04-28",
+     "negative": false,
+     "quote": "04/28/2026  PMT      Payment, Crestline Family Health Plan            -2,214.30"
+    },
+    {
+     "page": 15,
+     "type": "billed",
+     "name": "Contractual adjustment",
+     "value": "-575.70",
+     "date": "2026-04-28",
+     "negative": false,
+     "quote": "04/28/2026  ADJ      Contractual adjustment                             -575.70"
+    },
+    {
+     "page": 15,
+     "type": "billed",
+     "name": "Adjacent tissue transfer, face, 10 sq cm or less",
+     "value": "3,870.00",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "11/12/2026  14040    Adjacent tissue transfer, face, 10 sq cm or less  3,870.00"
+    },
+    {
+     "page": 15,
+     "type": "billed",
+     "name": "Anesthesia, head and face",
+     "value": "1,240.00",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "11/12/2026  00300    Anesthesia, head and face                         1,240.00"
+    },
+    {
+     "page": 15,
+     "type": "billed",
+     "name": "Operating room services, day surgery",
+     "value": "4,615.00",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "11/12/2026  0360     Operating room services, day surgery              4,615.00"
+    },
+    {
+     "page": 15,
+     "type": "billed",
+     "name": "Recovery room",
+     "value": "780.00",
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "11/12/2026  0710     Recovery room                                       780.00"
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "Account balance",
+     "value": "10,794.00",
+     "date": "2026-11-20",
+     "negative": false,
+     "quote": "ACCOUNT BALANCE               10,794.00"
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "Day surgery charges pending with Crestline Family Health Plan",
+     "value": null,
+     "date": "2026-11-12",
+     "negative": false,
+     "quote": "Day surgery charges of 11/12/2026 have been submitted to Crestline Family Health Plan and are pending."
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "Subrogation questionnaire received; third-party liability claim noted",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Subrogation questionnaire received; third-party liability claim noted."
+    },
+    {
+     "page": 15,
+     "type": "record_ref",
+     "name": "Dog bite incident",
+     "value": "third-party liability claim noted",
+     "date": null,
+     "negative": false,
+     "quote": "Subrogation questionnaire received; third-party liability claim noted."
+    }
+   ]
+  }
+ },
+ "summaries": {
+  "personal_injury": {
+   "overview": [
+    {
+     "text": "Records cover 2025-11-18 to 2026-11-12, beginning with a routine well-child visit at age 7 with normal growth and development, negative behavioral screening, and no prior surgeries or mental health care.",
+     "facts": [
+      "F1",
+      "F19",
+      "F20",
+      "F53",
+      "F170"
+     ]
+    },
+    {
+     "text": "On March 20, 2026, the patient was bitten on the left cheek and upper lip by a dog; the ED record states this occurred in the neighbor's backyard while the patient was reaching down to pet the dog while it was eating, while the plastic surgery consultation record states it occurred at Ashford Falls City Park by an unleashed dog. See conflict C6.",
+     "facts": [
+      "F29",
+      "F78"
+     ]
+    },
+    {
+     "text": "The ED repaired a 3.5 cm left cheek laceration with layered closure and a 1.0 cm left upper lip laceration with simple closure, and the patient was discharged the same day on amoxicillin-clavulanate 400 mg-57 mg/5 mL 6.5 mL PO twice daily for 3 days and acetaminophen 160 mg/5 mL 11 mL PO every 6 hours as needed for pain.",
+     "facts": [
+      "F41",
+      "F43",
+      "F54",
+      "F59",
+      "F60",
+      "F65"
+     ]
+    },
+    {
+     "text": "On day 5, cheek sutures were removed but facial cellulitis developed, requiring a 10-day course of amoxicillin-clavulanate; a plastic surgery referral was made for scar management.",
+     "facts": [
+      "F131",
+      "F132",
+      "F133",
+      "F64"
+     ]
+    },
+    {
+     "text": "Behavioral health evaluation on May 6, 2026 diagnosed PTSD with a CPSS-5 score of 33, and weekly TF-CBT was initiated, with the CPSS-5 improving to 22 by June 17, 2026.",
+     "facts": [
+      "F174",
+      "F179",
+      "F181",
+      "F192"
+     ]
+    },
+    {
+     "text": "By October 2026 the left cheek scar was hypertrophic with mild tethering despite silicone gel and massage, and on November 12, 2026 the patient underwent scar excision with Z-plasty and layered closure under general anesthesia.",
+     "facts": [
+      "F209",
+      "F210",
+      "F219",
+      "F229",
+      "F232"
+     ]
+    }
+   ],
+   "rows": [
+    {
+     "row": "E1",
+     "sentences": [
+      {
+       "text": "Well-child visit at age 7 with normal growth and development, negative behavioral and emotional screening (PSC-17 total 4), vision 20/20 both eyes, and hearing pass bilaterally.",
+       "facts": [
+        "F1",
+        "F19",
+        "F2",
+        "F3",
+        "F4"
+       ]
+      },
+      {
+       "text": "Mother reported the patient was outgoing with no worries or fears, slept through the night about 10 hours, and was comfortable around neighbors' dogs.",
+       "facts": [
+        "F24",
+        "F23",
+        "F25"
+       ]
+      },
+      {
+       "text": "Influenza vaccine (inactivated) 0.5 mL IM was started, and the next well visit was scheduled at age 8.",
+       "facts": [
+        "F18",
+        "F22"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E2",
+     "sentences": [
+      {
+       "text": "Patient was bitten on the left cheek and upper lip by the next-door neighbor's dog while playing in the neighbor's backyard and reaching down to pet the dog while it was eating; no fall, no head strike, no LOC, and no other bites. See conflict C6.",
+       "facts": [
+        "F29",
+        "F30",
+        "F31"
+       ]
+      },
+      {
+       "text": "Pain was 6/10 on the FACES scale; exam showed a 3.5 cm curvilinear left cheek laceration through dermis into subcutaneous fat with two adjacent 0.3 cm puncture wounds below it, and a 1.0 cm left upper lip laceration not crossing the vermilion border; diagnoses were open bite of left cheek with 2 puncture wounds, open bite of upper lip, and bitten by dog in the garden or yard of a single-family house.",
+       "facts": [
+        "F39",
+        "F41",
+        "F42",
+        "F43",
+        "F50",
+        "F51",
+        "F52"
+       ]
+      },
+      {
+       "text": "The cheek was repaired with layered closure (3 buried Monocryl and 8 nylon sutures) and the lip with simple closure; midazolam intranasal 9 mg (0.4 mg/kg) via atomizer at 17:35, lidocaine 1% with epinephrine 1:100,000 2.5 mL local infiltration, acetaminophen 350 mg PO at 16:55, and amoxicillin-clavulanate first dose at 18:40 were started, with diagnoses of dog bite of left cheek and upper lip repaired and stitches placed.",
+       "facts": [
+        "F54",
+        "F55",
+        "F56",
+        "F57",
+        "F58",
+        "F61",
+        "F67",
+        "F68"
+       ]
+      },
+      {
+       "text": "The patient was discharged home at 19:05 on amoxicillin-clavulanate 400 mg-57 mg/5 mL 6.5 mL PO twice daily for 3 days, acetaminophen 160 mg/5 mL 11 mL PO every 6 hours PRN, and bacitracin, with pediatrician follow-up in 1 to 2 days, cheek suture removal in 5 days, and plastic surgery referral for scar management.",
+       "facts": [
+        "F59",
+        "F60",
+        "F65",
+        "F69",
+        "F70",
+        "F71",
+        "F62",
+        "F63",
+        "F64",
+        "F76"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E3",
+     "sentences": [
+      {
+       "text": "Mother reported the patient was bitten yesterday by a dog on the left side of his face; pain was controlled with acetaminophen (one dose overnight), he woke up crying once and slept in his parents' bed, was eating soft foods, and had no fever.",
+       "facts": [
+        "F86",
+        "F89",
+        "F90",
+        "F91",
+        "F92",
+        "F93"
+       ]
+      },
+      {
+       "text": "Exam showed the patient quiet and a little withdrawn but cooperative, with two puncture wounds below the repair open, clean, and without discharge; diagnoses were dog bite of left cheek and upper lip day 1 after repair with no signs of infection and acute stress after injury.",
+       "facts": [
+        "F97",
+        "F99",
+        "F102",
+        "F103"
+       ]
+      },
+      {
+       "text": "Amoxicillin-clavulanate was continued to complete the 3-day course with bacitracin twice daily; return was planned in 4 days for wound check and cheek suture removal, the plastic surgery referral was confirmed, and comfort measures were discussed with mother to call if sleep problems or fears persist beyond 2 to 4 weeks.",
+       "facts": [
+        "F104",
+        "F105",
+        "F106",
+        "F108",
+        "F107"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E4",
+     "sentences": [
+      {
+       "text": "Day 5 after the dog bite, the patient had increasing redness, swelling and soreness of the lower cheek wound since the prior afternoon, a home temperature of 100.6 F treated with acetaminophen, decreased oral intake because chewing hurts, and ongoing sleep disturbance with night waking; pain was 4/10 on the FACES scale.",
+       "facts": [
+        "F112",
+        "F114",
+        "F115",
+        "F116",
+        "F117",
+        "F121"
+       ]
+      },
+      {
+       "text": "Amoxicillin-clavulanate had been finished 2 days ago; exam showed erythema extending 2.5 cm below and 1.5 cm lateral to the inferior third of the wound with warmth, tenderness and mild induration, small serous drainage from the lower puncture wound without pus, no fluctuance, no lymphangitic streaking, a tender 1 cm left submandibular lymph node, and the left upper lip healing well.",
+       "facts": [
+        "F113",
+        "F123",
+        "F125",
+        "F124",
+        "F126",
+        "F127",
+        "F128"
+       ]
+      },
+      {
+       "text": "Eight nylon cheek sutures were removed with Steri-Strips applied; cellulitis of the face after dog bite was diagnosed without abscess, amoxicillin-clavulanate 400 mg-57 mg/5 mL 6.5 mL PO BID for 10 days was started with warm compresses and acetaminophen PRN, mother was to call in 48 hours, and behavioral health referral was considered if sleep disturbance did not improve.",
+       "facts": [
+        "F131",
+        "F132",
+        "F133",
+        "F134",
+        "F135",
+        "F137",
+        "F138"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E5",
+     "sentences": [
+      {
+       "text": "Plastic surgery consultation for scar management; the record states the patient was bitten on the left face by an unleashed dog at Ashford Falls City Park while walking with his mother near the playground, with the owner identified by park staff. See conflict C6.",
+       "facts": [
+        "F78",
+        "F139"
+       ]
+      },
+      {
+       "text": "The patient was on day 9 of 10 of amoxicillin-clavulanate with redness almost gone; he covered his cheek with his hand and did not want to return to school because \"kids will stare,\" and exam showed a 3.6 cm curvilinear healing scar, fully epithelialized, pink, mildly raised along the inferior third where wound edges spread slightly up to 3 mm wide, and two small puncture scars inferiorly, healed.",
+       "facts": [
+        "F142",
+        "F143",
+        "F144"
+       ]
+      },
+      {
+       "text": "Diagnoses were healing dog-bite laceration of left cheek with early widening and risk of hypertrophic scarring after wound infection, and healed left upper lip laceration with good alignment; topical silicone gel twice daily for at least 3 months was started, scar massage in 1 week, strict sun protection with SPF 50 and a hat, clinical photographs were taken, scar revision was noted as best done no sooner than 6 to 12 months, and follow-up was planned in 6 months.",
+       "facts": [
+        "F147",
+        "F148",
+        "F149",
+        "F150",
+        "F151",
+        "F152",
+        "F153",
+        "F154"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E6",
+     "sentences": [
+      {
+       "text": "Behavioral health intake assessment; the record states the patient was bitten in the face by a dog on March 19, 2026, needed stitches in the emergency room, and the wound later became infected. See conflict C3.",
+       "facts": [
+        "F27",
+        "F157"
+       ]
+      },
+      {
+       "text": "Symptoms included nightmares 3 to 4 nights per week often about \"the dog's teeth\" with 30 to 45 minutes to settle, refusal to sleep in his own room, startle and crying at barking, avoidance of dogs, stomachaches most school mornings with 6 missed school days, self-consciousness about the cheek scar, less interest in soccer, and more irritability with his younger sister; baseline before the bite was outgoing and fearless with no prior mental health care or trauma.",
+       "facts": [
+        "F159",
+        "F160",
+        "F161",
+        "F162",
+        "F163",
+        "F164",
+        "F165",
+        "F166",
+        "F167",
+        "F170",
+        "F172"
+       ]
+      },
+      {
+       "text": "CPSS-5 total symptom severity was 33 in the clinically significant range; diagnoses were PTSD, child, and rule out specific phobia, animal type (dogs); plan was weekly TF-CBT for 12 to 16 sessions, a graded sleep return plan, school coordination with a calm-down plan, repeat CPSS-5 at follow-up, and no safety risk concerns were identified.",
+       "facts": [
+        "F174",
+        "F179",
+        "F180",
+        "F181",
+        "F182",
+        "F183",
+        "F184",
+        "F186"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E7",
+     "sentences": [
+      {
+       "text": "First TF-CBT therapy session since intake (53 minutes); three prior weekly appointments were cancelled by the family because of mother's work schedule and no transportation.",
+       "facts": [
+        "F187",
+        "F200"
+       ]
+      },
+      {
+       "text": "Nightmares were down to 1 to 2 nights per week, the patient fell asleep in his own bed with a night light but still moved to his parents' room most nights, still avoided dogs and crossed the street twice to avoid one, had one crying episode at school handled by the school nurse with the breathing plan, and missed 2 more school days since intake.",
+       "facts": [
+        "F188",
+        "F189",
+        "F190",
+        "F191"
+       ]
+      },
+      {
+       "text": "CPSS-5 total symptom severity was 22 (intake 33), described as improved but still with significant symptoms; PTSD was diagnosed with partial improvement, and the plan included psychoeducation, relaxation skills, a gradual exposure ladder, parent component, telehealth inquiry, and next session focused on trauma narrative preparation with repeat CPSS-5 in 4 to 6 sessions.",
+       "facts": [
+        "F192",
+        "F193",
+        "F194",
+        "F195",
+        "F196",
+        "F197",
+        "F198",
+        "F199"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E8",
+     "sentences": [
+      {
+       "text": "About 6.5 months after the dog bite, the left cheek scar had become thicker, itchy and red over the summer, the patient was teased about it and would not take school photos, and he was in counseling for anxiety after the bite; the lip scar was not a concern and there were no new medical problems.",
+       "facts": [
+        "F202",
+        "F203",
+        "F204",
+        "F205",
+        "F206",
+        "F207"
+       ]
+      },
+      {
+       "text": "Exam showed a 3.8 cm x 0.6 cm hypertrophic scar raised about 2 mm, firm and erythematous, widest in the inferior third, with mild tethering and slight upward pull of the cheek skin on smiling, not keloid, two small flat puncture scars below, and a flat, pale, well-aligned left upper lip scar; Vancouver Scar Scale was 8 of 13.",
+       "facts": [
+        "F209",
+        "F210",
+        "F211",
+        "F212",
+        "F213",
+        "F214"
+       ]
+      },
+      {
+       "text": "Diagnoses were hypertrophic scar of left cheek after dog bite and wound infection not improved with silicone and massage, and healed left upper lip laceration with no revision needed; plan was scar revision with full excision, layered closure and Z-plasty under general anesthesia as an outpatient, with possible intralesional triamcinolone if the scar thickens again, no preoperative labs, NPO instructions, and silicone gel to resume 2 weeks after surgery.",
+       "facts": [
+        "F219",
+        "F220",
+        "F221",
+        "F223",
+        "F224",
+        "F225",
+        "F226"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E9",
+     "sentences": [
+      {
+       "text": "Operative report for excision of hypertrophic scar of left cheek with tethering after dog bite injury of March 20, 2026; a 4.0 cm scar was excised with a defect of about 6 sq cm, Z-plasty flaps were raised, transposed and inset releasing the tethering, and closure was with 5-0 Monocryl buried interrupted and 6-0 nylon simple interrupted sutures.",
+       "facts": [
+        "F80",
+        "F228",
+        "F229",
+        "F232",
+        "F233",
+        "F234"
+       ]
+      },
+      {
+       "text": "Lidocaine 1% with epinephrine 1:100,000 3 mL was infiltrated, hemostasis was with bipolar cautery, Dermabond was not used, bacitracin and Steri-Strips were applied, operative findings were a thick dermal scar with no foreign body and no sign of residual infection, estimated blood loss was less than 5 mL, scar tissue was discarded, and there were no complications.",
+       "facts": [
+        "F230",
+        "F231",
+        "F235",
+        "F236",
+        "F237",
+        "F238",
+        "F239",
+        "F240",
+        "F241",
+        "F242"
+       ]
+      },
+      {
+       "text": "Anesthesia was general with a laryngeal mask airway (anesthesiologist Leonard Fiske, MD); the patient was extubated in the OR, discharged home the same day, and postoperative plan included acetaminophen 15 mg/kg every 6 hours PRN, bacitracin twice daily, suture removal in 5 to 7 days, silicone gel starting 2 weeks after surgery, and sun protection.",
+       "facts": [
+        "F249",
+        "F250",
+        "F243",
+        "F244",
+        "F245",
+        "F246",
+        "F247",
+        "F248"
+       ]
+      }
+     ]
+    },
+    {
+     "row": "E10",
+     "sentences": [
+      {
+       "text": "School health office visit: the student was crying and shaking after a large dog barked loudly behind the playground fence during recess, complained of a stomachache and said \"my face itches,\" and was tearful, trembling, breathing fast, and would not sit near the window facing the field.",
+       "facts": [
+        "F264",
+        "F265",
+        "F266",
+        "F267"
+       ]
+      },
+      {
+       "text": "Abdomen exam showed the patient pointing to the middle of his belly with no vomiting, no diarrhea, and having eaten breakfast; a cool compress was applied to the cheek for itching, parent-supplied petroleum jelly was applied, and balloon breathing was coached per the calm-down plan from his counselor.",
+       "facts": [
+        "F271",
+        "F273",
+        "F274",
+        "F275"
+       ]
+      },
+      {
+       "text": "Mother was called and asked that he stay at school if calm; the patient became calm with good color, the stomachache resolved, and he returned to class at 10:55 am, with mother to update his counselor.",
+       "facts": [
+        "F276",
+        "F277",
+        "F278"
+       ]
+      }
+     ]
+    }
+   ],
+   "disagreements": [
+    {
+     "facts": [
+      "F29",
+      "F78"
+     ],
+     "about": "where",
+     "text": "neighbor's backyard vs Ashford Falls City Park"
+    },
+    {
+     "facts": [
+      "F29",
+      "F78"
+     ],
+     "about": "how",
+     "text": "reaching down to pet dog while it was eating vs walking near playground when unleashed dog bit him"
+    }
+   ]
+  }
+ }
+}
