@@ -2,7 +2,7 @@
 
 An open-source app that turns a record file (PDFs, scans, faxes or pasted text) into a medical chronology: one row per visit, study, procedure, call or pharmacy fill, each with its date, setting and pages, built on the [Sully API](https://sully.ai/api). Scanned pages are read with local OCR. [Sully Text to JSON](https://docs.sully.ai/text-to-json.md) reads the pages a few at a time and returns each page's header and every fact with its page and exact words. Plain code builds the rows, drops pages about another patient, and flags gaps in care, missing records, conflicting accounts and undated pages. [Sully M1](https://docs.sully.ai/sully-m1.md) compares the accounts and writes only the short words of each row and a case overview, from the facts. A person reviews the chronology next to the pages.
 
-**Try it:** [live demo](https://sullybuild.vercel.app/medical-chronology) (capped at about 60 live Sully requests a day, about 6 record files; after that the sample files replay a recorded run), [video walkthrough](VIDEO_URL).
+**Try it:** [live demo](https://sullybuild.vercel.app/medical-chronology) (capped at about 60 live Sully requests a day, about 6 record files; after that the sample files replay a recorded run), [video walkthrough](https://youtu.be/gjk54qmqM78).
 
 <p>
   <img src="docs/screenshots/chronology.png" alt="The chronology: one row per visit with its date, setting, what happened and the pages, and the source page with the cited words highlighted" width="820">
