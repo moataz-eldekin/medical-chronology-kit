@@ -275,7 +275,7 @@ export function datesIn(text: string): string[] {
 const NOT_YET = /\b(due|overdue|pending|outstanding|declined|refused|awaiting)\b/i;
 const NEGATION = /\b(no|not|denies|denied|negative|normal|without|absent|none|unremarkable|nor|never|free of|ruled out|nkda|nka|nkfa|intact|patent|resolved)\b/i;
 
-/** Causes, links, judgments and outcomes a record summary must not add. */
+/** Causes, links, judgments and outcomes a chronology must not add. */
 const ADDED =
   /\b(due to|caused by|because of|as a result of|resulting from|resulting in|leading to|led to|secondary to|related to|attributable to|consistent with|indicat(?:es|ing|ive of)|suggest(?:s|ing|ive of)|likely|probably|presumably|fully recovered|recovered|resolved|improv(?:ed|ing)|worsen(?:ed|ing)|stable|unremarkable course|reached maximum medical improvement|permanent|pre-?existing|aggravat(?:ed|ion))\b/gi;
 

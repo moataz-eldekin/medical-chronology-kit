@@ -293,8 +293,8 @@ export function ChartView({ initialChart, readOnly, formerProvider, purposes, ch
                   {chart.demo
                     ? "Demo mode: nothing is sent."
                     : cached
-                      ? "Pages already read: only the words are paid, about $0.08 (M1)."
-                      : `About $${(chunkCount * TEXT_TO_JSON_PRICE + 0.08).toFixed(2)}: ${chunkCount} Text to JSON request${chunkCount === 1 ? "" : "s"} for ${chart.pages.length - excluded} pages, plus the rows' words (M1).`}
+                      ? "Pages already read: only the words are paid, about $0.09 (M1)."
+                      : `About $${(chunkCount * TEXT_TO_JSON_PRICE + 0.09).toFixed(2)}: ${chunkCount} Text to JSON request${chunkCount === 1 ? "" : "s"} for ${chart.pages.length - excluded} pages, plus the rows' words (M1).`}
                 </span>
               </div>
             </div>

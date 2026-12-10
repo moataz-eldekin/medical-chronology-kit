@@ -2,7 +2,7 @@
 
 An open-source app that turns a record file (PDFs, scans, faxes or pasted text) into a medical chronology: one row per visit, study, procedure, call or pharmacy fill, each with its date, setting and pages, built on the [Sully API](https://sully.ai/api). Scanned pages are read with local OCR. [Sully Text to JSON](https://docs.sully.ai/text-to-json.md) reads the pages a few at a time and returns each page's header and every fact with its page and exact words. Plain code builds the rows, drops pages about another patient, and flags gaps in care, missing records, conflicting accounts and undated pages. [Sully M1](https://docs.sully.ai/sully-m1.md) compares the accounts and writes only the short words of each row and a case overview, from the facts. A person reviews the chronology next to the pages.
 
-**Try it:** [live demo](https://sullybuild.vercel.app/medical-chronology) (capped at 60 live Sully calls a day, about 6 record files; after that the sample files replay a recorded run), [video walkthrough](VIDEO_URL).
+**Try it:** [live demo](https://sullybuild.vercel.app/medical-chronology) (capped at about 60 live Sully requests a day, about 6 record files; after that the sample files replay a recorded run), [video walkthrough](VIDEO_URL).
 
 <p>
   <img src="docs/screenshots/chronology.png" alt="The chronology: one row per visit with its date, setting, what happened and the pages, and the source page with the cited words highlighted" width="820">
@@ -106,7 +106,7 @@ The purposes, key dates, gap length, dose window and findings that must not chan
 |---|---|
 | Record files that pass every check | **8 of 8** |
 | Expected rows found, with the right date and pages | 90 of 91 |
-| What each row must mention | 97% to 100% per file |
+| What each row must mention | 96% to 100% per file |
 | Scores in the table, with the right date and value | 83 of 86 |
 | Gaps in care flagged | 5 of 5 |
 | Missing records flagged | 6 of 6 |
@@ -135,7 +135,7 @@ What testing fixed along the way:
 
 ## Cost
 
-About **$0.42 per record file** of 14 to 16 pages ($0.34 to $0.49 in the eval): 5 to 8 Text to JSON requests at $0.05 each, plus three M1 calls (about $0.06 to $0.10 together at $1.50 per 1M input and $4.60 per 1M output tokens). Text to JSON answers are cached per chunk, so a second chronology of the same file for another purpose costs only the M1 calls. OCR runs on your own server and costs nothing. Each request's cost is shown in the app's API calls panel. The eval's judge calls are extra and are not part of the app.
+About **$0.42 per record file** of 14 to 16 pages ($0.34 to $0.49 in the eval): 5 to 8 Text to JSON requests at $0.05 each, plus three M1 calls (about $0.07 to $0.12 together at $1.50 per 1M input and $4.60 per 1M output tokens). Text to JSON answers are cached per chunk, so a second chronology of the same file for another purpose costs only the M1 calls. OCR runs on your own server and costs nothing. Each request's cost is shown in the app's API calls panel. The eval's judge calls are extra and are not part of the app.
 
 ## Repo layout
 
