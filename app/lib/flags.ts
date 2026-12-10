@@ -285,7 +285,10 @@ export function findFlags(facts: Fact[], pages: Page[], injectionPages: number[]
 
   // The incident date as a record gives it, when it differs from the key date.
   if (eventDate && keyIsIncident) {
-    const told = facts.filter((f) => f.type === "incident" && f.date && f.dateFrom === "fact" && !f.monthOnly && f.date !== eventDate);
+    // A surgery or other treatment tagged as the incident is not an account of the incident, and a date
+    // more than a month away is a later event, not the incident told another way.
+    const TREATMENT = /\b(surgery|surgical|repair|arthroscop\w*|\w+ectomy|\w+plasty|decompression|injection|fusion|debridement|excision|revision|procedure)\b/i;
+    const told = facts.filter((f) => f.type === "incident" && f.date && f.dateFrom === "fact" && !f.monthOnly && f.date !== eventDate && Math.abs(daysBetween(f.date, eventDate)) <= 31 && !TREATMENT.test(factWords(f)));
     for (const f of told) {
       // "Bitten yesterday" in a note of the next day is the same day told another way: only a written date counts.
       out.push({ kind: "conflict", text: `${cap(pp(pagesOf([f])))} ${f.cites.length === 1 ? "gives" : "give"} the date of the incident as ${f.date}; the key date is ${eventDate}.`, pages: pagesOf([f]), factIds: [f.id] });
